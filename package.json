@@ -7,7 +7,7 @@
     "start": "python3 -m http.server 8080 --directory site",
     "check": "python3 scripts/validate_data.py",
     "test": "node --test",
-    "format": "prettier --write site/js site/css site/index.html tests"
+    "format": "prettier --write site/js site/css site/*.html site/sw.js tests"
   },
   "devDependencies": {
     "prettier": "^3.10.3",

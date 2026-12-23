@@ -52,6 +52,11 @@ flowchart LR
 
 More detail: [architecture](docs/ARCHITECTURE.md), [data format](docs/DATA.md), [research method](docs/METHOD.md).
 
+## On a phone
+
+- **Android or iPhone:** open the site in the browser and choose "Add to Home screen". It then opens like an app and keeps the last edition for use without a connection.
+- **Android app:** the source is in [`android/`](android/README.md).
+
 ## Run it yourself
 
 ```bash
@@ -73,6 +78,8 @@ site/            The website, deployed as it is
   js/signals.js    Announcement readings and calculators
   js/views.js      One function per page
   js/app.js        Routing, events and saved items
+  sw.js            Keeps a copy for use without a connection
+android/         The Android app
 scripts/         Data checks
 tests/           Browser tests
 docs/            Architecture, data format and method

@@ -26,6 +26,12 @@ The scripts share one global scope, so there is no bundler. Load order matters: 
 
 Both use the same item ids, so ids must never change once they are published.
 
+## Phones and offline use
+
+`manifest.webmanifest` lets a phone install the site like an app. `sw.js` is a service worker: it asks the network first and keeps a copy of each file, so the last edition still opens without a connection. Neither runs inside claude.ai.
+
+The Android app in `android/` is a small shell around the public site. It holds no content of its own, so the daily update reaches it without a new release.
+
 ## Safety
 
 - Every value from the data files is escaped before it is added to the page.

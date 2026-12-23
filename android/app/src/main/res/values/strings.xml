@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MarketAtlas India</string>
+    <string name="offline">The first visit needs an internet connection. After that, the last edition opens without one.</string>
+    <string name="retry">Try again</string>
+</resources>

@@ -1,0 +1,23 @@
+{
+  "id": "/MarketAtlas-India/",
+  "name": "MarketAtlas India",
+  "short_name": "MarketAtlas",
+  "description": "Indian and global markets, companies, deals and annual reports in one place, with a source beside every item.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf5e9",
+  "theme_color": "#faf5e9",
+  "categories": ["finance", "education"],
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Company", "url": "./#company" },
+    { "name": "Deals", "url": "./#deals" },
+    { "name": "Recall", "url": "./#recall" }
+  ]
+}

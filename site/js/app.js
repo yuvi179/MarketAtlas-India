@@ -278,6 +278,19 @@ function refresh() {
     }
   }
 }
+// An app or tab left open for hours gets the new edition when the reader returns to it.
+let loaded = 0;
+document.addEventListener('visibilitychange', async () => {
+  if (document.hidden || !D || Date.now() - loaded < 3 * 36e5) return;
+  loaded = Date.now();
+  try {
+    const next = await (await fetch('data.json')).json();
+    if (next.updated === D.updated) return;
+    D = next;
+    if (['about', 'sectors', 'reports'].includes(view())) draw();
+    else refresh();
+  } catch {}
+});
 async function start(h) {
   if (h && h.st) st = { ...st, ...h.st };
   window.claude?.hot?.snapshot?.(() => ({ st }));
@@ -289,6 +302,7 @@ async function start(h) {
       profiles = await fetch('companies.json')
         .then((x) => (x.ok ? x.json() : []))
         .catch(() => []);
+    loaded = Date.now();
     draw();
     connect();
   } catch {
@@ -297,3 +311,4 @@ async function start(h) {
   }
 }
 window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data);
+if (!LIVE && 'serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});

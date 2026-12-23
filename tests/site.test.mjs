@@ -14,6 +14,7 @@ const TYPES = {
   '.json': 'application/json',
   '.svg': 'image/svg+xml',
   '.png': 'image/png',
+  '.webmanifest': 'application/manifest+json',
 };
 const VIEWS = ['today', 'company', 'news', 'signals', 'deals', 'sectors', 'reports', 'recall', 'about'];
 let server, browser, base;
@@ -125,4 +126,36 @@ test('the deal calculators give the expected answers', async () => {
   const page = await open('signals');
   assert.match(await text(page, '#o-arb'), /95% chance/);
   assert.match(await text(page, '#o-dil'), /Holders keep 91\.1%/);
+});
+
+test('the site opens without a connection after the first visit', async () => {
+  const page = await open('today');
+  await page.evaluate(() => navigator.serviceWorker.ready);
+  await page.waitForFunction(() => navigator.serviceWorker.controller);
+  const client = await page.createCDPSession();
+  const worker = await page.browserContext().waitForTarget((t) => t.type() === 'service_worker');
+  const offline = { offline: true, latency: 0, downloadThroughput: -1, uploadThroughput: -1 };
+  for (const c of [client, await worker.createCDPSession()]) {
+    await c.send('Network.enable');
+    await c.send('Network.emulateNetworkConditions', offline);
+  }
+  await assert.rejects(page.evaluate(() => fetch('js/not-saved.js')));
+  await page.goto(`${base}#company`);
+  await page.reload({ waitUntil: 'domcontentloaded' });
+  await page.waitForSelector('#app h1');
+  assert.match(await text(page, 'h1'), /company/);
+});
+
+test('the site can be installed as an app', async () => {
+  const page = await open('today');
+  const client = await page.createCDPSession();
+  const { errors, url } = await client.send('Page.getAppManifest');
+  assert.match(url, /manifest\.webmanifest$/);
+  assert.deepEqual(errors, []);
+  const { installabilityErrors } = await client.send('Page.getInstallabilityErrors');
+  const known = ['in-incognito']; // each test uses a private window
+  assert.deepEqual(
+    installabilityErrors.map((e) => e.errorId).filter((e) => !known.includes(e)),
+    [],
+  );
 });

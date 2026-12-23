@@ -268,7 +268,7 @@ function partA(c) {
   const a = c.a;
   if (!a) return '';
   if (!a.found)
-    return `<div class="wait"><p>${esc(a.message || 'I could not find a listed company with that name.')}</p><div class="chips">${arr(
+    return `<div class="wait"><p>${esc(a.message || 'No listed company with that name was found.')}</p><div class="chips">${arr(
       a.options,
     )
       .slice(0, 4)
@@ -341,7 +341,7 @@ function partB2(c) {
           .join(
             '',
           )}</ul>${b.report.watch ? `<p class="so"><strong>Watch.</strong> ${esc(b.report.watch)}</p>` : ''}<p class="s" style="margin-top:8px">${ref(b.report.url, s)}</p>`
-      : '<h2>Annual report</h2><p>I did not find annual report insights I could source.</p>'
+      : '<h2>Annual report</h2><p>No annual report points with a source are available yet.</p>'
   }</div>
   <div>${
     arr(b.risks).length

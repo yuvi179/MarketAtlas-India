@@ -208,7 +208,7 @@
    ]
   ]
  ],
- "worldNote": "AP also reports gains of at least 1% in the UK, Hong Kong and South Korea. DAX, Shanghai and Tokyo closing levels are left out because I could not confirm them.",
+ "worldNote": "AP also reports gains of at least 1% in the UK, Hong Kong and South Korea. DAX, Shanghai and Tokyo closing levels are left out because they could not be confirmed.",
  "top": [
   "lt-jv",
   "vedanta-buyback",
@@ -1570,7 +1570,7 @@
    ],
    "insights": [
     "Digital services EBITDA grew 17.8%, faster than oil to chemicals at 10.1% and retail at 7.7%.",
-    "EBITDA margin was about 17.7%, and net debt about 0.6 times EBITDA (my calculation)."
+    "EBITDA margin was about 17.7%, and net debt about 0.6 times EBITDA (calculated here)."
    ],
    "watch": "Oil and gas EBITDA fell 10.1% as output at the KG D6 block declined.",
    "q": "Which part of Reliance grew EBITDA fastest in 2025–26?",
@@ -1609,7 +1609,7 @@
     ]
    ],
    "insights": [
-    "Deposits grew faster than loans. Loans were about 95% of deposits (my calculation).",
+    "Deposits grew faster than loans. Loans were about 95% of deposits (calculated here).",
     "Gross bad loans were 1.15%, return on assets 1.94% and return on equity 14.3%."
    ],
    "watch": "Watch margins and the loan-to-deposit ratio. The report also stresses AI with controls.",
@@ -1729,7 +1729,7 @@
     ]
    ],
    "insights": [
-    "The order book covers about 2.6 years of revenue (my calculation).",
+    "The order book covers about 2.6 years of revenue (calculated here).",
     "It has started Lakshya 2031, a new five-year plan."
    ],
    "watch": "More than half of the order book is outside India, so foreign project risk matters.",
@@ -1810,7 +1810,7 @@
    ],
    "insights": [
     "Innovative medicines reached 22% of sales, and passed generics within US sales for the first time.",
-    "EBITDA margin was about 30% (my calculation). India sales rose 14%."
+    "EBITDA margin was about 30% (calculated here). India sales rose 14%."
    ],
    "watch": "The US FDA gave the Halol and Baska plants its “Official Action Indicated” status.",
    "q": "What is changing in Sun Pharma’s US business?",
@@ -2123,7 +2123,7 @@
    "type": "Share sale to institutions",
    "title": "Cholamandalam seeks up to ₹5,000 crore of new capital",
    "fact": "Up to ₹3,000 crore comes from shares and ₹2,000 crore from debentures that must convert by December 2029. The indicative share price was ₹1,730.",
-   "move": "The indicative price was 0.75% below the ₹1,743 close. I did not find a confirmed move after the launch.",
+   "move": "The indicative price was 0.75% below the ₹1,743 close. No confirmed move after the launch was found.",
    "shares": "A discount below 1% suggests institutions were willing buyers. Lenders need capital to grow, so dilution here can fund growth.",
    "deal": "More capital gives a lender room to buy loan books or smaller rivals, but it has only given general uses.",
    "tilt": "Mixed",
@@ -2324,7 +2324,7 @@
    "type": "Planned listing",
    "title": "Tata Sons promised a listing that its main owner opposes",
    "fact": "It told the RBI it will list within 180 days of shareholder approval. Tata Trusts own about two-thirds, and their chairman Noel Tata opposes the plan.",
-   "move": "Tata Sons is not listed, and I did not check how listed Tata companies moved.",
+   "move": "Tata Sons is not listed, so it has no share price to watch.",
    "shares": "A listing would put a public price on the stakes Tata Sons holds in listed companies such as TCS. That can change how investors value the group.",
    "deal": "Shapoorji Pallonji Group owns 18.4% and was reported in August to be discussing ways to sell. A listing would give it a market to sell into.",
    "tilt": "Mixed",
@@ -2360,7 +2360,7 @@
    "type": "Exclusive talks",
    "title": "ITC is in exclusive talks to buy tea brand Vahdam",
    "fact": "Media reports value Vahdam at about ₹1,200 crore. It had revenue of ₹350 crore in FY26, so the price is about 3.4 times revenue.",
-   "move": "I did not find a confirmed share price reaction.",
+   "move": "No confirmed share price reaction was found.",
    "shares": "The purchase is small for ITC, so it should not move the shares much by itself. It shows where ITC wants to grow.",
    "deal": "Exclusivity means the seller stops talking to others for a set time. It is one of the strongest signs before a signed agreement, though talks can still fail.",
    "tilt": "Mixed",
@@ -2506,5 +2506,5 @@
    "https://www.bseindia.com/corporates/ann.html"
   ]
  ],
- "updated": "2026-12-24T04:26:36+05:30"
+ "updated": "2026-12-24T04:39:47+05:30"
 }

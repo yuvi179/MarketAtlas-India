@@ -8,7 +8,8 @@ An AI research run starts at 7:10 AM India time every day.
 2. Open the source of each new item. Check the date, the year and every figure.
 3. Write a short summary in plain words, a line on why it matters and a link to the source.
 4. Update deals already on the site when their status changes.
-5. Run the checks. The site deploys only if they pass.
+5. Move stories older than 45 days to the archive, where readers can still find them by month.
+6. Run the checks. The site deploys only if they pass.
 
 On weekends and market holidays the last market figures stay, and the news is still refreshed.
 

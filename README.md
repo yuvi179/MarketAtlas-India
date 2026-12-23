@@ -17,7 +17,7 @@ Financial news is spread across papers, exchange filings, annual reports and dea
 | --- | --- |
 | **Today** | The market close, sector moves, six stories to know and dates to watch |
 | **Company** | A one-page profile with valuation, five years of results, competitors, news and annual report points |
-| **News** | Stories across Indian sectors, with search and filters |
+| **News** | Stories across Indian sectors, with search, filters and an archive by month |
 | **Signals** | What an announcement may mean for the share price or a deal, and three calculators |
 | **Deals** | A tracker with terms, the logic of each deal and space for your own view |
 | **Sectors** | What moves each sector and how bankers value it |

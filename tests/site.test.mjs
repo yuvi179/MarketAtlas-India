@@ -17,6 +17,7 @@ const TYPES = {
   '.webmanifest': 'application/manifest+json',
 };
 const VIEWS = ['today', 'company', 'news', 'signals', 'deals', 'sectors', 'reports', 'recall', 'about'];
+let override = {}; // test files served in place of the real ones
 let server, browser, base;
 
 before(async () => {
@@ -26,7 +27,7 @@ before(async () => {
       path.normalize(new URL(req.url, 'http://x').pathname).replace(/\/$/, '/index.html'),
     );
     try {
-      const body = await readFile(file);
+      const body = override[path.relative(SITE, file)] ?? (await readFile(file));
       res.setHeader('content-type', TYPES[path.extname(file)] ?? 'application/octet-stream').end(body);
     } catch {
       res.writeHead(404).end();
@@ -158,4 +159,27 @@ test('the site can be installed as an app', async () => {
     installabilityErrors.map((e) => e.errorId).filter((e) => !known.includes(e)),
     [],
   );
+});
+
+test('older news loads when a month is chosen', async () => {
+  const data = JSON.parse(await readFile(path.join(SITE, 'data.json'), 'utf8'));
+  const old = { ...data.news[0], id: 'old-story', date: '2025-01-15', title: 'A story from last year' };
+  override = {
+    'data.json': JSON.stringify({ ...data, archive: { '2025-01': 1 } }),
+    'archive/2025-01.json': JSON.stringify([old]),
+  };
+  try {
+    const page = await open('news');
+    assert.doesNotMatch(await text(page, '#news'), /A story from last year/);
+    await page.select('#nmonth', '2025-01');
+    await page.waitForSelector('[data-keep="old-story"]');
+    assert.equal((await page.$$('#news article')).length, 1);
+    await page.click('[data-keep="old-story"]');
+    await page.waitForFunction(() => localStorage.getItem('marketatlas:keep_old-story'));
+    await page.select('#nmonth', 'all');
+    await page.waitForFunction(() => document.querySelectorAll('#news article').length > 1);
+    assert.deepEqual(page.errors, []);
+  } finally {
+    override = {};
+  }
 });

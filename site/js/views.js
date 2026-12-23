@@ -56,7 +56,7 @@ ${LIVE ? `<section><h2>Read any announcement</h2><p style="margin-top:10px">Past
         .sort()
         .map((x) => `<option${st[k] === x ? ' selected' : ''}>${esc(x)}</option>`)
         .join('');
-    return `<h1>News across Indian sectors</h1><p style="margin-top:12px">Company announcements, policy and the global stories that affect India. Add a story to recall and it joins your quiz.</p><div class="tools"><label>Search<input id="nfind" type="search" placeholder="Company or topic" value="${esc(st.nfind)}"></label><label>Sector<select id="nsector">${sel('nsector', 'sector', 'All sectors')}</select></label><label>Region<select id="nregion">${sel('nregion', 'region', 'India and global')}</select></label></div><div class="stories" id="news"></div><section><h2>Read more at the source</h2><p class="chips">${arr(
+    return `<h1>News across Indian sectors</h1><p style="margin-top:12px">Company announcements, policy and the global stories that affect India. Add a story to recall and it joins your quiz. Older stories stay here, so pick a month to look back.</p><div class="tools"><label>Search<input id="nfind" type="search" placeholder="Company or topic" value="${esc(st.nfind)}"></label><label>Sector<select id="nsector">${sel('nsector', 'sector', 'All sectors')}</select></label><label>Region<select id="nregion">${sel('nregion', 'region', 'India and global')}</select></label><label>Period<select id="nmonth">${months()}</select></label></div><div class="stories" id="news"></div><section><h2>Read more at the source</h2><p class="chips">${arr(
       D.reading,
     )
       .map((x) => `<a href="${esc(x[1])}">${esc(x[0])}</a>`)
@@ -147,20 +147,60 @@ function list() {
       .join('') ||
     `<p>${st.mine ? 'You have not saved any notes that match.' : 'No deals match. Clear a filter or try another word.'}</p>`;
 }
+// Older stories sit in archive/<month>.json. A month loads only when the reader asks for it.
+let older = {};
+const allNews = () => [...D.news, ...Object.values(older).flat()];
+const months = () => {
+  const list = [...new Set([...D.news.map((n) => n.date.slice(0, 7)), ...Object.keys(D.archive || {})])];
+  return [
+    ['', 'Recent news'],
+    ...list
+      .sort()
+      .reverse()
+      .map((m) => [m, date(m + '-01', { month: 'long', year: 'numeric' })]),
+    ['all', 'All news'],
+  ]
+    .map(([v, t]) => `<option value="${esc(v)}"${st.nmonth === v ? ' selected' : ''}>${esc(t)}</option>`)
+    .join('');
+};
+async function loadOlder(list) {
+  await Promise.all(
+    list.map(async (m) => {
+      const r = await fetch(`archive/${m}.json`);
+      if (!r.ok) throw Error(m);
+      older[m] = await r.json();
+    }),
+  );
+}
 function newsList() {
   const el = document.getElementById('news');
   if (!el) return;
-  const f = st.nfind.toLowerCase();
+  const need = Object.keys(D.archive || {}).filter(
+    (m) => !older[m] && (st.nmonth === 'all' || st.nmonth === m),
+  );
+  if (need.length) {
+    el.innerHTML = '<p role="status">Loading older stories…</p>';
+    loadOlder(need).then(newsList, () => {
+      el.innerHTML =
+        '<p role="alert">The older stories did not load. Check your connection, then choose the period again.</p>';
+    });
+    return;
+  }
+  const MOST = 150,
+    f = st.nfind.toLowerCase(),
+    from = st.nmonth ? allNews().filter((n) => st.nmonth === 'all' || n.date.startsWith(st.nmonth)) : D.news;
+  const found = from
+    .filter(
+      (n) =>
+        (!f || JSON.stringify(n).toLowerCase().includes(f)) &&
+        (!st.nsector || n.sector === st.nsector) &&
+        (!st.nregion || n.region === st.nregion),
+    )
+    .sort((a, b) => b.date.localeCompare(a.date));
   el.innerHTML =
-    D.news
-      .filter(
-        (n) =>
-          (!f || JSON.stringify(n).toLowerCase().includes(f)) &&
-          (!st.nsector || n.sector === st.nsector) &&
-          (!st.nregion || n.region === st.nregion),
-      )
-      .sort((a, b) => b.date.localeCompare(a.date))
-      .map(story)
-      .join('') || '<p>No stories match. Clear a filter or try another word.</p>';
+    (found.length > MOST
+      ? `<p class="s" style="grid-column:1/-1">Showing the latest ${MOST} of ${found.length} stories. Search or pick a month to see the others.</p>`
+      : '') + found.slice(0, MOST).map(story).join('') ||
+    '<p>No stories match. Clear a filter or try another word.</p>';
 }
 const view = () => (VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'today');

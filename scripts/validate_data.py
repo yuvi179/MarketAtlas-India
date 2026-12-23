@@ -63,6 +63,30 @@ def check_items(data, today):
                 fail(kind, f"India share {share:.0%} is outside {INDIA_SHARE[0]:.0%} to {INDIA_SHARE[1]:.0%}")
 
 
+def check_archive(data, today):
+    """Older stories live in site/archive/<month>.json, and data["archive"] counts them."""
+    counts = data.get("archive", {})
+    files = {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in (SITE / "archive").glob("*.json")}
+    if counts != {month: len(items) for month, items in files.items()}:
+        fail("archive", "the counts in data.json do not match the files in site/archive")
+    seen = {n["id"] for n in data["news"]}
+    for month, items in files.items():
+        for item in items:
+            where = f"archive/{month}/{item.get('id', '?')}"
+            for field in NEEDS["news"]:
+                if not item.get(field):
+                    fail(where, f"missing {field}")
+            check_date(where, item.get("date"), today)
+            if not str(item.get("date")).startswith(month):
+                fail(where, "is in the wrong month")
+            if not is_link(item.get("source")):
+                fail(where, "every item needs a named https source")
+            if item.get("id") in seen:
+                fail(where, "duplicate id")
+            seen.add(item.get("id"))
+    print(f"archive  {sum(counts.values()):3} older stories")
+
+
 def check_companies(path, today):
     if not path.exists():
         return
@@ -88,6 +112,7 @@ def main():
     data = json.loads((SITE / "data.json").read_text(encoding="utf-8"))
 
     check_items(data, now.date())
+    check_archive(data, now.date())
     check_companies(SITE / "companies.json", now.date())
     news_ids = {n["id"] for n in data["news"]}
     for top in data["top"]:

@@ -14,6 +14,9 @@
 | `news`, `deals`, `signals`, `reports`, `sectors` | The main lists |
 | `cards` | Extra quiz cards |
 | `guide` | How common announcements are usually read |
+| `archive` | How many older stories each month file holds, such as `{"2026-11": 12}` |
+
+`python3 scripts/archive_news.py` moves stories older than 45 days to `site/archive/<month>.json`. They stay on the News page under Period, and load only when a reader picks the month. No story is deleted.
 
 ## Items
 

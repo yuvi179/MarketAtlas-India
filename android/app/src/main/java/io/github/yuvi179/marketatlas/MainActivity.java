@@ -1,5 +1,6 @@
 package io.github.yuvi179.marketatlas;
 
+import android.annotation.SuppressLint;
 import android.app.Activity;
 import android.content.ActivityNotFoundException;
 import android.content.Intent;
@@ -76,6 +77,7 @@ public class MainActivity extends Activity {
     }
 
     /** Used up to Android 12. Later versions call the callback set in {@link #updateBack()}. */
+    @SuppressLint("GestureBackNavigation")
     @SuppressWarnings("deprecation")
     @Override
     public void onBackPressed() {

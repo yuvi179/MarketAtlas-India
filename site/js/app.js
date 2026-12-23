@@ -160,7 +160,7 @@ app.addEventListener('click', async (e) => {
   if (t.dataset.keep) {
     const id = t.dataset.keep,
       k = 'keep_' + id,
-      n = D.news.find((x) => x.id === id);
+      n = allNews().find((x) => x.id === id);
     t.disabled = true;
     try {
       if (saved[k]) {
@@ -287,6 +287,7 @@ document.addEventListener('visibilitychange', async () => {
     const next = await (await fetch('data.json')).json();
     if (next.updated === D.updated) return;
     D = next;
+    older = {};
     if (['about', 'sectors', 'reports'].includes(view())) draw();
     else refresh();
   } catch {}

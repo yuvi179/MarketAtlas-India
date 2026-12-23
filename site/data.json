@@ -1,0 +1,2510 @@
+{
+ "edition": "2026-12-23",
+ "headline": "Indian shares ended a two-day slide as oil fell, but IT held them back",
+ "figures": [
+  {
+   "name": "Nifty 50",
+   "value": "25,526",
+   "move": "+0.24%",
+   "source": [
+    "HDFC Sky",
+    "https://hdfcsky.com/news/market-close-report-today-december-23-2026-sensex-nifty-snap-two-day-losing-streak-as-crude-oil-reverses-gains"
+   ]
+  },
+  {
+   "name": "Sensex",
+   "value": "82,965.33",
+   "move": "+0.16%",
+   "source": [
+    "HDFC Sky",
+    "https://hdfcsky.com/news/market-close-report-today-december-23-2026-sensex-nifty-snap-two-day-losing-streak-as-crude-oil-reverses-gains"
+   ]
+  },
+  {
+   "name": "Rupees per dollar",
+   "value": "92.845",
+   "move": "from 92.79",
+   "source": [
+    "Business Recorder / Reuters",
+    "https://www.brecorder.com/news/40454991/indian-rupee-dips-as-year-end-flows-oil-worries-pinch"
+   ]
+  },
+  {
+   "name": "Brent crude",
+   "value": "$88.13",
+   "move": "−3.5%",
+   "note": "Afternoon in New York",
+   "source": [
+    "AP via Korea Times",
+    "https://www.koreatimes.co.kr/world/20261224/wall-street-drifts-in-its-last-full-day-of-trading-this-week"
+   ]
+  },
+  {
+   "name": "India inflation, November",
+   "value": "6.17%",
+   "move": "from 6.09%",
+   "source": [
+    "Sahi",
+    "https://www.sahi.com/news/india-nov-cpi-inflation-rises-to-6-17-vs-6-09-previous"
+   ]
+  },
+  {
+   "name": "RBI repo rate",
+   "value": "6.00%",
+   "move": "+0.50 points in December",
+   "source": [
+    "BasisPoint",
+    "https://basispointdatametricx.substack.com/p/week-in-numbers-rbi-revises-gdp-cpi"
+   ]
+  }
+ ],
+ "chart": {
+  "title": "One-day move by Nifty sector index",
+  "rows": [
+   [
+    "Realty",
+    1.02
+   ],
+   [
+    "Auto",
+    0.97
+   ],
+   [
+    "PSU Bank",
+    0.92
+   ],
+   [
+    "Media",
+    0.84
+   ],
+   [
+    "FMCG",
+    0.62
+   ],
+   [
+    "Pharma",
+    0.6
+   ],
+   [
+    "Financial Services",
+    0.45
+   ],
+   [
+    "Bank",
+    0.4
+   ],
+   [
+    "Energy",
+    0.21
+   ],
+   [
+    "Metal",
+    0.13
+   ],
+   [
+    "IT",
+    -1.28
+   ]
+  ],
+  "source": [
+   "DSIJ",
+   "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-and-sensex-end-higher-realty-stocks-gain-102-it-falls-128-61156"
+  ]
+ },
+ "flows": "On Tuesday, foreign investors sold ₹2,534 crore of Indian shares and domestic institutions bought ₹3,331 crore (provisional).",
+ "flowsSource": [
+  "HDFC Sky",
+  "https://hdfcsky.com/news/market-close-report-today-december-23-2026-sensex-nifty-snap-two-day-losing-streak-as-crude-oil-reverses-gains"
+ ],
+ "world": [
+  [
+   "DAX",
+   "Germany",
+   1.41,
+   null,
+   [
+    "The Edge",
+    "https://edgeconsultancykw.com/europe-market-wrap-23-december-2026/"
+   ]
+  ],
+  [
+   "Nasdaq",
+   "US",
+   1.14,
+   "25,028.96",
+   [
+    "Vista Partners",
+    "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
+   ]
+  ],
+  [
+   "CAC 40",
+   "France",
+   1.07,
+   "8,355.68",
+   [
+    "ad-hoc-news",
+    "https://www.ad-hoc-news.de/boerse/news/marktberichte/cac-40-closes-1-07-prozent-higher-at-8-355-68-on-wednesday/70698259"
+   ]
+  ],
+  [
+   "S&P 500",
+   "US",
+   0.82,
+   "7,378.44",
+   [
+    "Vista Partners",
+    "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
+   ]
+  ],
+  [
+   "Dow",
+   "US",
+   0.65,
+   "50,106.46",
+   [
+    "Vista Partners",
+    "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
+   ]
+  ],
+  [
+   "Nifty 50",
+   "India",
+   0.24,
+   "25,526",
+   [
+    "HDFC Sky",
+    "https://hdfcsky.com/news/market-close-report-today-december-23-2026-sensex-nifty-snap-two-day-losing-streak-as-crude-oil-reverses-gains"
+   ]
+  ],
+  [
+   "Sensex",
+   "India",
+   0.16,
+   "82,965.33",
+   [
+    "HDFC Sky",
+    "https://hdfcsky.com/news/market-close-report-today-december-23-2026-sensex-nifty-snap-two-day-losing-streak-as-crude-oil-reverses-gains"
+   ]
+  ],
+  [
+   "Shanghai",
+   "China",
+   -0.7,
+   null,
+   [
+    "AP via Korea Times",
+    "https://www.koreatimes.co.kr/world/20261224/wall-street-drifts-in-its-last-full-day-of-trading-this-week"
+   ]
+  ],
+  [
+   "Tokyo",
+   "Japan",
+   -1.3,
+   null,
+   [
+    "AP via Korea Times",
+    "https://www.koreatimes.co.kr/world/20261224/wall-street-drifts-in-its-last-full-day-of-trading-this-week"
+   ]
+  ]
+ ],
+ "worldNote": "AP also reports gains of at least 1% in the UK, Hong Kong and South Korea. DAX, Shanghai and Tokyo closing levels are left out because I could not confirm them.",
+ "top": [
+  "lt-jv",
+  "vedanta-buyback",
+  "core-nov",
+  "cpi-nov",
+  "g-oil",
+  "g-pce"
+ ],
+ "calendar": [
+  [
+   "2026-12-24",
+   "Carlsberg India lists on NSE and BSE",
+   "See whether 64.75 times subscription turns into a listing gain.",
+   [
+    "Chittorgarh",
+    "https://www.chittorgarh.com/news-detail/ipo/ipo-allotment/carlsberg-india-ipo/33192/"
+   ]
+  ],
+  [
+   "2026-12-24",
+   "Deadline for the Imperial Brands bid",
+   "5 pm London time. The bidders commit, walk away or get an extension.",
+   [
+    "Altria release",
+    "https://finance.yahoo.com/markets/stocks/articles/altria-announces-best-final-offer-133800417.html"
+   ]
+  ],
+  [
+   "2026-12-25",
+   "Christmas",
+   "NSE, BSE and major global markets are closed.",
+   [
+    "Marketcalls",
+    "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-19-december-2026.html"
+   ]
+  ],
+  [
+   "2026-12-29",
+   "Record date for the Vedanta Aluminium buyback",
+   "Only holders on this date can tender shares at ₹425.",
+   [
+    "Business Today",
+    "https://www.businesstoday.in/markets/stocks/story/vedanta-aluminium-share-buyback-10-things-investors-should-know-575178-2026-12-23"
+   ]
+  ],
+  [
+   "2026-12-31",
+   "Comments close on the RBI’s NBFC takeover rules",
+   "The final version will affect deals for lenders.",
+   [
+    "FF News",
+    "https://ffnews.com/news/rbi-proposes-stricter-fit-and-proper-rules-for-nbfc-acquisitions-de951392"
+   ]
+  ],
+  [
+   "2027-01-15",
+   "BLS International shareholder vote",
+   "Look for the use of the ₹975 crore it wants to raise.",
+   [
+    "StockWatch",
+    "https://www.stockwatch.live/in/reports/bls-board-clears-a-975-cr-preferential-issue-at-242-full-conversion-would-add-about-98-to-the-share-count-ebab98c0-4623-4a87-95ac-39a2f616e981"
+   ]
+  ],
+  [
+   "2027-01-21",
+   "Next Bombay High Court hearing on Tata Sons",
+   "The outcome affects whether and when it can list.",
+   [
+    "The Federal",
+    "https://thefederal.com/category/personal-finance/ipo-india-tata-sons-oyo-carlsberg-svatantra-listing-266125"
+   ]
+  ],
+  [
+   "2027-01-22",
+   "Intesa’s offer for Monte dei Paschi closes",
+   "Watch whether acceptances approach 90%.",
+   [
+    "The Italy Desk",
+    "https://theitalydesk.substack.com/p/intesa-makes-its-final-offer-for"
+   ]
+  ],
+  [
+   "2027-01-27",
+   "US Federal Reserve decision",
+   "Futures put the chance of another quarter-point rise at about 83%.",
+   [
+    "Tradoshi",
+    "https://tradoshi.com/en/blog/fed-meeting-dates-economic-calendar"
+   ]
+  ],
+  [
+   "2027-02-05",
+   "Reserve Bank of India decision",
+   "The meeting starts on 3 February. The repo rate is 6% after December’s rise.",
+   [
+    "Potoos Research",
+    "https://www.potoosresearch.in/news/rbi-mpc-meeting-2-to-4-december-2026/"
+   ]
+  ]
+ ],
+ "news": [
+  {
+   "id": "it-lag",
+   "date": "2026-12-23",
+   "region": "India",
+   "sector": "IT",
+   "title": "Nifty IT fell 1.28% as Tech Mahindra and TCS slipped",
+   "text": "Tech Mahindra lost 3.14% and TCS 1.42%. Most other sector indices rose.",
+   "so": "IT earns much of its revenue abroad, so US technology spending and rates matter more than Indian demand.",
+   "source": [
+    "HDFC Sky",
+    "https://hdfcsky.com/news/market-close-report-today-december-23-2026-sensex-nifty-snap-two-day-losing-streak-as-crude-oil-reverses-gains"
+   ]
+  },
+  {
+   "id": "lt-jv",
+   "date": "2026-12-22",
+   "region": "India",
+   "sector": "Infrastructure",
+   "title": "L&T plans to buy out its Mitsubishi power partners",
+   "text": "It would pay ₹662 crore for the other 49% of two ventures, one making boilers and one turbines. Completion is expected by 31 March 2027.",
+   "so": "Full ownership gives L&T all of the profit and control over strategy.",
+   "source": [
+    "Equitymaster",
+    "https://equitymaster.com/indian-share-markets/12/23/2026/Sensex-Today-Trades-Lower--Nifty-Below-25450--Tech-Mahindra--Asian-Paints-Top-Losers"
+   ]
+  },
+  {
+   "id": "vedanta-buyback",
+   "date": "2026-12-22",
+   "region": "India",
+   "sector": "Metals",
+   "title": "Vedanta Aluminium approved a ₹3,400 crore buyback",
+   "text": "It will buy up to 8 crore shares at ₹425 each, about 2.05% of equity.",
+   "so": "A buyback returns cash and lifts earnings per share if profit holds. Ask whether the cash had a better use.",
+   "source": [
+    "Equitymaster",
+    "https://equitymaster.com/indian-share-markets/12/23/2026/Sensex-Today-Trades-Lower--Nifty-Below-25450--Tech-Mahindra--Asian-Paints-Top-Losers"
+   ]
+  },
+  {
+   "id": "bel-orders",
+   "date": "2026-12-23",
+   "region": "India",
+   "sector": "Defence",
+   "title": "Bharat Electronics won ₹1,035 crore of new orders",
+   "text": "They cover electronic warfare systems, communication equipment, tank sub-systems and voting machines.",
+   "so": "For defence companies, order inflow is an early signal of future revenue.",
+   "source": [
+    "Indian Masterminds",
+    "https://indianmasterminds.com/news/bel-secures-orders-worth-1035-crore-defence-electronics-evms-260739/"
+   ]
+  },
+  {
+   "id": "core-nov",
+   "date": "2026-12-23",
+   "region": "India",
+   "sector": "Economy",
+   "title": "Core sector growth slowed to 4.5% in November",
+   "text": "October’s figure was 11.6%. Steel output rose 4.6% and electricity 12%, while cement declined.",
+   "so": "Weak cement output can point to softer construction demand.",
+   "source": [
+    "SMM",
+    "https://news.metal.com/newscontent/BOVPHWBXKHXFMTV4GYHKDK3EEWPTVHF2IQEM7VY-smm-steel-indias-steel-production-up-46-in-november-core-sector-output-up-45"
+   ]
+  },
+  {
+   "id": "rupee",
+   "date": "2026-12-23",
+   "region": "India",
+   "sector": "Economy",
+   "title": "The rupee closed weaker at 92.845 per dollar",
+   "text": "Year-end dollar demand and high oil prices weighed. State-run banks sold dollars, which limited the fall near 93.",
+   "so": "A weaker rupee helps exporters and raises the cost of imports and foreign debt.",
+   "source": [
+    "Business Recorder / Reuters",
+    "https://www.brecorder.com/news/40454991/indian-rupee-dips-as-year-end-flows-oil-worries-pinch"
+   ]
+  },
+  {
+   "id": "drreddy",
+   "date": "2026-12-22",
+   "region": "India",
+   "sector": "Pharma",
+   "title": "Dr Reddy’s received an FDA letter on its Hyderabad biologics plant",
+   "text": "The letter follows the company’s response to an inspection. Dr Reddy’s says commercial production is unaffected.",
+   "so": "US plant compliance can delay approvals, so bankers check it closely in pharma due diligence.",
+   "source": [
+    "Elets eHealth",
+    "https://ehealth.eletsonline.com/2026/12/dr-reddys-usfda-paal-biologics/"
+   ]
+  },
+  {
+   "id": "lupin",
+   "date": "2026-12-22",
+   "region": "India",
+   "sector": "Pharma",
+   "title": "Lupin won US approval for a generic of Trintellix",
+   "text": "As a first-to-file applicant, it gets 180 days of shared generic exclusivity once sales begin.",
+   "so": "That window has fewer competitors, so generic makers usually earn their best margins then.",
+   "source": [
+    "Elets eHealth",
+    "https://ehealth.eletsonline.com/2026/12/lupin-vortioxetine-usfda-approval/"
+   ]
+  },
+  {
+   "id": "svatantra",
+   "date": "2026-12-23",
+   "region": "India",
+   "sector": "IPOs",
+   "title": "Svatantra Microfin listed at a premium of about 2%",
+   "text": "The Ananya Birla-led microlender began trading on a day of modest market gains.",
+   "so": "A small listing gain suggests the issue was priced close to what the market would pay.",
+   "source": [
+    "India TV",
+    "https://www.indiatvnews.com/business/markets/ananya-birla-led-svatantra-microfin-shares-debut-at-2-premium-over-ipo-price-gains-post-listing-2026-12-23-1062609"
+   ]
+  },
+  {
+   "id": "carlsberg",
+   "date": "2026-12-23",
+   "region": "India",
+   "sector": "IPOs",
+   "title": "Carlsberg India lists on 24 December after 64.75 times subscription",
+   "text": "The ₹3,673 crore issue is priced at ₹404 to ₹425 a share. Kotak Mahindra Capital is the lead manager.",
+   "so": "It is entirely an offer for sale, so the money goes to the selling shareholder and not to the company.",
+   "source": [
+    "Chittorgarh",
+    "https://www.chittorgarh.com/news-detail/ipo/ipo-allotment/carlsberg-india-ipo/33192/"
+   ]
+  },
+  {
+   "id": "vi-5g",
+   "date": "2026-12-23",
+   "region": "India",
+   "sector": "Telecom",
+   "title": "Vodafone Idea raised its entry price for unlimited 5G",
+   "text": "The plan goes from ₹299 to ₹349 in ten telecom circles.",
+   "so": "Higher entry prices are one way to lift average revenue per user, the key telecom metric.",
+   "source": [
+    "TelecomTalk",
+    "https://telecomtalk.info/"
+   ]
+  },
+  {
+   "id": "rbi-penalty",
+   "date": "2026-12-23",
+   "region": "India",
+   "sector": "Banks",
+   "title": "The RBI fined 14 banks a total of about ₹6.62 crore",
+   "text": "Union Bank of India had the largest fine, at ₹95.40 lakh. The date of the orders is not given.",
+   "so": "The sums are small. The signal about compliance matters more than the cost.",
+   "source": [
+    "Guidely",
+    "https://guidely.in/current-affairs/daily-current-affairs-23rd-december-2026"
+   ]
+  },
+  {
+   "id": "rbi-nbfc",
+   "date": "2026-12-11",
+   "region": "India",
+   "sector": "Banks",
+   "title": "The RBI proposed tougher checks on buyers of NBFCs",
+   "text": "Draft rules tighten the “fit and proper” test for investors taking large stakes or control. Comments close on 31 December.",
+   "so": "Stricter approval can lengthen deals for shadow lenders and narrow the pool of buyers.",
+   "source": [
+    "FF News",
+    "https://ffnews.com/news/rbi-proposes-stricter-fit-and-proper-rules-for-nbfc-acquisitions-de951392"
+   ]
+  },
+  {
+   "id": "sdl-switch",
+   "date": "2026-12-23",
+   "region": "India",
+   "sector": "Banks",
+   "title": "The RBI held its first switch auction for state bonds",
+   "text": "It accepted ₹8,003 crore of bonds out of ₹10,800 crore notified.",
+   "so": "A switch replaces one bond with another, which can push repayments further into the future.",
+   "source": [
+    "Guidely",
+    "https://guidely.in/current-affairs/daily-current-affairs-23rd-december-2026"
+   ]
+  },
+  {
+   "id": "mnre",
+   "date": "2026-12-21",
+   "region": "India",
+   "sector": "Energy",
+   "title": "The government sought another ₹30,614 crore for renewables",
+   "text": "The request is in the first supplementary budget demands for 2026–27.",
+   "so": "Public money supports demand for solar, storage and grid companies.",
+   "source": [
+    "Power Peak Digest",
+    "https://powerpeakdigest.com/power-sector-news-roundup-for-december-22-2026/"
+   ]
+  },
+  {
+   "id": "ntpc-bess",
+   "date": "2026-12-21",
+   "region": "India",
+   "sector": "Energy",
+   "title": "NTPC revived a battery contract with G R Infraprojects",
+   "text": "It withdrew the termination of a 400 MWh storage project at Mouda, originally worth ₹413 crore.",
+   "so": "Storage lets the grid use solar power after sunset.",
+   "source": [
+    "Power Peak Digest",
+    "https://powerpeakdigest.com/power-sector-news-roundup-for-december-22-2026/"
+   ]
+  },
+  {
+   "id": "adani-nuclear",
+   "date": "2026-12-08",
+   "region": "India",
+   "sector": "Energy",
+   "title": "Adani Power set up a nuclear subsidiary for Odisha",
+   "text": "No project, capacity or investment figure has been disclosed.",
+   "so": "Treat it as an option on future projects until capital is committed.",
+   "source": [
+    "HDFC Sky",
+    "https://hdfcsky.com/news/adani-power-progressive-odisha-nuclear-energy-subsidiary"
+   ]
+  },
+  {
+   "id": "mahindra-price",
+   "date": "2026-12-03",
+   "region": "India",
+   "sector": "Auto",
+   "title": "Mahindra will raise SUV prices by up to 3.5% from January",
+   "text": "The average rise is about 1.5%. It cites higher commodity costs.",
+   "so": "Watch whether demand holds. That is the test of pricing power.",
+   "source": [
+    "Nation Press",
+    "https://www.nationpress.com/business/mahindra-suvs-to-cost-up-to-35percent-more-from-jan"
+   ]
+  },
+  {
+   "id": "auto-nov",
+   "date": "2026-12-04",
+   "region": "India",
+   "sector": "Auto",
+   "title": "Tata Motors’ electric car sales doubled in November",
+   "text": "It sold 15,892 electric cars, up 101%. Mahindra’s total sales rose 14% to 105,624.",
+   "so": "Monthly dispatch data gives an early read on the quarter’s revenue.",
+   "source": [
+    "Moneylife",
+    "https://www.moneylife.in/article/business-and-market-this-week/82368.html"
+   ]
+  },
+  {
+   "id": "realty-h1",
+   "date": "2026-12-06",
+   "region": "India",
+   "sector": "Real estate",
+   "title": "Listed developers sold about ₹98,400 crore of homes in six months",
+   "text": "Godrej Properties led with ₹16,659 crore. Oberoi more than tripled to ₹10,200 crore, while DLF fell to ₹4,457 crore from ₹15,757 crore.",
+   "so": "Pre-sales come before reported revenue, and they swing with the timing of launches.",
+   "source": [
+    "The Week",
+    "https://www.theweek.in/wire-updates/business/2026/12/06/india-s-29-big-listed-realty-firms-sell-properties-worth-rs-98-400-cr-in-h1-godrej-leads.html"
+   ]
+  },
+  {
+   "id": "fmcg-margin",
+   "date": "2026-11-19",
+   "region": "India",
+   "sector": "FMCG",
+   "title": "Consumer goods companies are selling more but earning less",
+   "text": "Volumes rose at companies such as Hindustan Unilever, Nestlé and Tata Consumer, helped by GST cuts and a weak base.",
+   "so": "Split growth into volume and price. Volume growth with falling margins points to cost pressure.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/magazine/deep-dive/story/fmcg-companies-are-selling-more-but-earning-less-heres-why-566803-2026-11-19"
+   ]
+  },
+  {
+   "id": "cpi-nov",
+   "date": "2026-12-14",
+   "region": "India",
+   "sector": "Economy",
+   "title": "India’s retail inflation rose to 6.17% in November",
+   "text": "That is up from 6.09% in October on this release. Food inflation was 9.04%.",
+   "so": "It is above the RBI’s 6% upper limit, which supports higher rates.",
+   "source": [
+    "Sahi",
+    "https://www.sahi.com/news/india-nov-cpi-inflation-rises-to-6-17-vs-6-09-previous"
+   ]
+  },
+  {
+   "id": "repo",
+   "date": "2026-12-04",
+   "region": "India",
+   "sector": "Economy",
+   "title": "The RBI raised the repo rate to 6% and lifted its growth forecast",
+   "text": "The half-point rise followed a quarter-point rise in October. It now expects 7.5% GDP growth in 2026–27.",
+   "so": "Higher rates lift borrowing costs, which matters most to property, autos and lenders.",
+   "source": [
+    "BasisPoint",
+    "https://basispointdatametricx.substack.com/p/week-in-numbers-rbi-revises-gdp-cpi"
+   ]
+  },
+  {
+   "id": "gdp-q2",
+   "date": "2026-11-30",
+   "region": "India",
+   "sector": "Economy",
+   "title": "India’s economy grew 7.9% in the July to September quarter",
+   "text": "Growth was 7.8% in the previous quarter.",
+   "so": "Strong growth with inflation near 6% gives the RBI room to keep tightening.",
+   "source": [
+    "BasisPoint",
+    "https://basispointdatametricx.substack.com/p/week-in-numbers-rbi-revises-gdp-cpi"
+   ]
+  },
+  {
+   "id": "jio-credit",
+   "date": "2026-12-15",
+   "region": "India",
+   "sector": "Banks",
+   "title": "Regulator cleared NB Holdings to buy up to 49.9% of Jio Credit",
+   "text": "The Competition Commission approved the investment, made by subscribing to new securities.",
+   "so": "Subscribing to new securities puts money into the company. Buying existing shares pays the seller.",
+   "source": [
+    "Perivis",
+    "https://blog.perivis.com/2026/12/15/cci-approves-acquisition-by-nb-holdings-corporation-of-up-to-49-90-shareholding-in-jio-credit-limited-by-way-of-subscription-to-securities/"
+   ]
+  },
+  {
+   "id": "g-dow",
+   "date": "2026-12-23",
+   "region": "Global",
+   "sector": "Markets",
+   "title": "The Dow closed back above 50,000",
+   "text": "The S&P 500 rose 0.82% and the Nasdaq 1.14% as chip shares recovered.",
+   "so": "A round number has no value of its own. Look at earnings and rates behind it.",
+   "source": [
+    "Vista Partners",
+    "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
+   ]
+  },
+  {
+   "id": "g-pce",
+   "date": "2026-12-23",
+   "region": "Global",
+   "sector": "Economy",
+   "title": "US inflation came in above forecasts at 3.8%",
+   "text": "Core PCE was 3.4%, a three-year high. Futures suggest about an 83% chance of a Fed rise in January.",
+   "so": "Higher US rates can pull foreign money out of India and weaken the rupee.",
+   "source": [
+    "Vista Partners",
+    "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
+   ]
+  },
+  {
+   "id": "g-oil",
+   "date": "2026-12-23",
+   "region": "Global",
+   "sector": "Energy",
+   "title": "Oil fell after Trump played down new strikes on Iran",
+   "text": "Brent dropped 3.5% to $88.13, still above about $72 before the February attacks.",
+   "so": "Cheaper oil eases India’s import bill, inflation and pressure on the rupee.",
+   "source": [
+    "AP via Korea Times",
+    "https://www.koreatimes.co.kr/world/20261224/wall-street-drifts-in-its-last-full-day-of-trading-this-week"
+   ]
+  },
+  {
+   "id": "g-truce",
+   "date": "2026-12-23",
+   "region": "Global",
+   "sector": "Markets",
+   "title": "The US and China extended their trade truce to 10 July",
+   "text": "Congress has still passed a bill limiting advanced chip exports to China. It awaits the president’s signature.",
+   "so": "Chip supply rules affect every company building AI data centres.",
+   "source": [
+    "Vista Partners",
+    "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
+   ]
+  },
+  {
+   "id": "g-nvidia",
+   "date": "2026-12-22",
+   "region": "Global",
+   "sector": "IT",
+   "title": "S&P cut Nvidia’s credit rating to AA−",
+   "text": "It cited export controls and executive oversight.",
+   "so": "The rating is still very high. A cut usually raises borrowing costs a little.",
+   "source": [
+    "Yahoo Finance / Zacks",
+    "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-23-105500626.html"
+   ]
+  },
+  {
+   "id": "g-ma",
+   "date": "2026-12-21",
+   "region": "Global",
+   "sector": "Deals",
+   "title": "Global deal value reached $5.1tn this year, up 16%",
+   "text": "Technology deals rose 31% to $1.09tn, in LSEG data. Deals above $5bn drove about three-quarters of the increase.",
+   "so": "Growth came from size, so deal counts may tell a different story.",
+   "source": [
+    "The CODEW, citing LSEG",
+    "https://www.thecodew.com/2026/12/the-newsroom-december-23-2026.html"
+   ]
+  },
+  {
+   "id": "adani-gqg-sale",
+   "date": "2026-12-21",
+   "region": "India",
+   "sector": "Infrastructure",
+   "title": "GQG sold ₹6,702 crore of Adani Enterprises shares",
+   "text": "The 2.27% stake went at an average of ₹2,183.57, about 8.5% below the previous close. The stock closed 5% lower.",
+   "so": "A large discount can show that the seller wanted out quickly.",
+   "source": [
+    "Lapaas Voice",
+    "https://lapaasvoice.com/gqg-partners-offloads-2-27-stake-in-adani-enterprises"
+   ]
+  },
+  {
+   "id": "chola-raise",
+   "date": "2026-12-21",
+   "region": "India",
+   "sector": "Banks",
+   "title": "Cholamandalam launched a share sale of up to ₹5,000 crore",
+   "text": "It includes up to ₹3,000 crore of shares and ₹2,000 crore of convertible debentures.",
+   "so": "Lenders need equity to grow, so capital raising often comes before faster lending.",
+   "source": [
+    "Business Standard",
+    "https://www.business-standard.com/amp/companies/news/cholamandalam-investment-and-finance-launches-qip-to-raise-5-000-crore-126122101394_1.html"
+   ]
+  },
+  {
+   "id": "maruti-supplier",
+   "date": "2026-12-22",
+   "region": "India",
+   "sector": "Auto",
+   "title": "A supplier fire may cut Maruti’s output by up to 35,000 cars",
+   "text": "Its shares fell about 2% on 23 December. The Gujarat plant is not affected.",
+   "so": "That is about 1.5% of last year’s production.",
+   "source": [
+    "Angel One",
+    "https://www.angelone.in/news/stocks/maruti-suzuki-stock-falls-2-1-percent-as-supplier-fire-incident-raises-concerns-for-fy-2027-production"
+   ]
+  },
+  {
+   "id": "mphasis-sale",
+   "date": "2026-12-10",
+   "region": "India",
+   "sector": "IT",
+   "title": "Blackstone sold 11.85% of Mphasis for ₹5,545 crore",
+   "text": "It keeps 18.68%, down from 30.53%.",
+   "so": "Partial exits by private equity owners often lead to more sales or a change of control.",
+   "source": [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/mphasis-promoter-stake-sale-block-deal"
+   ]
+  },
+  {
+   "id": "jio-allianz",
+   "date": "2026-12-23",
+   "region": "India",
+   "sector": "Banks",
+   "title": "Jio Financial and Allianz each put ₹100 crore into their reinsurance venture",
+   "text": "Each bought 10 crore shares at par.",
+   "so": "Equal funding keeps ownership balanced while a joint venture is still small.",
+   "source": [
+    "Udaipur Kiran",
+    "https://udaipurkiran.com/stocks-to-watch-on-december-23-vedanta-bls-international-and-others/"
+   ]
+  },
+  {
+   "id": "beml-order",
+   "date": "2026-12-22",
+   "region": "India",
+   "sector": "Defence",
+   "title": "BEML won a ₹284 crore order for army vehicles",
+   "text": "The defence ministry ordered 8x8 high-mobility vehicles for the Indian Army.",
+   "so": "Compare each order with yearly revenue before deciding how much it matters.",
+   "source": [
+    "DSIJ",
+    "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-and-sensex-end-higher-realty-stocks-gain-102-it-falls-128-61156"
+   ]
+  },
+  {
+   "id": "g-dazn",
+   "date": "2026-12-23",
+   "region": "Global",
+   "sector": "Media",
+   "title": "Sports streamer DAZN is said to be exploring a sale",
+   "text": "Revenue rose 22.2% to $3.8bn in 2025, but its loss widened to $979.7m.",
+   "so": "Loss-making media companies often merge to share the cost of sports rights.",
+   "source": [
+    "TheWrap via Yahoo",
+    "https://finance.yahoo.com/media-advertising/articles/len-blavatnik-sports-streamer-dazn-200941104.html"
+   ]
+  },
+  {
+   "id": "g-trane",
+   "date": "2026-12-21",
+   "region": "Global",
+   "sector": "Infrastructure",
+   "title": "Trane agreed to buy Baltimore Aircoil for $6.75bn",
+   "text": "The price is 16.5 times estimated 2027 EBITDA.",
+   "so": "It is the second large cooling deal this month, after Samsung and Modexus.",
+   "source": [
+    "HDFC Sky",
+    "https://hdfcsky.com/news/amgen-falls-0-78percent-on-7-1b-deal-trane-dupont-decline-after-acquisitions-sana-surges-30-65percent-dec-22-2026"
+   ]
+  },
+  {
+   "id": "india-ma-68bn",
+   "date": "2026-12-22",
+   "region": "India",
+   "sector": "Deals",
+   "title": "India’s deal value reached about $68bn in 2026, up 27%",
+   "text": "Bloomberg data makes it the second-biggest year on record, after almost $100bn in 2022. Citi expects volumes to grow 25% next year.",
+   "so": "The rest of Asia-Pacific fell by a double-digit rate, so India is taking a larger share of bankers’ time.",
+   "source": [
+    "Bloomberg, via The Star",
+    "https://www.thestar.com.my/business/business-news/2026/12/22/indian-boom-fuels-brightoutlook-for-2027"
+   ]
+  },
+  {
+   "id": "tata-sons-ipo",
+   "date": "2026-12-11",
+   "region": "India",
+   "sector": "IPOs",
+   "title": "Tata Sons told the RBI it will list within 180 days of shareholder approval",
+   "text": "Tata Trusts own about two-thirds of the company, and their chairman Noel Tata opposes the listing. A suit is pending in the Bombay High Court.",
+   "so": "The promise depends on a vote that the main shareholder may block, so the listing is not certain.",
+   "source": [
+    "PTI, via Outlook Business",
+    "https://www.outlookbusiness.com/corporate/tata-sons-writes-to-rbi-promising-to-list-within-180-days-of-getting-shareholder-nod"
+   ]
+  },
+  {
+   "id": "itc-vahdam",
+   "date": "2026-12-04",
+   "region": "India",
+   "sector": "FMCG",
+   "title": "ITC signed an exclusivity agreement to buy tea brand Vahdam, reports say",
+   "text": "The reported value is about ₹1,200 crore, and Vahdam had revenue of ₹350 crore in FY26.",
+   "so": "That is about 3.4 times revenue. Large consumer companies often buy young brands to reach online shoppers.",
+   "source": [
+    "exchange4media, citing media reports",
+    "https://www.exchange4media.com/media-others-news/itc-in-final-talks-to-acquire-vahdam-india-reports-160970.html"
+   ]
+  },
+  {
+   "id": "startup-week",
+   "date": "2026-12-19",
+   "region": "India",
+   "sector": "Startups",
+   "title": "Indian startups raised $340m in the week to 19 December",
+   "text": "That was across 28 companies and 13% less than the week before. Skillmatics led with ₹600 crore. Nykaa’s parent bought 55% of 82°E for up to ₹40.4 crore.",
+   "so": "Funding rounds show where private investors see growth, and many of these companies become later deal targets.",
+   "source": [
+    "Entrackr",
+    "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593"
+   ]
+  },
+  {
+   "id": "g-nissan-honda",
+   "date": "2026-12-23",
+   "region": "Global",
+   "sector": "Auto",
+   "title": "Nissan has reopened merger talks with Honda, the FT reported",
+   "text": "Nissan’s US-listed shares rose as much as 15%. An earlier attempt collapsed about two years ago.",
+   "so": "A cash squeeze weakens Nissan’s bargaining position. Neither company had commented when the report came out.",
+   "source": [
+    "Financial Times report, via Briefs",
+    "https://www.briefs.co/news/nissan-revives-talks-with-honda-as-shares-surge-after-ft-rep/"
+   ]
+  },
+  {
+   "id": "g-sap-pigment",
+   "date": "2026-12-22",
+   "region": "Global",
+   "sector": "IT",
+   "title": "SAP is in exclusive talks to buy planning software firm Pigment",
+   "text": "Reports put the price at about $3bn, roughly 30% above its October valuation. Neither company has confirmed it.",
+   "so": "That is about 30 times recurring revenue, a high price that shows demand for planning tools.",
+   "source": [
+    "CNBC and FT reports, via Startup Fortune",
+    "https://startupfortune.com/sap-enters-exclusive-talks-to-buy-pigment-in-a-deal-reported-at-3-billion/"
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "id": "altria-jt-imperial",
+   "buyer": "Altria and Japan Tobacco",
+   "target": "Imperial Brands",
+   "usd": 36.4,
+   "value": "$36.4bn",
+   "date": "2026-12-23",
+   "region": "Europe",
+   "sector": "FMCG",
+   "status": "In talks",
+   "terms": "Final proposal of £40 cash per share, a 32.0% premium to the 25 November close. The $36.4bn figure dates from 16 December, before this increase. It is still not a firm offer.",
+   "why": "Japan Tobacco would take Imperial’s US business, and Altria plans to dispose of its Logista shares. The bidders must commit or walk away by 5 pm London time on 24 December unless the Takeover Panel agrees to extend.",
+   "learn": "Put up or shut up: under UK takeover rules a named bidder gets a deadline to make a firm offer or leave.",
+   "q": "What does “put up or shut up” mean, and which live bid faces it on 24 December 2026?",
+   "a": "A UK deadline for a named bidder to make a firm offer or walk away. Altria and Japan Tobacco face it on Imperial Brands, at £40 a share.",
+   "source": [
+    "Altria release",
+    "https://finance.yahoo.com/markets/stocks/articles/altria-announces-best-final-offer-133800417.html"
+   ],
+   "advisers": "Altria: Deutsche Bank, Perella Weinberg. Japan Tobacco: Citi."
+  },
+  {
+   "id": "rcb-consortium",
+   "buyer": "Aditya Birla, Times of India, Bolt Ventures and Blackstone",
+   "target": "Royal Challengers Bengaluru",
+   "usd": 1.78,
+   "value": "₹16,660 crore ($1.78bn)",
+   "date": "2026-12-17",
+   "region": "India",
+   "sector": "Media",
+   "status": "Completed",
+   "terms": "100% of the IPL and WPL franchises, bought from Diageo’s United Spirits.",
+   "why": "A drinks group sold a sports asset to a consortium that mixes strategic and financial buyers.",
+   "learn": "Divestiture: a company sells a business that sits outside its core operations.",
+   "q": "Who sold Royal Challengers Bengaluru, and for how much?",
+   "a": "Diageo’s United Spirits sold 100% to an Aditya Birla, Times of India, Bolt and Blackstone consortium for ₹16,660 crore, about $1.78bn.",
+   "source": [
+    "Business Standard",
+    "https://www.business-standard.com/industry/news/idbi-fairfax-deal-rcb-sale-and-more-india-s-biggest-deals-of-2026-126122100395_1.html"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "motherson-akebono",
+   "buyer": "Samvardhana Motherson",
+   "target": "Akebono Brake",
+   "usd": 0.242,
+   "value": "¥38.6bn ($242m)",
+   "date": "2026-12-16",
+   "region": "India",
+   "sector": "Auto",
+   "status": "Agreed",
+   "terms": "Cash tender offer for the stake held by Japan Industrial Solutions Fund II. Akebono stays listed in Tokyo.",
+   "why": "Brakes are needed in combustion, hybrid and electric cars, so the business is less exposed to which powertrain wins.",
+   "learn": "Tender offer: the bidder offers to buy shares directly from holders at a set price.",
+   "q": "Why is a brake maker a hedge on the electric vehicle shift?",
+   "a": "Every powertrain needs brakes. That is the logic of Motherson’s offer for a stake in Akebono Brake.",
+   "source": [
+    "Rizing",
+    "https://rizing.substack.com/p/edition-449-m-and-a-deals-of-the"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "up-norfolk",
+   "buyer": "Union Pacific",
+   "target": "Norfolk Southern",
+   "usd": 85,
+   "value": "$85bn",
+   "date": "2026-12-11",
+   "region": "North America",
+   "sector": "Industrials",
+   "status": "In review",
+   "terms": "Agreed in 2025. On 11 December the US rail regulator accepted 54 applications from parties seeking conditions. Final briefs are due 28 May 2027.",
+   "why": "It would create the first coast-to-coast US freight railroad. Rival railroads and some shippers oppose it.",
+   "learn": "Regulatory risk: a long review leaves a gap between the offer price and the market price, called the merger arbitrage spread.",
+   "q": "Why is the $85bn Union Pacific and Norfolk Southern deal still open?",
+   "a": "The Surface Transportation Board is reviewing it. 21 entities have filed applications seeking conditions, and final briefs are due 28 May 2027.",
+   "source": [
+    "M&A News",
+    "https://www.acquisitionsnews.com/deals/union-pacific-norfolk-southern"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "sun-organon",
+   "buyer": "Sun Pharma",
+   "target": "Organon",
+   "usd": 11.75,
+   "value": "$11.75bn EV",
+   "date": "2026-12-11",
+   "region": "India",
+   "sector": "Pharma",
+   "status": "Completed",
+   "terms": "$14 per share in cash.",
+   "why": "Adds women’s health, established medicines and biosimilars, and widens Sun’s international reach.",
+   "learn": "Enterprise value covers equity plus net debt. Equity value is only what shareholders receive.",
+   "q": "What did Sun Pharma pay for Organon, and is $11.75bn equity or enterprise value?",
+   "a": "$14 per share in cash. The $11.75bn is enterprise value, so it includes net debt.",
+   "source": [
+    "Business Standard",
+    "https://www.business-standard.com/industry/news/idbi-fairfax-deal-rcb-sale-and-more-india-s-biggest-deals-of-2026-126122100395_1.html"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "samsung-modexus",
+   "buyer": "Samsung Electronics",
+   "target": "Modexus Solutions",
+   "usd": 14.5,
+   "value": "$14.5bn",
+   "date": "2026-12-08",
+   "region": "North America",
+   "sector": "Industrials",
+   "status": "Agreed",
+   "terms": "$267.35 per share in cash, an 87% premium to the last Friday close before the news leaked. Expected to close in mid-2027.",
+   "why": "Samsung wants a data centre cooling business that is less cyclical than memory chips. The deal needs US antitrust and CFIUS clearance.",
+   "learn": "CFIUS: the US committee that reviews foreign purchases for national security risk.",
+   "q": "Why does Samsung’s Modexus deal need CFIUS clearance?",
+   "a": "CFIUS reviews foreign buyers for security risk. Samsung is Korean, and Modexus is a Wisconsin maker of data centre cooling systems.",
+   "source": [
+    "The Next Web",
+    "https://thenextweb.com/news/samsung-modexus-14-5bn-data-centre-cooling-deal"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "intesa-mps",
+   "buyer": "Intesa Sanpaolo",
+   "target": "Monte dei Paschi di Siena",
+   "usd": 39.3,
+   "value": "$39.3bn (about €33.6bn)",
+   "date": "2026-12-08",
+   "region": "Europe",
+   "sector": "Banks",
+   "status": "Offer open",
+   "terms": "1.664 Intesa shares plus €1.25 cash per share, rising to €1.55 if Intesa reaches 90%. The offer closes on 22 January 2027. The two totals come from different sources and share prices.",
+   "why": "Intesa wants all of the bank and its delisting. The antitrust authority requires branch sales, mainly to Unipol.",
+   "learn": "Squeeze-out: above a set ownership level, 95% here, a bidder can force the remaining holders to sell.",
+   "q": "What changes if Intesa reaches 90% of Monte dei Paschi?",
+   "a": "The cash part rises from €1.25 to €1.55 a share, and remaining holders gain a right to sell. A squeeze-out needs more than 95%.",
+   "source": [
+    "The Italy Desk",
+    "https://theitalydesk.substack.com/p/intesa-makes-its-final-offer-for"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "sanofi-insmed",
+   "buyer": "Sanofi",
+   "target": "Insmed",
+   "usd": 41,
+   "value": "$41.0bn (€37.6bn)",
+   "date": "2026-11-24",
+   "region": "North America",
+   "sector": "Pharma",
+   "status": "Agreed",
+   "terms": "$175 per share in cash, about a 46% premium to the price before reports of a deal. Expected to close in the first half of 2027.",
+   "why": "Adds Brinsupri, a lung drug with $1.09bn of revenue by 30 September 2026. Sanofi expects it to add to earnings per share by the end of 2028.",
+   "learn": "Unaffected price: premiums are measured against the price before leaks, because rumours push the share price up.",
+   "q": "Why is Sanofi’s 46% premium for Insmed measured from 18 November?",
+   "a": "That was the last close before media reports of a deal. Using the unaffected price avoids understating the premium.",
+   "source": [
+    "Sanofi release",
+    "https://www.prnewswire.com/news-releases/sanofi-to-acquire-insmed-in-strategic-step-that-strengthens-long-term-future-302949056.html"
+   ],
+   "advisers": "Sanofi: J.P. Morgan. Insmed: Goldman Sachs."
+  },
+  {
+   "id": "crowdstrike-zscaler",
+   "buyer": "CrowdStrike",
+   "target": "Zscaler",
+   "usd": 43.9,
+   "value": "$43.9bn EV",
+   "date": "2026-11-23",
+   "region": "North America",
+   "sector": "IT",
+   "status": "Agreed",
+   "terms": "All stock: 1.135 CrowdStrike shares for each Zscaler share, about a 34% premium. Zscaler holders would own about 15.9%. Targets $500m of cost synergies.",
+   "why": "Joins device security with network security, and opens about 8,000 Zscaler customers to cross-selling.",
+   "learn": "Exchange ratio: in a fixed-ratio stock deal, the value of the offer moves with the buyer’s share price.",
+   "q": "CrowdStrike is paying 1.135 shares per Zscaler share. What happens if CrowdStrike stock falls?",
+   "a": "With a fixed ratio, Zscaler holders receive the same number of shares, so the offer is worth less.",
+   "source": [
+    "CrowdStrike release",
+    "https://www.morningstar.com/news/business-wire/20261123522174/crowdstrike-to-acquire-zscaler-bringing-network-security-and-zero-trust-to-the-falcon-platform"
+   ],
+   "advisers": "CrowdStrike: Qatalyst, J.P. Morgan, BofA. Zscaler: BDT & MSD, Citi, Goldman Sachs."
+  },
+  {
+   "id": "lt-mitsubishi",
+   "buyer": "L&T",
+   "target": "49% of two Mitsubishi power ventures",
+   "usd": 0.071,
+   "value": "₹662 crore",
+   "date": "2026-12-22",
+   "region": "India",
+   "sector": "Infrastructure",
+   "status": "Proposed",
+   "terms": "₹562 crore for the boiler venture and ₹100 crore for the turbine venture. L&T’s stake would go from 51% to 100% by 31 March 2027.",
+   "why": "The boiler venture had revenue of ₹1,358 crore in 2025–26 and the turbine venture ₹602 crore.",
+   "learn": "Minority buyout: the parent already consolidates the company, so revenue does not change but its share of profit does.",
+   "q": "L&T already owns 51% of two ventures. What changes in its accounts if it buys the rest?",
+   "a": "It already consolidates them, so revenue is unchanged. It stops sharing profit with the minority holder.",
+   "source": [
+    "Equitymaster",
+    "https://equitymaster.com/indian-share-markets/12/23/2026/Sensex-Today-Trades-Lower--Nifty-Below-25450--Tech-Mahindra--Asian-Paints-Top-Losers"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "crystal-fmc",
+   "buyer": "Crystal Crop Protection",
+   "target": "FMC India",
+   "usd": 0.244,
+   "value": "₹2,268 crore",
+   "date": "2026-12-21",
+   "region": "India",
+   "sector": "Chemicals",
+   "status": "Completed",
+   "terms": "₹1,447 crore of equity, ₹399 crore of payables settled and a ₹422 crore licence fee. ₹2,002 crore was paid upfront, about 75% from term loans.",
+   "why": "Adds the Coragen insecticide range and about ten years of preferred access to FMC’s pipeline.",
+   "learn": "Sources and uses: a table showing where a deal’s money comes from and what it pays for. Both sides must match.",
+   "q": "How did Crystal Crop fund the upfront payment for FMC India?",
+   "a": "About ₹1,495 crore of term loans, roughly 75%, and ₹507 crore of its own cash.",
+   "source": [
+    "Tulsian AI",
+    "https://news.tulsian.ai/news/company-news/crystal-crop-acquires-fmc-india-for-rs-2-268-cr.html"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "ixigo-yatra",
+   "buyer": "Ixigo",
+   "target": "Yatra Online",
+   "usd": 0.103,
+   "value": "About ₹960 crore",
+   "date": "2026-12-15",
+   "region": "India",
+   "sector": "Travel",
+   "status": "Agreed",
+   "terms": "55.59% at ₹110 a share in cash. An open offer for up to 26% more, at the same price, could take the total to ₹1,408 crore.",
+   "why": "Joins Yatra’s corporate travel clients with Ixigo’s consumer reach.",
+   "learn": "Open offer: Indian takeover rules make a buyer who crosses 25% or takes control offer to buy at least 26% more from the public.",
+   "q": "Why must Ixigo make an open offer to Yatra’s public shareholders?",
+   "a": "It is buying control. Indian takeover rules then require an offer for at least another 26%, so public holders can exit too.",
+   "source": [
+    "MediaNama",
+    "https://www.medianama.com/2026/12/223-ixigo-acquire-majority-stake-yatra/"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "waaree-apsl",
+   "buyer": "Waaree Renewable",
+   "target": "Associated Power Structures",
+   "usd": 0.132,
+   "value": "₹1,225 crore",
+   "date": "2026-12-04",
+   "region": "India",
+   "sector": "Energy",
+   "status": "Announced",
+   "terms": "55% stake. The date is that of the report.",
+   "why": "Takes a solar builder further into power transmission structures.",
+   "learn": "Implied equity value: divide the price by the stake. ₹1,225 crore for 55% implies about ₹2,227 crore for the whole company.",
+   "q": "Waaree Renewable is paying ₹1,225 crore for 55% of a company. What equity value does that imply?",
+   "a": "About ₹2,227 crore, which is ₹1,225 crore divided by 0.55. This assumes no extra terms.",
+   "source": [
+    "Moneylife",
+    "https://www.moneylife.in/article/business-and-market-this-week/82368.html"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "itc-happiest",
+   "buyer": "ITC Infotech",
+   "target": "Happiest Minds",
+   "usd": 0.143,
+   "value": "About ₹1,330 crore",
+   "date": "2026-12-04",
+   "region": "India",
+   "sector": "IT",
+   "status": "Cleared by regulator",
+   "terms": "22.1% stake, followed by a merger. ITC would hold about 73.4% of the combined company.",
+   "why": "Gives ITC Infotech more scale in digital services and, through the merger, a listed company.",
+   "learn": "Reverse merger: a private business combines with a listed one and becomes listed without an IPO.",
+   "q": "What are the two steps in ITC Infotech’s deal for Happiest Minds?",
+   "a": "It buys 22.1% for about ₹1,330 crore, then the companies merge. ITC would own about 73.4%.",
+   "source": [
+    "Moneylife",
+    "https://www.moneylife.in/article/business-and-market-this-week/82368.html"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "fairfax-idbi",
+   "buyer": "Fairfax Financial",
+   "target": "IDBI Bank",
+   "usd": 5.695,
+   "value": "₹52,878 crore",
+   "date": "2026-12-21",
+   "region": "India",
+   "sector": "Banks",
+   "status": "Awaiting approvals",
+   "terms": "60.72% at ₹81 a share, sold by the government (30.48%) and LIC (30.24%). The Cabinet has approved it. The date is that of the report.",
+   "why": "A large privatisation that would put a foreign investor in control of an Indian bank.",
+   "learn": "Strategic disinvestment: the state sells control, not only a minority stake.",
+   "q": "Who is selling IDBI Bank, and what is still needed?",
+   "a": "The government and LIC are selling 60.72% to Fairfax for ₹52,878 crore. Regulatory clearances, including the RBI’s, are pending.",
+   "source": [
+    "Business Standard",
+    "https://www.business-standard.com/industry/news/idbi-fairfax-deal-rcb-sale-and-more-india-s-biggest-deals-of-2026-126122100395_1.html"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "enbd-rbl",
+   "buyer": "Emirates NBD",
+   "target": "RBL Bank",
+   "usd": 2.802,
+   "value": "₹26,016 crore",
+   "date": "2026-06-18",
+   "region": "India",
+   "sector": "Banks",
+   "status": "Completed",
+   "terms": "60% at ₹280 a share through a preferential issue of new shares.",
+   "why": "The money went into the bank, so it strengthened RBL’s capital as well as changing control.",
+   "learn": "Primary versus secondary: new shares fund the company, while existing shares pay the seller.",
+   "q": "Why did RBL Bank itself receive the money from Emirates NBD?",
+   "a": "Emirates NBD bought newly issued shares, a primary deal. Buying existing shares would have paid the old holders.",
+   "source": [
+    "Business Standard",
+    "https://www.business-standard.com/industry/news/idbi-fairfax-deal-rcb-sale-and-more-india-s-biggest-deals-of-2026-126122100395_1.html"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "tata-iveco",
+   "buyer": "Tata Motors",
+   "target": "Iveco Group",
+   "usd": 4.14,
+   "value": "About €3.8bn",
+   "date": "2026-10-31",
+   "region": "India",
+   "sector": "Auto",
+   "status": "First settlement done",
+   "terms": "About 89.42% of the common shares, excluding Iveco’s defence business. The tender settled in October and the buyout continues.",
+   "why": "Gives Tata Motors’ commercial vehicle business a presence in more than 130 countries.",
+   "learn": "Cross-border deals add currency, antitrust and foreign investment approval to the usual risks.",
+   "q": "What did Tata Motors leave out when it bid for Iveco?",
+   "a": "Iveco’s defence business. The bid of about €3.8bn covers the commercial vehicle group.",
+   "source": [
+    "Business Standard",
+    "https://www.business-standard.com/industry/news/idbi-fairfax-deal-rcb-sale-and-more-india-s-biggest-deals-of-2026-126122100395_1.html"
+   ],
+   "advisers": "",
+   "dateText": "October 2026"
+  },
+  {
+   "id": "kotak-deutsche",
+   "buyer": "Kotak Mahindra Bank",
+   "target": "Deutsche Bank’s Indian retail business",
+   "usd": 0.03,
+   "value": "About ₹282 crore",
+   "date": "2026-12-21",
+   "region": "India",
+   "sector": "Banks",
+   "status": "Agreed",
+   "terms": "Includes about ₹29,000 crore of loans, ₹16,000 crore of deposits and ₹10,500 crore of client assets. Expected to finish by September 2027. The date is that of the report.",
+   "why": "Brings about 150,000 customers.",
+   "learn": "Business transfer: the buyer takes selected assets and liabilities, not the whole legal entity.",
+   "q": "Why is ₹282 crore not the full size of the Kotak and Deutsche Bank deal?",
+   "a": "It is the consideration paid. About ₹29,000 crore of loans and ₹16,000 crore of deposits also move across.",
+   "source": [
+    "Business Standard",
+    "https://www.business-standard.com/industry/news/idbi-fairfax-deal-rcb-sale-and-more-india-s-biggest-deals-of-2026-126122100395_1.html"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "coforge-encora",
+   "buyer": "Coforge",
+   "target": "Encora",
+   "usd": 2.35,
+   "value": "$2.35bn EV",
+   "date": "2026-04-23",
+   "region": "India",
+   "sector": "IT",
+   "status": "Completed",
+   "terms": "About $1.89bn of equity consideration, mainly through a share swap.",
+   "why": "Adds AI-led engineering and cloud work, and expands Coforge in the US and Latin America.",
+   "learn": "The bridge from equity value to enterprise value is mainly net debt. Here the gap is about $0.46bn.",
+   "q": "Encora’s enterprise value was $2.35bn and equity value about $1.89bn. What explains the gap?",
+   "a": "Mostly net debt and similar items, about $0.46bn.",
+   "source": [
+    "Business Standard",
+    "https://www.business-standard.com/industry/news/idbi-fairfax-deal-rcb-sale-and-more-india-s-biggest-deals-of-2026-126122100395_1.html"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "aster-quality",
+   "buyer": "Aster DM Healthcare",
+   "target": "Quality Care India",
+   "usd": 3.126,
+   "value": "About ₹29,020 crore",
+   "date": "2026-12-21",
+   "region": "India",
+   "sector": "Pharma",
+   "status": "Completed",
+   "terms": "A merger by share swap. Aster holders own 57.3% and Quality Care holders 42.7%. The date is that of the report.",
+   "why": "Creates a hospital network with more than 10,000 beds.",
+   "learn": "Relative valuation: a swap depends on both companies’ values. Aster was valued at 36.6 times and Quality Care at 25.2 times.",
+   "q": "In a share-swap merger, why does it matter that Aster was valued at a higher multiple than Quality Care?",
+   "a": "A higher multiple gives Aster’s holders more of the combined company for each rupee of earnings.",
+   "source": [
+    "Business Standard",
+    "https://www.business-standard.com/industry/news/idbi-fairfax-deal-rcb-sale-and-more-india-s-biggest-deals-of-2026-126122100395_1.html"
+   ],
+   "advisers": ""
+  }
+ ],
+ "sectors": [
+  {
+   "id": "pharma",
+   "name": "Pharma and hospitals",
+   "index": "Nifty Pharma",
+   "day": 0.6,
+   "month": 10,
+   "year": 37.3,
+   "tags": [
+    "Pharma"
+   ],
+   "moves": "US FDA inspections, generic price pressure, new launches and the rupee.",
+   "value": "EV/EBITDA and P/E. Hospitals also use EV per bed.",
+   "q": "Why does a US FDA inspection matter so much to an Indian drug maker?",
+   "a": "The US is a major market. A bad inspection can block new approvals from that plant."
+  },
+  {
+   "id": "psu",
+   "name": "State-run banks",
+   "index": "Nifty PSU Bank",
+   "day": 0.92,
+   "month": -7.3,
+   "year": 9.6,
+   "tags": [
+    "Banks"
+   ],
+   "moves": "Rates, bad loans, government capital and bond gains.",
+   "value": "P/B against return on equity.",
+   "q": "A bank trades below book value. What is the market saying?",
+   "a": "It expects returns below the cost of equity, or doubts the stated value of the loans."
+  },
+  {
+   "id": "metal",
+   "name": "Metals and mining",
+   "index": "Nifty Metal",
+   "day": 0.13,
+   "month": -6.7,
+   "year": 8.8,
+   "tags": [
+    "Metals"
+   ],
+   "moves": "Global prices, Chinese supply, import duties and power costs.",
+   "value": "EV/EBITDA across the cycle.",
+   "q": "What is the danger of valuing a metals company on peak-year EBITDA?",
+   "a": "Prices are cyclical, so a low multiple on peak earnings can look falsely cheap."
+  },
+  {
+   "id": "bank",
+   "name": "Banks and NBFCs",
+   "index": "Nifty Bank",
+   "day": 0.4,
+   "month": -2.7,
+   "year": 6.5,
+   "tags": [
+    "Banks"
+   ],
+   "moves": "RBI rates, deposit growth, loan losses and credit demand.",
+   "value": "P/B against return on equity. Not EV/EBITDA.",
+   "q": "Why not use EV/EBITDA for a bank?",
+   "a": "Debt is a bank’s raw material and interest is an operating item. Use P/B against return on equity."
+  },
+  {
+   "id": "realty",
+   "name": "Real estate and cement",
+   "index": "Nifty Realty",
+   "day": 1.02,
+   "month": -1,
+   "year": 5,
+   "tags": [
+    "Real estate"
+   ],
+   "moves": "Home loan rates, launches, pre-sales and construction demand.",
+   "value": "Net asset value for developers. EV per tonne for cement.",
+   "q": "Why do analysts track a developer’s pre-sales?",
+   "a": "Revenue is recognised later, so pre-sales show current demand and future cash."
+  },
+  {
+   "id": "energy",
+   "name": "Energy and power",
+   "index": "Nifty Energy",
+   "day": 0.21,
+   "month": -2.7,
+   "year": 4.3,
+   "tags": [
+    "Energy"
+   ],
+   "moves": "Crude oil, power demand, tariffs and renewable targets.",
+   "value": "EV/EBITDA, or sum of the parts for groups such as Reliance.",
+   "q": "When do you use a sum-of-the-parts valuation?",
+   "a": "When a group has businesses with different growth and risk. You value each one, then subtract net debt."
+  },
+  {
+   "id": "auto",
+   "name": "Auto",
+   "index": "Nifty Auto",
+   "day": 0.97,
+   "month": -1.9,
+   "year": 2.1,
+   "tags": [
+    "Auto"
+   ],
+   "moves": "Fuel prices, loan rates, input costs, GST and the electric shift.",
+   "value": "P/E and EV/EBITDA.",
+   "q": "What is operating leverage in a car company?",
+   "a": "Factories carry high fixed costs, so profit rises or falls faster than sales."
+  },
+  {
+   "id": "fmcg",
+   "name": "FMCG and consumer",
+   "index": "Nifty FMCG",
+   "day": 0.62,
+   "month": 0,
+   "year": -11.4,
+   "tags": [
+    "FMCG"
+   ],
+   "moves": "Rural demand, monsoon, GST and raw material prices.",
+   "value": "P/E and EV/EBITDA.",
+   "q": "Why split FMCG growth into volume and price?",
+   "a": "Volume shows real demand. Price growth may only pass on higher costs."
+  },
+  {
+   "id": "it",
+   "name": "IT services",
+   "index": "Nifty IT",
+   "day": -1.28,
+   "month": 4.5,
+   "year": -15.4,
+   "tags": [
+    "IT"
+   ],
+   "moves": "US and European spending, the rupee, AI and wage costs.",
+   "value": "P/E and EV/EBITDA, with free cash flow as a check.",
+   "q": "How does a weaker rupee affect an Indian IT company?",
+   "a": "Revenue is mostly in foreign currency and many costs are in rupees, so margins tend to improve."
+  }
+ ],
+ "sectorsNote": "One-year moves run to 21 December 2026.",
+ "sectorsSources": [
+  [
+   "SectorAlpha",
+   "https://www.sectoralpha.in/sector-performance-india"
+  ],
+  [
+   "DSIJ",
+   "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-and-sensex-end-higher-realty-stocks-gain-102-it-falls-128-61156"
+  ]
+ ],
+ "us": [
+  [
+   "Energy",
+   1.49,
+   1.6,
+   40.2
+  ],
+  [
+   "Health care",
+   0.27,
+   0.7,
+   16.8
+  ],
+  [
+   "Consumer staples",
+   0.8,
+   -2.8,
+   15.4
+  ],
+  [
+   "Technology",
+   -2.28,
+   10.6,
+   14.8
+  ],
+  [
+   "Real estate",
+   0.68,
+   4.2,
+   12.3
+  ],
+  [
+   "Materials",
+   0.08,
+   2,
+   10.1
+  ],
+  [
+   "Industrials",
+   -0.19,
+   6.4,
+   8.2
+  ],
+  [
+   "Utilities",
+   0.58,
+   0.9,
+   3
+  ],
+  [
+   "Financials",
+   0.55,
+   1.2,
+   2.1
+  ],
+  [
+   "Consumer discretionary",
+   0.46,
+   5.2,
+   -0.3
+  ],
+  [
+   "Communication services",
+   0.87,
+   16.2,
+   -0.4
+  ]
+ ],
+ "usSource": [
+  "ChartRow",
+  "https://chartrow.com/sp500/sector-performance"
+ ],
+ "reports": [
+  {
+   "id": "ril",
+   "company": "Reliance Industries",
+   "region": "India",
+   "sector": "Energy, retail and telecom",
+   "year": "Year to March 2026",
+   "metrics": [
+    [
+     "Revenue",
+     "₹11.76 lakh crore",
+     "+9.8%"
+    ],
+    [
+     "EBITDA",
+     "₹2.08 lakh crore",
+     "+13.4%"
+    ],
+    [
+     "Net profit",
+     "₹95,754 crore",
+     "+17.8%"
+    ],
+    [
+     "Capital spending",
+     "₹1.44 lakh crore",
+     "about +10%"
+    ]
+   ],
+   "insights": [
+    "Digital services EBITDA grew 17.8%, faster than oil to chemicals at 10.1% and retail at 7.7%.",
+    "EBITDA margin was about 17.7%, and net debt about 0.6 times EBITDA (my calculation)."
+   ],
+   "watch": "Oil and gas EBITDA fell 10.1% as output at the KG D6 block declined.",
+   "q": "Which part of Reliance grew EBITDA fastest in 2025–26?",
+   "a": "Digital services, up 17.8%. Oil to chemicals grew 10.1% and retail 7.7%.",
+   "source": [
+    "Reliance annual report",
+    "https://www.ril.com/ar2025-26/financial-performance-and-review.html"
+   ]
+  },
+  {
+   "id": "hdfcbank",
+   "company": "HDFC Bank",
+   "region": "India",
+   "sector": "Banks",
+   "year": "Year to March 2026",
+   "metrics": [
+    [
+     "Net profit",
+     "₹74,671 crore",
+     "+10.9%"
+    ],
+    [
+     "Loans",
+     "₹29.37 lakh crore",
+     "+12.1%"
+    ],
+    [
+     "Deposits",
+     "₹31.05 lakh crore",
+     "+14.4%"
+    ],
+    [
+     "Net interest margin",
+     "3.34%",
+     "on average assets"
+    ]
+   ],
+   "insights": [
+    "Deposits grew faster than loans. Loans were about 95% of deposits (my calculation).",
+    "Gross bad loans were 1.15%, return on assets 1.94% and return on equity 14.3%."
+   ],
+   "watch": "Watch margins and the loan-to-deposit ratio. The report also stresses AI with controls.",
+   "q": "What does a loan-to-deposit ratio of about 95% tell you about HDFC Bank?",
+   "a": "Most deposits are already lent out, so loan growth depends on winning more deposits.",
+   "source": [
+    "HDFC Bank annual report",
+    "https://vpr.hkma.gov.hk/statics/assets/doc/100298/ar_26/ar_26_eng.pdf"
+   ]
+  },
+  {
+   "id": "tcs",
+   "company": "TCS",
+   "region": "India",
+   "sector": "IT",
+   "year": "Year to March 2026",
+   "metrics": [
+    [
+     "Revenue",
+     "$30bn",
+     "+4.6% in rupees"
+    ],
+    [
+     "Operating margin",
+     "25.0%",
+     "four-year high"
+    ],
+    [
+     "Net profit",
+     "₹52,820 crore",
+     "+8.8%"
+    ],
+    [
+     "Contract wins",
+     "$40.7bn",
+     ""
+    ]
+   ],
+   "insights": [
+    "Annualised AI revenue reached $2.3bn, based on the latest quarter.",
+    "It launched HyperVault, an AI data centre platform, with TPG. That needs more capital than IT services."
+   ],
+   "watch": "Growth is slow next to margins. The chairman also points to geopolitics and stagflation worries.",
+   "q": "Why might HyperVault change how investors value TCS?",
+   "a": "Data centres need heavy investment. That could lower the return on capital of a business known for needing little.",
+   "source": [
+    "TCS annual report",
+    "https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2025-26/ar/annual-report-2025-2026.pdf"
+   ]
+  },
+  {
+   "id": "infosys",
+   "company": "Infosys",
+   "region": "India",
+   "sector": "IT",
+   "year": "Year to March 2026",
+   "metrics": [
+    [
+     "Revenue",
+     "₹1,78,650 crore",
+     "+9.6%"
+    ],
+    [
+     "Constant currency growth",
+     "3.1%",
+     ""
+    ],
+    [
+     "Adjusted margin",
+     "21.0%",
+     "excludes Labour Codes charge"
+    ],
+    [
+     "Net profit",
+     "₹29,440 crore",
+     ""
+    ]
+   ],
+   "insights": [
+    "Growth was 9.6% in rupees but 3.1% in constant currency, so currency did much of the work.",
+    "Free cash flow was 112% of net profit, and it bought back ₹18,000 crore of shares."
+   ],
+   "watch": "The chairman asks whether automated coding will reduce demand for services.",
+   "q": "Infosys grew 9.6% in rupees and 3.1% in constant currency. Which figure shows demand better, and why?",
+   "a": "3.1%. It removes the effect of a weaker rupee on foreign revenue.",
+   "source": [
+    "Infosys annual report",
+    "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-26.pdf"
+   ]
+  },
+  {
+   "id": "lt",
+   "company": "Larsen & Toubro",
+   "region": "India",
+   "sector": "Infrastructure",
+   "year": "Year to March 2026",
+   "metrics": [
+    [
+     "Revenue",
+     "₹2.86 lakh crore",
+     "+12%"
+    ],
+    [
+     "Recurring profit",
+     "₹17,238 crore",
+     "+18%"
+    ],
+    [
+     "Order book",
+     "₹7.40 lakh crore",
+     "+28%"
+    ],
+    [
+     "International orders",
+     "52%",
+     "of order book"
+    ]
+   ],
+   "insights": [
+    "The order book covers about 2.6 years of revenue (my calculation).",
+    "It has started Lakshya 2031, a new five-year plan."
+   ],
+   "watch": "More than half of the order book is outside India, so foreign project risk matters.",
+   "q": "L&T has a ₹7.40 lakh crore order book and ₹2.86 lakh crore of revenue. What does that tell you?",
+   "a": "About 2.6 years of revenue is already contracted, which gives visibility if projects are delivered on time.",
+   "source": [
+    "Investywise summary",
+    "https://www.investywise.com/larsen-toubro-integrated-annual-report-and-agm-notice/"
+   ]
+  },
+  {
+   "id": "airtel",
+   "company": "Bharti Airtel",
+   "region": "India",
+   "sector": "Telecom",
+   "year": "Year to March 2026",
+   "metrics": [
+    [
+     "Revenue",
+     "₹2.11 lakh crore",
+     "+16.2%"
+    ],
+    [
+     "EBITDA after leases",
+     "₹1.08 lakh crore",
+     "+15.7%"
+    ],
+    [
+     "Reported profit",
+     "₹26,695 crore",
+     "−21%"
+    ],
+    [
+     "Revenue per user",
+     "₹257",
+     "a month"
+    ]
+   ],
+   "insights": [
+    "Reported profit fell although operations grew, mainly because tax rose to ₹11,350 crore from ₹3,192 crore.",
+    "Net debt was 1.3 times EBITDA after leases."
+   ],
+   "watch": "The highlights lead with profit before exceptional items, ₹30,113 crore. Read the statutory figure too.",
+   "q": "Airtel’s EBITDA rose 15.7% but reported profit fell 21%. Why?",
+   "a": "Mainly a much higher tax expense, below the EBITDA line: ₹11,350 crore against ₹3,192 crore.",
+   "source": [
+    "The Footnotes review",
+    "https://thefootnotes.in/articles/bharti-airtel-integrated-annual-report-2025-26-review"
+   ]
+  },
+  {
+   "id": "sunpharma",
+   "company": "Sun Pharma",
+   "region": "India",
+   "sector": "Pharma",
+   "year": "Year to March 2026",
+   "metrics": [
+    [
+     "Revenue",
+     "₹58,460 crore",
+     "+11.2%"
+    ],
+    [
+     "EBITDA",
+     "₹17,730 crore",
+     "+16.1%"
+    ],
+    [
+     "Net profit",
+     "₹11,480 crore",
+     "+5.0%"
+    ],
+    [
+     "Research spending",
+     "6.1%",
+     "of sales"
+    ]
+   ],
+   "insights": [
+    "Innovative medicines reached 22% of sales, and passed generics within US sales for the first time.",
+    "EBITDA margin was about 30% (my calculation). India sales rose 14%."
+   ],
+   "watch": "The US FDA gave the Halol and Baska plants its “Official Action Indicated” status.",
+   "q": "What is changing in Sun Pharma’s US business?",
+   "a": "Innovative medicines now sell more there than generics. Patented drugs usually carry better margins.",
+   "source": [
+    "The Footnotes review",
+    "https://thefootnotes.in/articles/sun-pharma-annual-report-2025-26-review"
+   ]
+  },
+  {
+   "id": "microsoft",
+   "company": "Microsoft",
+   "region": "Global",
+   "sector": "IT",
+   "year": "Year to June 2026",
+   "metrics": [
+    [
+     "Revenue",
+     "$331.8bn",
+     "+18%"
+    ],
+    [
+     "Operating income",
+     "$155.2bn",
+     "+21%"
+    ],
+    [
+     "Net income",
+     "$133.7bn",
+     "+31%"
+    ],
+    [
+     "Azure growth",
+     "41%",
+     ""
+    ]
+   ],
+   "insights": [
+    "Contracted future revenue rose 84% to $678bn.",
+    "Net income includes a $5.0bn gain from OpenAI. Without it, growth was 22%."
+   ],
+   "watch": "Cloud gross margin fell to 66%, and AI spending may lower margins further.",
+   "q": "Microsoft’s net income rose 31%. What figure would you use for underlying growth?",
+   "a": "22%, which excludes a $5.0bn gain from its OpenAI investment.",
+   "source": [
+    "Microsoft annual report",
+    "https://www.microsoft.com/investor/reports/ar26/index.html"
+   ]
+  },
+  {
+   "id": "jpmorgan",
+   "company": "JPMorgan Chase",
+   "region": "Global",
+   "sector": "Banks",
+   "year": "Year to December 2025",
+   "metrics": [
+    [
+     "Managed revenue",
+     "$185.6bn",
+     ""
+    ],
+    [
+     "Net income",
+     "$57.0bn",
+     ""
+    ],
+    [
+     "Return on tangible equity",
+     "20%",
+     ""
+    ],
+    [
+     "Core capital ratio",
+     "14.6%",
+     "from 15.7%"
+    ]
+   ],
+   "insights": [
+    "It ranked first in global investment banking fees, with an 8.4% share, down from 9.1%.",
+    "It returned about $46bn to shareholders and still counts about $40bn of excess capital."
+   ],
+   "watch": "Dimon warns of stickier inflation, high asset prices and new rivals such as stablecoins.",
+   "q": "What was JPMorgan’s share of global investment banking fees in 2025?",
+   "a": "8.4%, still first, but down from 9.1% in 2024.",
+   "source": [
+    "Dimon’s letter",
+    "https://www.jpmorganchase.com/ir/annual-report/2025/ar-ceo-letters"
+   ]
+  },
+  {
+   "id": "berkshire",
+   "company": "Berkshire Hathaway",
+   "region": "Global",
+   "sector": "Conglomerate",
+   "year": "Year to December 2025",
+   "metrics": [
+    [
+     "Cash and Treasury bills",
+     "$373.1bn",
+     ""
+    ],
+    [
+     "Operating cash flow",
+     "$46bn",
+     ""
+    ],
+    [
+     "Fourth-quarter operating earnings",
+     "−29.8%",
+     "from a year earlier"
+    ],
+    [
+     "Fourth-quarter buybacks",
+     "None",
+     ""
+    ]
+   ],
+   "insights": [
+    "This is Greg Abel’s first letter as chief executive.",
+    "It will not pay a dividend while each retained dollar is likely to create more than a dollar of value."
+   ],
+   "watch": "Insurance underwriting profit fell by about half in the fourth quarter.",
+   "q": "What is Berkshire’s test for keeping earnings instead of paying a dividend?",
+   "a": "Each dollar kept should be likely to create more than one dollar of market value.",
+   "source": [
+    "David Kass, University of Maryland",
+    "https://blog.umd.edu/davidkass/2026/02/28/6-highlights-of-berkshire-hathaways-2025-annual-report/"
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c-rates",
+   "tag": "Markets",
+   "q": "How do higher interest rates affect a DCF and an LBO?",
+   "a": "A DCF uses a higher discount rate, so value falls. An LBO faces costlier debt, so a buyer can pay less for the same return."
+  },
+  {
+   "id": "c-oil",
+   "tag": "Markets",
+   "q": "How does lower oil help India?",
+   "a": "India imports most of its oil. A lower price eases the import bill, inflation and pressure on the rupee."
+  },
+  {
+   "id": "c-ma",
+   "tag": "Markets",
+   "q": "How large was global M&A in 2026, and what drove the rise?",
+   "a": "$5.1tn to 21 December, up 16%. Deals above $5bn drove about three-quarters of the increase."
+  }
+ ],
+ "signals": [
+  {
+   "id": "vedanta-buyback",
+   "date": "2026-12-22",
+   "company": "Vedanta Aluminium",
+   "region": "India",
+   "sector": "Metals",
+   "type": "Buyback",
+   "title": "Vedanta Aluminium offers ₹425 a share in a buyback",
+   "fact": "It will buy up to 8 crore shares, 2.05% of the company, for up to ₹3,400 crore in cash. The record date is 29 December.",
+   "move": "Rose as much as 2.5% to ₹352.50 on 23 December, against an offer of ₹425.",
+   "shares": "The offer is about 23% above the last close, but the company is buying only 2% of its shares. Most tendered shares will probably be returned, so the gain per holder is far smaller than 23%.",
+   "deal": "Net debt is 0.7 times EBITDA, so it could still fund a purchase after this. Choosing a buyback suggests management sees its own shares as good value.",
+   "tilt": "Supportive",
+   "check": [
+    "What share of tendered stock is accepted. Small shareholders have 15% reserved.",
+    "Whether the promoter group tenders.",
+    "Whether the price holds after the record date."
+   ],
+   "sources": [
+    [
+     "Business Standard",
+     "https://www.business-standard.com/markets/news/vedanta-aluminium-shares-surge-nearly-3-on-3-400-crore-buyback-bonanza-126122300288_1.html"
+    ],
+    [
+     "Equitymaster",
+     "https://www.equitymaster.com/detail.asp?date=12%2F23%2F2026&story=7&title=Vedanta-Aluminium-Buyback-A-Sweet-Deal-or-Stock-Market-Trap"
+    ]
+   ],
+   "q": "A buyback is priced 23% above the market, yet the share rises only 2.5%. Why?",
+   "a": "The company is buying only about 2% of its shares, so most tendered shares are likely to come back to holders.",
+   "outcome": null
+  },
+  {
+   "id": "bls-warrants",
+   "date": "2026-12-22",
+   "company": "BLS International",
+   "region": "India",
+   "sector": "Services",
+   "type": "Preferential issue",
+   "title": "BLS International plans to raise ₹975 crore below the market price",
+   "fact": "Warrants and convertible debentures are priced at ₹242, which is 12.8% below the last close of ₹277.44. Full conversion would add about 9.8% to the share count.",
+   "move": "Rose 24.7% from 15 to 21 December, before the terms came out. It fell 5.8% on 22 December.",
+   "shares": "New shares at a discount dilute existing holders. A promoter is putting in about ₹160 crore, which is a sign of commitment, but on the same discounted terms.",
+   "deal": "The use of funds has not been stated. A company that raises this much without a stated use may be preparing an acquisition, though that is only a possibility.",
+   "tilt": "Mixed",
+   "check": [
+    "The use of funds in the shareholder meeting notice.",
+    "The vote on 15 January 2027.",
+    "Why the price ran up before the news."
+   ],
+   "sources": [
+    [
+     "StockWatch",
+     "https://www.stockwatch.live/in/reports/bls-board-clears-a-975-cr-preferential-issue-at-242-full-conversion-would-add-about-98-to-the-share-count-ebab98c0-4623-4a87-95ac-39a2f616e981"
+    ]
+   ],
+   "q": "BLS International may issue 4.03 crore shares on a base of 41.17 crore. How much would existing holders be diluted?",
+   "a": "Their share falls from 100% to about 91.1%, because 41.17 divided by 45.20 is 0.911.",
+   "outcome": null
+  },
+  {
+   "id": "aeroflex-pref",
+   "date": "2026-12-23",
+   "company": "Aeroflex Industries",
+   "region": "India",
+   "sector": "Metals",
+   "type": "Preferential issue",
+   "title": "Aeroflex raises ₹200 crore above the market price",
+   "fact": "ValueQuest funds will buy shares and warrants at ₹524, against a previous close of ₹504.40. Shareholders vote on 18 January 2027.",
+   "move": "Rose about 4% to ₹522 on the day.",
+   "shares": "An investor paying about 4% more than the market is a stronger signal than one asking for a discount. The company also plans to expand liquid cooling capacity.",
+   "deal": "A specialist investor on the register can support later acquisitions or a larger fundraising.",
+   "tilt": "Supportive",
+   "check": [
+    "Whether the investor pays the full amount or lets warrants lapse.",
+    "How quickly the new capacity is sold.",
+    "The outcome of the shareholder vote."
+   ],
+   "sources": [
+    [
+     "Business Today",
+     "https://www.businesstoday.in/markets/stocks/story/aeroflex-industries-shares-rise-4-rs-200-crore-preferential-issue-us-expansion-on-cards-575274-2026-12-23"
+    ]
+   ],
+   "q": "Aeroflex and BLS both announced preferential issues. Why did the market have reason to read them differently?",
+   "a": "Aeroflex sold at about 4% above the market price. BLS priced its issue 12.8% below.",
+   "outcome": null
+  },
+  {
+   "id": "adani-gqg",
+   "date": "2026-12-21",
+   "company": "Adani Enterprises",
+   "region": "India",
+   "sector": "Infrastructure",
+   "type": "Large holder sells",
+   "title": "GQG sold ₹6,702 crore of Adani Enterprises shares",
+   "fact": "It sold 3.07 crore shares, 2.27% of the company, at an average of ₹2,183.57. That was 8.5% below the previous close.",
+   "move": "Fell 5.0% to close at ₹2,265.80, after falling about 9% during the day.",
+   "shares": "The closing price was above the block price, so buyers were ahead on day one. GQG may still hold about 1.46 crore shares, and the market may expect more selling.",
+   "deal": "A sale by one fund says little about a takeover. It does widen the group of institutions that own the stock.",
+   "tilt": "Cautious",
+   "check": [
+    "GQG’s next shareholding disclosure.",
+    "Who bought the shares.",
+    "Whether the price stays above ₹2,183.57."
+   ],
+   "sources": [
+    [
+     "Lapaas Voice",
+     "https://lapaasvoice.com/gqg-partners-offloads-2-27-stake-in-adani-enterprises"
+    ],
+    [
+     "Air News",
+     "https://www.airnews.in/articles/62b8ec08cc-gqg-partners-dumps-2-27-adani-enterprises-stake-for-6-702-crore-in-block-deal?feed=stocks"
+    ]
+   ],
+   "q": "What is a stock overhang?",
+   "a": "The risk of more selling from a large holder who has not finished. It can hold the price down until the shares are placed.",
+   "outcome": null
+  },
+  {
+   "id": "mphasis-blackstone",
+   "date": "2026-12-10",
+   "company": "Mphasis",
+   "region": "India",
+   "sector": "IT",
+   "type": "Private equity exit",
+   "title": "Blackstone cut its Mphasis stake to 18.68%",
+   "fact": "It sold 11.85% for ₹5,545 crore at ₹2,450.10 a share, about 2.9% below the previous close. All of its remaining shares are pledged.",
+   "move": "Fell 3.4% to ₹2,439.30 on the morning of the sale.",
+   "shares": "The discount was small for a sale of this size, which points to solid demand. The remaining stake is likely to be sold over time.",
+   "deal": "This is the clearest deal candidate here. Blackstone first invested in 2016, so it is late in a normal holding period. Any buyer who takes 25% or control must also make an open offer.",
+   "tilt": "Mixed",
+   "check": [
+    "Whether Blackstone sells the rest in the market or to one buyer.",
+    "The terms of the pledge.",
+    "Any new holder building a stake."
+   ],
+   "sources": [
+    [
+     "Multibagg",
+     "https://www.multibagg.ai/market-pulse/articles/mphasis-promoter-stake-sale-block-deal"
+    ],
+    [
+     "Univest",
+     "https://univest.in/blogs/mphasis-block-deal-blackstone-sells-up-to-9-percent-stake-450-million-floor-price-rs-2390"
+    ]
+   ],
+   "q": "Why can a private equity owner’s partial exit be a deal signal?",
+   "a": "The fund must sell the rest at some point. That can mean more block sales, or a buyer taking control and making an open offer.",
+   "outcome": null
+  },
+  {
+   "id": "chola-qip",
+   "date": "2026-12-21",
+   "company": "Cholamandalam Investment",
+   "region": "India",
+   "sector": "Banks",
+   "type": "Share sale to institutions",
+   "title": "Cholamandalam seeks up to ₹5,000 crore of new capital",
+   "fact": "Up to ₹3,000 crore comes from shares and ₹2,000 crore from debentures that must convert by December 2029. The indicative share price was ₹1,730.",
+   "move": "The indicative price was 0.75% below the ₹1,743 close. I did not find a confirmed move after the launch.",
+   "shares": "A discount below 1% suggests institutions were willing buyers. Lenders need capital to grow, so dilution here can fund growth.",
+   "deal": "More capital gives a lender room to buy loan books or smaller rivals, but it has only given general uses.",
+   "tilt": "Mixed",
+   "check": [
+    "The final issue price and who bought.",
+    "Loan growth over the next two quarters.",
+    "Whether return on equity dips."
+   ],
+   "sources": [
+    [
+     "Business Standard",
+     "https://www.business-standard.com/amp/companies/news/cholamandalam-investment-and-finance-launches-qip-to-raise-5-000-crore-126122101394_1.html"
+    ]
+   ],
+   "q": "Why is raising equity less worrying for a growing lender than for many other companies?",
+   "a": "A lender must hold capital against its loans, so new equity directly allows more lending.",
+   "outcome": null
+  },
+  {
+   "id": "maruti-fire",
+   "date": "2026-12-22",
+   "company": "Maruti Suzuki",
+   "region": "India",
+   "sector": "Auto",
+   "type": "Supply disruption",
+   "title": "A supplier fire may cost Maruti up to 35,000 cars",
+   "fact": "That is the company’s maximum estimate for 2026–27. It is about 1.5% of the 23.4 lakh vehicles made in the previous year.",
+   "move": "Fell about 2% to ₹13,346 on 23 December.",
+   "shares": "Compare the fall with the damage. Maruti had about 2.25 lakh cars on order in November, so many sales may be delayed and not lost.",
+   "deal": "None directly. Repeated supply shocks can push carmakers to buy or invest in key suppliers.",
+   "tilt": "Cautious",
+   "check": [
+    "Monthly production for December and January.",
+    "Whether the estimate is raised or lowered.",
+    "Margins, if other suppliers cost more."
+   ],
+   "sources": [
+    [
+     "Angel One",
+     "https://www.angelone.in/news/stocks/maruti-suzuki-stock-falls-2-1-percent-as-supplier-fire-incident-raises-concerns-for-fy-2027-production"
+    ]
+   ],
+   "q": "Maruti may lose 35,000 cars of output. What would you check before calling it lost revenue?",
+   "a": "The order backlog. With about 2.25 lakh cars on order, many sales could be delayed and not lost.",
+   "outcome": null
+  },
+  {
+   "id": "yatra-offer",
+   "date": "2026-12-15",
+   "company": "Yatra Online",
+   "region": "India",
+   "sector": "Travel",
+   "type": "Open offer",
+   "title": "Yatra traded below Ixigo’s ₹110 offer",
+   "fact": "Ixigo is buying 55.59% at ₹110 a share. It must also offer to buy up to 26% from public holders at the same price.",
+   "move": "Yatra rose as much as 6.3% to ₹104.85. Ixigo gained about 1.2%.",
+   "shares": "The gap of about 5% covers the wait, approvals and the chance that not every tendered share is accepted.",
+   "deal": "The deal is agreed. Ixigo’s own shares rose, which suggests investors did not think it overpaid.",
+   "tilt": "Supportive",
+   "check": [
+    "Approval by regulators and shareholders.",
+    "The dates of the open offer.",
+    "Whether Yatra stays listed."
+   ],
+   "sources": [
+    [
+     "Upstox",
+     "https://upstox.com/news/market-news/stocks/ixigo-to-acquire-55-59-stake-in-yatra-at-110-per-share-26-open-offer-announced/article-205033/"
+    ]
+   ],
+   "q": "Why does a target usually trade slightly below the cash offer price?",
+   "a": "Investors must wait for the money and bear the risk that approvals fail or that only some shares are accepted.",
+   "outcome": null
+  },
+  {
+   "id": "sifco-bid",
+   "date": "2026-12-22",
+   "company": "SIFCO",
+   "region": "Global",
+   "sector": "Industrials",
+   "type": "Takeover",
+   "title": "SIFCO jumped 47% on a cash takeover",
+   "fact": "Arcline will pay $32.34 a share, about $230m. That is around 90% above the 30-day average price.",
+   "move": "Rose 46.8% to $31.82, just 1.6% below the offer.",
+   "shares": "With the price this close to the offer, there is little left to gain and a lot to lose if the deal fails.",
+   "deal": "A tiny gap means the market sees completion as very likely. You can test that with the calculator below.",
+   "tilt": "Supportive",
+   "check": [
+    "Whether it closes by the end of March 2027, as planned.",
+    "Any condition on financing or approvals.",
+    "Whether a rival bidder appears."
+   ],
+   "sources": [
+    [
+     "HDFC Sky",
+     "https://hdfcsky.com/news/sifco-surges-46-84percent-on-230m-takeover-sable-jumps-38-39percent-on-financing-widepoint-gains-23-43percent-dec-23-2026"
+    ]
+   ],
+   "q": "A target trades 1.6% below a cash offer. What does that tell you?",
+   "a": "The market thinks the deal is very likely to close, and soon. A wide gap would show doubt or a long wait.",
+   "outcome": null
+  },
+  {
+   "id": "trane-bac",
+   "date": "2026-12-21",
+   "company": "Trane Technologies",
+   "region": "Global",
+   "sector": "Industrials",
+   "type": "Acquisition",
+   "title": "Trane fell after agreeing a $6.75bn cooling deal",
+   "fact": "It is buying Baltimore Aircoil from Amsted Industries, at 16.5 times estimated 2027 EBITDA.",
+   "move": "Fell 1.4% to $390.64 during the day.",
+   "shares": "Buyers often slip when investors think the price is full. The fall was small for a deal this size.",
+   "deal": "Samsung agreed to buy Modexus, another cooling company, two weeks earlier. Two large deals in one niche can lead rivals to look for the targets that remain.",
+   "tilt": "Mixed",
+   "check": [
+    "The savings Trane promises, and by when.",
+    "How it pays for the deal.",
+    "Other listed cooling companies."
+   ],
+   "sources": [
+    [
+     "HDFC Sky",
+     "https://hdfcsky.com/news/amgen-falls-0-78percent-on-7-1b-deal-trane-dupont-decline-after-acquisitions-sana-surges-30-65percent-dec-22-2026"
+    ]
+   ],
+   "q": "Trane and Samsung both bought cooling companies in December 2026. How is that a deal signal?",
+   "a": "Several buyers chasing one niche can push rivals to act before the best targets are gone. Look for who is left.",
+   "outcome": null
+  },
+  {
+   "id": "dazn-sale",
+   "date": "2026-12-23",
+   "company": "DAZN",
+   "region": "Global",
+   "sector": "Media",
+   "type": "Exploring a sale",
+   "title": "DAZN’s owner is said to be exploring a sale",
+   "fact": "Reuters reported it, and other options include a merger or an IPO. A day earlier, the owner’s Access Industries agreed to buy a stake that gives it a third of the votes at Versant.",
+   "move": "DAZN is not listed. Versant rose 5.4% to $41.44 on 22 December.",
+   "shares": "Versant’s holders may expect the new large voter to push for change.",
+   "deal": "DAZN lost $979.7m in 2025 on revenue of $3.8bn, so a buyer would need to believe in growth. “Exploring” often ends with no deal.",
+   "tilt": "Mixed",
+   "check": [
+    "Whether a bank is named as adviser.",
+    "Talks with Disney about a partnership.",
+    "What Access does with its Versant votes."
+   ],
+   "sources": [
+    [
+     "TheWrap via Yahoo",
+     "https://finance.yahoo.com/media-advertising/articles/len-blavatnik-sports-streamer-dazn-200941104.html"
+    ],
+    [
+     "HDFC Sky",
+     "https://hdfcsky.com/news/sifco-surges-46-84percent-on-230m-takeover-sable-jumps-38-39percent-on-financing-widepoint-gains-23-43percent-dec-23-2026"
+    ]
+   ],
+   "q": "A company says it is “exploring strategic options”. How much weight should you give it?",
+   "a": "Some, but not much alone. Look for a named adviser, a named bidder or exclusive talks before treating a deal as likely.",
+   "outcome": null
+  },
+  {
+   "id": "nissan-honda",
+   "date": "2026-12-23",
+   "company": "Nissan",
+   "region": "Global",
+   "sector": "Auto",
+   "type": "Merger talks",
+   "title": "Nissan jumped on a report of new merger talks with Honda",
+   "fact": "The Financial Times, citing unnamed sources, said Nissan has restarted talks with Honda and also approached Toyota. Toyota said it is not considering a capital alliance with Nissan.",
+   "move": "Nissan’s US-listed shares rose as much as 15%, the biggest intraday gain in almost two years.",
+   "shares": "The jump reflects hope of a premium. It could reverse, since the last attempt collapsed about two years ago.",
+   "deal": "Nissan’s cash squeeze gives it a stronger reason to agree this time, but a weaker hand on price. The company was worth ¥949bn at the Tokyo close before the report.",
+   "tilt": "Mixed",
+   "check": [
+    "Whether either company confirms the talks.",
+    "The share exchange ratio, if one is announced.",
+    "Honda’s own share price, which shows what its holders think."
+   ],
+   "sources": [
+    [
+     "Financial Times report, via Briefs",
+     "https://www.briefs.co/news/nissan-revives-talks-with-honda-as-shares-surge-after-ft-rep/"
+    ]
+   ],
+   "q": "A company in financial trouble enters merger talks. How does that affect its bargaining power?",
+   "a": "It weakens it. The other side knows the company needs cash, so it can push for a lower price or more control.",
+   "outcome": null
+  },
+  {
+   "region": "India",
+   "outcome": null,
+   "id": "tata-sons-listing",
+   "date": "2026-12-11",
+   "company": "Tata Sons",
+   "sector": "IPOs",
+   "type": "Planned listing",
+   "title": "Tata Sons promised a listing that its main owner opposes",
+   "fact": "It told the RBI it will list within 180 days of shareholder approval. Tata Trusts own about two-thirds, and their chairman Noel Tata opposes the plan.",
+   "move": "Tata Sons is not listed, and I did not check how listed Tata companies moved.",
+   "shares": "A listing would put a public price on the stakes Tata Sons holds in listed companies such as TCS. That can change how investors value the group.",
+   "deal": "Shapoorji Pallonji Group owns 18.4% and was reported in August to be discussing ways to sell. A listing would give it a market to sell into.",
+   "tilt": "Mixed",
+   "check": [
+    "The Bombay High Court hearing on 21 January 2027.",
+    "Whether a shareholder meeting is called.",
+    "Any deal for the Shapoorji Pallonji stake."
+   ],
+   "sources": [
+    [
+     "PTI, via Outlook Business",
+     "https://www.outlookbusiness.com/corporate/tata-sons-writes-to-rbi-promising-to-list-within-180-days-of-getting-shareholder-nod"
+    ],
+    [
+     "Bloomberg, via ThePrint",
+     "https://theprint.in/india/tata-group-shapoorji-pallonji-in-share-swap-talks-for-tata-sons-stake-sale/3027494/"
+    ],
+    [
+     "The Federal",
+     "https://thefederal.com/category/personal-finance/ipo-india-tata-sons-oyo-carlsberg-svatantra-listing-266125"
+    ]
+   ],
+   "q": "Tata Sons has promised to list within 180 days of shareholder approval. Why is that not a firm date?",
+   "a": "The clock starts only after shareholders approve. The largest holder opposes the listing and a court case is pending."
+  },
+  {
+   "region": "India",
+   "outcome": null,
+   "id": "itc-vahdam-talks",
+   "date": "2026-12-04",
+   "company": "ITC",
+   "sector": "FMCG",
+   "type": "Exclusive talks",
+   "title": "ITC is in exclusive talks to buy tea brand Vahdam",
+   "fact": "Media reports value Vahdam at about ₹1,200 crore. It had revenue of ₹350 crore in FY26, so the price is about 3.4 times revenue.",
+   "move": "I did not find a confirmed share price reaction.",
+   "shares": "The purchase is small for ITC, so it should not move the shares much by itself. It shows where ITC wants to grow.",
+   "deal": "Exclusivity means the seller stops talking to others for a set time. It is one of the strongest signs before a signed agreement, though talks can still fail.",
+   "tilt": "Mixed",
+   "check": [
+    "A signed agreement, which reports expected within a month.",
+    "The share of Vahdam that ITC buys.",
+    "Whether the founder stays."
+   ],
+   "sources": [
+    [
+     "exchange4media, citing media reports",
+     "https://www.exchange4media.com/media-others-news/itc-in-final-talks-to-acquire-vahdam-india-reports-160970.html"
+    ]
+   ],
+   "q": "What does an exclusivity agreement tell you about a deal?",
+   "a": "The seller has agreed to negotiate with one buyer for a set time. A deal is much more likely, but it is not yet signed."
+  }
+ ],
+ "guide": {
+  "evidence": "In US takeovers from 1980 to 2008, targets gained 22% on average over three days, and the average premium was 45%. Bidders gained about 1% in a wider sample. Targets had already risen about 8% before the news.",
+  "evidenceSource": [
+   "ECGI working paper",
+   "https://www.ecgi.global/sites/default/files/2026-12/fin-1178-2026_measuring_takeover_gains.pdf"
+  ],
+  "rows": [
+   [
+    "Takeover or open offer",
+    "The target jumps towards the offer price. The buyer often moves little or slips.",
+    "In India, crossing 25% or taking control triggers an offer for at least 26% more.",
+    "Gap to the offer price, conditions and closing date."
+   ],
+   [
+    "Buyback",
+    "Usually a small rise.",
+    "Can be a defence against a bidder, or a sign that there is no better use for cash.",
+    "Share of equity bought, acceptance ratio and whether debt pays for it."
+   ],
+   [
+    "Preferential issue or warrants",
+    "Depends on the price. Above the market is a good sign, and a deep discount is not.",
+    "A new strategic holder can be a first step towards control.",
+    "Who is buying, price against market, dilution and use of funds."
+   ],
+   [
+    "Share sale to institutions",
+    "Often a small fall towards the issue price.",
+    "May fund an acquisition.",
+    "Discount, dilution and whether growth follows."
+   ],
+   [
+    "Block sale by a promoter or fund",
+    "Often falls towards the block price.",
+    "An exit by a private equity owner can lead to a change of control.",
+    "Why they sold, what they still hold and who bought."
+   ],
+   [
+    "Promoter pledges shares",
+    "A risk signal, more so when the pledged share rises.",
+    "Lenders can sell pledged shares, which can force a change of control.",
+    "Pledged share of the promoter’s holding, and why the loan was taken."
+   ],
+   [
+    "Demerger",
+    "Can lift the total value if the parts were hidden inside a group.",
+    "A separate company is easier to buy.",
+    "Debt given to each part and the listing dates."
+   ],
+   [
+    "Exploring strategic options",
+    "Often a jump on hopes of a bid.",
+    "An early signal. Many such reviews end without a sale.",
+    "Named advisers, bidders and a time limit."
+   ],
+   [
+    "Large order win",
+    "Rises if it is big compared with yearly revenue.",
+    "Rarely a deal signal by itself.",
+    "Order size against revenue, margin and delivery time."
+   ],
+   [
+    "Regulator’s letter or plant problem",
+    "A fall that depends on how much revenue is exposed.",
+    "A weak price can attract a buyer.",
+    "Revenue from that plant and the time to fix it."
+   ]
+  ],
+  "rules": [
+   "iPleaders, checked June 2026",
+   "https://blog.ipleaders.in/open-offer-under-the-sebi-takeover-code-triggers-pricing-and-process/"
+  ]
+ },
+ "reading": [
+  [
+   "Economic Times",
+   "https://economictimes.indiatimes.com/markets"
+  ],
+  [
+   "Mint",
+   "https://www.livemint.com/market"
+  ],
+  [
+   "Business Standard",
+   "https://www.business-standard.com/markets"
+  ],
+  [
+   "Moneycontrol",
+   "https://www.moneycontrol.com/news/business/"
+  ],
+  [
+   "Financial Times",
+   "https://www.ft.com/"
+  ],
+  [
+   "Wall Street Journal",
+   "https://www.wsj.com/finance"
+  ],
+  [
+   "Bloomberg",
+   "https://www.bloomberg.com/markets"
+  ],
+  [
+   "Reuters",
+   "https://www.reuters.com/business/"
+  ],
+  [
+   "VCCircle",
+   "https://www.vccircle.com/"
+  ],
+  [
+   "Entrackr",
+   "https://entrackr.com/news"
+  ],
+  [
+   "LinkedIn News",
+   "https://www.linkedin.com/news/"
+  ],
+  [
+   "NSE announcements",
+   "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+  ],
+  [
+   "BSE announcements",
+   "https://www.bseindia.com/corporates/ann.html"
+  ]
+ ],
+ "updated": "2026-12-24T04:26:36+05:30"
+}

@@ -1,0 +1,1169 @@
+[
+ {
+  "q": "Reliance",
+  "at": "2026-12-24T04:40:00+05:30",
+  "a": {
+   "found": true,
+   "name": "Reliance Industries Limited",
+   "short": "Reliance",
+   "ticker": "RELIANCE",
+   "exchange": "NSE",
+   "country": "India",
+   "sector": "Energy, retail and telecom",
+   "about": "Refines oil and makes chemicals, and controls Jio telecom and Reliance Retail. It earns money from fuel, mobile and broadband plans, and stores.",
+   "currency": "₹",
+   "unit": "crore",
+   "quote": {
+    "price": "1,235",
+    "change": null,
+    "date": "2026-12-23",
+    "url": "https://www.screener.in/company/RELIANCE/consolidated/"
+   },
+   "stats": [
+    {
+     "label": "Market value",
+     "value": "₹16.71 lakh crore",
+     "period": "23 Dec 2026",
+     "url": "https://www.screener.in/company/RELIANCE/consolidated/"
+    },
+    {
+     "label": "P/E",
+     "value": "20.4",
+     "period": "23 Dec 2026",
+     "url": "https://www.screener.in/company/RELIANCE/consolidated/"
+    },
+    {
+     "label": "Return on equity",
+     "value": "8.9%",
+     "period": "FY26",
+     "url": "https://www.screener.in/company/RELIANCE/consolidated/"
+    },
+    {
+     "label": "Return on capital",
+     "value": "10.3%",
+     "period": "FY26",
+     "url": "https://www.screener.in/company/RELIANCE/consolidated/"
+    },
+    {
+     "label": "Dividend yield",
+     "value": "0.49%",
+     "period": "23 Dec 2026",
+     "url": "https://www.screener.in/company/RELIANCE/consolidated/"
+    },
+    {
+     "label": "52-week range",
+     "value": "₹1,152 to ₹1,612",
+     "period": "23 Dec 2026",
+     "url": "https://www.screener.in/company/RELIANCE/consolidated/"
+    },
+    {
+     "label": "Borrowings",
+     "value": "₹4.05 lakh crore",
+     "period": "Sep 2026",
+     "url": "https://www.screener.in/company/RELIANCE/consolidated/"
+    },
+    {
+     "label": "Promoter holding",
+     "value": "50.44%",
+     "period": "Sep 2026",
+     "url": "https://www.screener.in/company/RELIANCE/consolidated/"
+    }
+   ],
+   "years": [
+    {
+     "period": "FY22",
+     "revenue": 694673,
+     "profit": 67845,
+     "url": "https://www.screener.in/company/RELIANCE/consolidated/"
+    },
+    {
+     "period": "FY23",
+     "revenue": 876396,
+     "profit": 74088,
+     "url": "https://www.screener.in/company/RELIANCE/consolidated/"
+    },
+    {
+     "period": "FY24",
+     "revenue": 899041,
+     "profit": 79020,
+     "url": "https://www.screener.in/company/RELIANCE/consolidated/"
+    },
+    {
+     "period": "FY25",
+     "revenue": 962820,
+     "profit": 81309,
+     "url": "https://www.screener.in/company/RELIANCE/consolidated/"
+    },
+    {
+     "period": "FY26",
+     "revenue": 1055780,
+     "profit": 95754,
+     "url": "https://www.screener.in/company/RELIANCE/consolidated/"
+    }
+   ],
+   "quarter": {
+    "period": "July to September 2026",
+    "revenue": "₹3,30,601 crore",
+    "revenueGrowth": "+29.8% from a year earlier",
+    "profit": "₹29,550 crore",
+    "profitGrowth": "+33.8% from a year earlier",
+    "url": "https://www.screener.in/company/RELIANCE/consolidated/"
+   },
+   "peers": []
+  },
+  "b": {
+   "name": "Reliance Industries Limited",
+   "ticker": "RELIANCE",
+   "news": [
+    {
+     "date": "2026-10-28",
+     "title": "Jio Platforms listed 21% above its issue price",
+     "text": "It opened at ₹1,358 against an issue price of ₹1,119, after raising ₹30,213 crore. Its market value was about ₹12.5 lakh crore.",
+     "so": "A public price for Jio makes it easier to value Reliance as a sum of its parts.",
+     "url": "https://yourstory.com/2026/10/jio-platforms-nse-strong-stock-market-debut"
+    }
+   ],
+   "report": {
+    "year": "FY26",
+    "points": [
+     "Digital services EBITDA grew 17.8%, faster than oil to chemicals at 10.1% and retail at 7.7%.",
+     "Capital spending was ₹1.44 lakh crore.",
+     "Net debt was about 0.6 times EBITDA (calculated here)."
+    ],
+    "watch": "Oil and gas EBITDA fell 10.1% as output at the KG D6 block declined.",
+    "url": "https://www.ril.com/ar2025-26/financial-performance-and-review.html"
+   },
+   "deals": [],
+   "upcoming": [],
+   "risks": [
+    "Refining margins move with oil prices.",
+    "Telecom and new energy need heavy investment.",
+    "A holding company discount can apply now that Jio trades separately."
+   ],
+   "cards": [
+    {
+     "q": "How would you value Reliance?",
+     "a": "Value each business separately: refining on EV/EBITDA, Jio at its market price and retail on its own multiple. Then subtract net debt."
+    },
+    {
+     "q": "What was Reliance’s revenue in FY26, net of taxes on sales?",
+     "a": "About ₹10.56 lakh crore, with net profit of ₹95,754 crore."
+    },
+    {
+     "q": "At what premium did Jio Platforms list?",
+     "a": "About 21%. It opened at ₹1,358 against ₹1,119."
+    }
+   ]
+  },
+  "c": {
+   "name": "Reliance Industries Limited",
+   "ticker": "RELIANCE",
+   "industry": "refining",
+   "summary": "No listed rival matches its mix of businesses. By market value it is about eight times the size of Indian Oil, its largest listed refining rival.",
+   "competitors": [
+    {
+     "name": "Indian Oil",
+     "listed": true,
+     "ticker": "IOC",
+     "country": "India",
+     "overlap": "Refining and fuel retail",
+     "revenue": null,
+     "profit": null,
+     "value": "₹2.06 lakh crore",
+     "valueNote": "market value, 23 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/RELIANCE/consolidated/"
+    },
+    {
+     "name": "BPCL",
+     "listed": true,
+     "ticker": "BPCL",
+     "country": "India",
+     "overlap": "Refining and fuel retail",
+     "revenue": null,
+     "profit": null,
+     "value": "₹1.27 lakh crore",
+     "valueNote": "market value, 23 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/RELIANCE/consolidated/"
+    },
+    {
+     "name": "HPCL",
+     "listed": true,
+     "ticker": "HINDPETRO",
+     "country": "India",
+     "overlap": "Refining and fuel retail",
+     "revenue": null,
+     "profit": null,
+     "value": "₹83,251 crore",
+     "valueNote": "market value, 23 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/RELIANCE/consolidated/"
+    },
+    {
+     "name": "MRPL",
+     "listed": true,
+     "ticker": "MRPL",
+     "country": "India",
+     "overlap": "Refining",
+     "revenue": null,
+     "profit": null,
+     "value": "₹26,359 crore",
+     "valueNote": "market value, 23 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/RELIANCE/consolidated/"
+    }
+   ],
+   "news": [],
+   "sectors": [
+    "Energy",
+    "Telecom"
+   ]
+  },
+  "srca": [],
+  "srcb": [],
+  "srcc": []
+ },
+ {
+  "q": "TCS",
+  "at": "2026-12-24T04:40:00+05:30",
+  "a": {
+   "found": true,
+   "name": "Tata Consultancy Services Limited",
+   "short": "TCS",
+   "ticker": "TCS",
+   "exchange": "NSE",
+   "country": "India",
+   "sector": "IT services",
+   "about": "Runs and modernises technology for large companies worldwide. It earns fees from multi-year contracts, mostly outside India.",
+   "currency": "₹",
+   "unit": "crore",
+   "quote": {
+    "price": "2,500",
+    "change": "−1.3%",
+    "date": "2026-12-23",
+    "url": "https://www.screener.in/company/TCS/consolidated/"
+   },
+   "stats": [
+    {
+     "label": "Market value",
+     "value": "₹9.05 lakh crore",
+     "period": "23 Dec 2026",
+     "url": "https://www.screener.in/company/TCS/consolidated/"
+    },
+    {
+     "label": "P/E",
+     "value": "16.6",
+     "period": "23 Dec 2026",
+     "url": "https://www.screener.in/company/TCS/consolidated/"
+    },
+    {
+     "label": "Return on equity",
+     "value": "51.8%",
+     "period": "FY26",
+     "url": "https://www.screener.in/company/TCS/consolidated/"
+    },
+    {
+     "label": "Return on capital",
+     "value": "63.0%",
+     "period": "FY26",
+     "url": "https://www.screener.in/company/TCS/consolidated/"
+    },
+    {
+     "label": "Dividend yield",
+     "value": "2.56%",
+     "period": "23 Dec 2026",
+     "url": "https://www.screener.in/company/TCS/consolidated/"
+    },
+    {
+     "label": "52-week range",
+     "value": "₹1,976 to ₹3,350",
+     "period": "23 Dec 2026",
+     "url": "https://www.screener.in/company/TCS/consolidated/"
+    },
+    {
+     "label": "Borrowings",
+     "value": "₹11,808 crore",
+     "period": "Sep 2026",
+     "url": "https://www.screener.in/company/TCS/consolidated/"
+    },
+    {
+     "label": "Promoter holding",
+     "value": "71.77%",
+     "period": "Sep 2026",
+     "url": "https://www.screener.in/company/TCS/consolidated/"
+    }
+   ],
+   "years": [
+    {
+     "period": "FY22",
+     "revenue": 191754,
+     "profit": 38449,
+     "url": "https://www.screener.in/company/TCS/consolidated/"
+    },
+    {
+     "period": "FY23",
+     "revenue": 225458,
+     "profit": 42303,
+     "url": "https://www.screener.in/company/TCS/consolidated/"
+    },
+    {
+     "period": "FY24",
+     "revenue": 240893,
+     "profit": 46099,
+     "url": "https://www.screener.in/company/TCS/consolidated/"
+    },
+    {
+     "period": "FY25",
+     "revenue": 255324,
+     "profit": 48797,
+     "url": "https://www.screener.in/company/TCS/consolidated/"
+    },
+    {
+     "period": "FY26",
+     "revenue": 267021,
+     "profit": 49454,
+     "url": "https://www.screener.in/company/TCS/consolidated/"
+    }
+   ],
+   "quarter": {
+    "period": "July to September 2026",
+    "revenue": "₹73,188 crore",
+    "revenueGrowth": "+11.2% from a year earlier",
+    "profit": "₹13,934 crore",
+    "profitGrowth": "+14.9% from a year earlier",
+    "url": "https://www.screener.in/company/TCS/consolidated/"
+   },
+   "peers": []
+  },
+  "b": {
+   "name": "Tata Consultancy Services Limited",
+   "ticker": "TCS",
+   "news": [
+    {
+     "date": "2026-12-10",
+     "title": "TCS won a global IT contract from Agfa",
+     "text": "The multi-year deal covers more than 85 sites and includes cloud, applications and an AI service desk. The value was not disclosed.",
+     "so": "Large outsourcing contracts show clients still want one supplier to run and modernise their systems.",
+     "url": "https://insights.dsij.in/dsijarticledetail/tcs-signs-multi-year-agfa-it-transformation-deal-across-more-than-85-sites"
+    }
+   ],
+   "report": {
+    "year": "FY26",
+    "points": [
+     "Operating margin was 25.0%, a four-year high.",
+     "Contract wins were $40.7bn.",
+     "Annualised AI revenue reached $2.3bn, based on the latest quarter.",
+     "The report gives net profit of ₹52,820 crore, more than the ₹49,454 crore shown above. Check which one-off items each figure leaves out."
+    ],
+    "watch": "HyperVault, its AI data centre business with TPG, needs far more capital than IT services.",
+    "url": "https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2025-26/ar/annual-report-2025-2026.pdf"
+   },
+   "deals": [],
+   "upcoming": [],
+   "risks": [
+    "AI coding tools may reduce demand or prices.",
+    "Most revenue comes from abroad, so currency and US demand matter.",
+    "Data centres may lower its high return on capital."
+   ],
+   "cards": [
+    {
+     "q": "What multiple would you use to value TCS?",
+     "a": "P/E and EV/EBITDA against Infosys and HCLTech. It needs little debt, so P/E works well. It traded at 16.6 times earnings on 23 December 2026."
+    },
+    {
+     "q": "Why is TCS’s return on equity so high?",
+     "a": "IT services need few assets, and TCS pays out much of its cash. It was 51.8% in FY26."
+    },
+    {
+     "q": "Why might HyperVault change how investors value TCS?",
+     "a": "Data centres need heavy investment, which could lower its return on capital."
+    }
+   ]
+  },
+  "c": {
+   "name": "Tata Consultancy Services Limited",
+   "ticker": "TCS",
+   "industry": "IT services",
+   "summary": "It is about twice the size of Infosys, the next largest, by market value. Its 25% operating margin was above Infosys’s 21% adjusted margin in FY26.",
+   "competitors": [
+    {
+     "name": "Infosys",
+     "listed": true,
+     "ticker": "INFY",
+     "country": "India",
+     "overlap": "Global IT services",
+     "revenue": null,
+     "profit": null,
+     "value": "₹4.49 lakh crore",
+     "valueNote": "market value, 23 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/TCS/consolidated/"
+    },
+    {
+     "name": "HCLTech",
+     "listed": true,
+     "ticker": "HCLTECH",
+     "country": "India",
+     "overlap": "IT services and software",
+     "revenue": null,
+     "profit": null,
+     "value": "₹3.87 lakh crore",
+     "valueNote": "market value, 23 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/TCS/consolidated/"
+    },
+    {
+     "name": "Wipro",
+     "listed": true,
+     "ticker": "WIPRO",
+     "country": "India",
+     "overlap": "Global IT services",
+     "revenue": null,
+     "profit": null,
+     "value": "₹1.85 lakh crore",
+     "valueNote": "market value, 23 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/TCS/consolidated/"
+    },
+    {
+     "name": "Tech Mahindra",
+     "listed": true,
+     "ticker": "TECHM",
+     "country": "India",
+     "overlap": "IT services, strong in telecom",
+     "revenue": null,
+     "profit": null,
+     "value": "₹1.81 lakh crore",
+     "valueNote": "market value, 23 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/TCS/consolidated/"
+    },
+    {
+     "name": "LTIMindtree",
+     "listed": true,
+     "ticker": "LTIM",
+     "country": "India",
+     "overlap": "IT services",
+     "revenue": null,
+     "profit": null,
+     "value": "₹1.24 lakh crore",
+     "valueNote": "market value, 23 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/TCS/consolidated/"
+    },
+    {
+     "name": "Mphasis",
+     "listed": true,
+     "ticker": "MPHASIS",
+     "country": "India",
+     "overlap": "IT services, strong in banking",
+     "revenue": null,
+     "profit": null,
+     "value": "₹45,081 crore",
+     "valueNote": "market value, 23 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/TCS/consolidated/"
+    }
+   ],
+   "news": [],
+   "sectors": [
+    "IT"
+   ]
+  },
+  "srca": [],
+  "srcb": [],
+  "srcc": []
+ },
+ {
+  "q": "HDFC Bank",
+  "at": "2026-12-24T04:40:00+05:30",
+  "a": {
+   "found": true,
+   "name": "HDFC Bank Limited",
+   "short": "HDFC Bank",
+   "ticker": "HDFCBANK",
+   "exchange": "NSE",
+   "country": "India",
+   "sector": "Banks",
+   "about": "India’s largest private bank by market value. It earns the gap between interest on loans and deposits, plus fees. Figures below include its subsidiaries.",
+   "currency": "₹",
+   "unit": "crore",
+   "quote": {
+    "price": "865",
+    "change": "−0.43%",
+    "date": "2026-12-22",
+    "url": "https://www.screener.in/company/HDFCBANK/consolidated/"
+   },
+   "stats": [
+    {
+     "label": "Market value",
+     "value": "₹13.35 lakh crore",
+     "period": "22 Dec 2026",
+     "url": "https://www.screener.in/company/HDFCBANK/consolidated/"
+    },
+    {
+     "label": "P/E",
+     "value": "16.7",
+     "period": "22 Dec 2026",
+     "url": "https://www.screener.in/company/HDFCBANK/consolidated/"
+    },
+    {
+     "label": "Price to book",
+     "value": "2.2",
+     "period": "calculated from ₹391 book value",
+     "url": "https://www.screener.in/company/HDFCBANK/consolidated/"
+    },
+    {
+     "label": "Return on equity",
+     "value": "13.6%",
+     "period": "FY26",
+     "url": "https://www.screener.in/company/HDFCBANK/consolidated/"
+    },
+    {
+     "label": "Net interest margin",
+     "value": "3.16%",
+     "period": "Sep 2026 quarter, on total assets",
+     "url": "https://ticker.finology.in/discover/market-update/hdfc-bank-q2-fy27-results-analysis"
+    },
+    {
+     "label": "Gross bad loans",
+     "value": "1.11%",
+     "period": "Sep 2026",
+     "url": "https://ticker.finology.in/discover/market-update/hdfc-bank-q2-fy27-results-analysis"
+    },
+    {
+     "label": "Dividend yield",
+     "value": "1.50%",
+     "period": "22 Dec 2026",
+     "url": "https://www.screener.in/company/HDFCBANK/consolidated/"
+    },
+    {
+     "label": "52-week range",
+     "value": "₹669 to ₹1,006",
+     "period": "22 Dec 2026",
+     "url": "https://www.screener.in/company/HDFCBANK/consolidated/"
+    }
+   ],
+   "years": [
+    {
+     "period": "FY22",
+     "revenue": 135936,
+     "profit": 38151,
+     "url": "https://www.screener.in/company/HDFCBANK/consolidated/"
+    },
+    {
+     "period": "FY23",
+     "revenue": 170754,
+     "profit": 46149,
+     "url": "https://www.screener.in/company/HDFCBANK/consolidated/"
+    },
+    {
+     "period": "FY24",
+     "revenue": 283649,
+     "profit": 65446,
+     "url": "https://www.screener.in/company/HDFCBANK/consolidated/"
+    },
+    {
+     "period": "FY25",
+     "revenue": 336367,
+     "profit": 73440,
+     "url": "https://www.screener.in/company/HDFCBANK/consolidated/"
+    },
+    {
+     "period": "FY26",
+     "revenue": 348615,
+     "profit": 79219,
+     "url": "https://www.screener.in/company/HDFCBANK/consolidated/"
+    }
+   ],
+   "quarter": {
+    "period": "July to September 2026",
+    "revenue": "₹95,132 crore",
+    "revenueGrowth": "+9.4% from a year earlier",
+    "profit": "₹21,537 crore",
+    "profitGrowth": "+5.8% from a year earlier",
+    "url": "https://www.screener.in/company/HDFCBANK/consolidated/"
+   },
+   "peers": []
+  },
+  "b": {
+   "name": "HDFC Bank Limited",
+   "ticker": "HDFCBANK",
+   "news": [
+    {
+     "date": "2026-10-17",
+     "title": "Quarterly profit rose 4.7% as treasury gains shrank",
+     "text": "The bank alone earned ₹19,510 crore. Trading gains fell about 67%, and profit without them rose 12.6%.",
+     "so": "Look past trading gains, which swing with bond prices, to judge the core lending business.",
+     "url": "https://ticker.finology.in/discover/market-update/hdfc-bank-q2-fy27-results-analysis"
+    }
+   ],
+   "report": {
+    "year": "FY26",
+    "points": [
+     "Deposits grew 14.4%, faster than loans at 12.1%.",
+     "Loans were about 95% of deposits (calculated here).",
+     "Net profit for the bank alone was ₹74,671 crore, up 10.9%."
+    ],
+    "watch": "Watch the interest margin, which slipped to 3.16% in the September 2026 quarter.",
+    "url": "https://vpr.hkma.gov.hk/statics/assets/doc/100298/ar_26/ar_26_eng.pdf"
+   },
+   "deals": [],
+   "upcoming": [],
+   "risks": [
+    "Margins fall if deposits stay expensive.",
+    "A high loan-to-deposit ratio limits growth.",
+    "Bad loans could rise if the economy slows."
+   ],
+   "cards": [
+    {
+     "q": "Why do bankers use price to book, not EV/EBITDA, for HDFC Bank?",
+     "a": "Debt is a bank’s raw material, so EV has little meaning. Book value measures the capital that earns returns."
+    },
+    {
+     "q": "Why did HDFC Bank’s revenue jump in FY24?",
+     "a": "It merged with its parent, the mortgage lender HDFC Ltd, in July 2023."
+    },
+    {
+     "q": "HDFC Bank’s quarterly profit rose 4.7%, but 12.6% without treasury gains. Which matters more?",
+     "a": "The 12.6%. Treasury gains depend on bond prices and do not repeat reliably."
+    }
+   ]
+  },
+  "c": {
+   "name": "HDFC Bank Limited",
+   "ticker": "HDFCBANK",
+   "industry": "Indian banking",
+   "summary": "It is the most valuable bank in this group, about 15% ahead of ICICI Bank.",
+   "competitors": [
+    {
+     "name": "ICICI Bank",
+     "listed": true,
+     "ticker": "ICICIBANK",
+     "country": "India",
+     "overlap": "Private bank",
+     "revenue": null,
+     "profit": null,
+     "value": "₹11.64 lakh crore",
+     "valueNote": "market value, 22 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/HDFCBANK/consolidated/"
+    },
+    {
+     "name": "State Bank of India",
+     "listed": true,
+     "ticker": "SBIN",
+     "country": "India",
+     "overlap": "Largest state-owned bank",
+     "revenue": null,
+     "profit": null,
+     "value": "₹10.03 lakh crore",
+     "valueNote": "market value, 22 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/HDFCBANK/consolidated/"
+    },
+    {
+     "name": "Kotak Mahindra Bank",
+     "listed": true,
+     "ticker": "KOTAKBANK",
+     "country": "India",
+     "overlap": "Private bank",
+     "revenue": null,
+     "profit": null,
+     "value": "₹5.12 lakh crore",
+     "valueNote": "market value, 22 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/HDFCBANK/consolidated/"
+    },
+    {
+     "name": "Axis Bank",
+     "listed": true,
+     "ticker": "AXISBANK",
+     "country": "India",
+     "overlap": "Private bank",
+     "revenue": null,
+     "profit": null,
+     "value": "₹4.35 lakh crore",
+     "valueNote": "market value, 22 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/HDFCBANK/consolidated/"
+    },
+    {
+     "name": "Federal Bank",
+     "listed": true,
+     "ticker": "FEDERALBNK",
+     "country": "India",
+     "overlap": "Mid-sized private bank",
+     "revenue": null,
+     "profit": null,
+     "value": "₹83,610 crore",
+     "valueNote": "market value, 22 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/HDFCBANK/consolidated/"
+    },
+    {
+     "name": "IndusInd Bank",
+     "listed": true,
+     "ticker": "INDUSINDBK",
+     "country": "India",
+     "overlap": "Mid-sized private bank",
+     "revenue": null,
+     "profit": null,
+     "value": "₹77,202 crore",
+     "valueNote": "market value, 22 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/HDFCBANK/consolidated/"
+    }
+   ],
+   "news": [],
+   "sectors": [
+    "Banks"
+   ]
+  },
+  "srca": [],
+  "srcb": [],
+  "srcc": []
+ },
+ {
+  "q": "Maruti Suzuki",
+  "at": "2026-12-24T04:40:00+05:30",
+  "a": {
+   "found": true,
+   "name": "Maruti Suzuki India Limited",
+   "short": "Maruti Suzuki",
+   "ticker": "MARUTI",
+   "exchange": "NSE",
+   "country": "India",
+   "sector": "Auto",
+   "about": "India’s largest carmaker, controlled by Suzuki of Japan. It earns money from cars, exports, spare parts and service.",
+   "currency": "₹",
+   "unit": "crore",
+   "quote": {
+    "price": "13,625",
+    "change": "−0.1%",
+    "date": "2026-12-22",
+    "url": "https://www.screener.in/company/MARUTI/consolidated"
+   },
+   "stats": [
+    {
+     "label": "Market value",
+     "value": "₹4.28 lakh crore",
+     "period": "22 Dec 2026",
+     "url": "https://www.screener.in/company/MARUTI/consolidated"
+    },
+    {
+     "label": "P/E",
+     "value": "31.8",
+     "period": "22 Dec 2026",
+     "url": "https://www.screener.in/company/MARUTI/consolidated"
+    },
+    {
+     "label": "Return on equity",
+     "value": "14.3%",
+     "period": "FY26",
+     "url": "https://www.screener.in/company/MARUTI/consolidated"
+    },
+    {
+     "label": "Return on capital",
+     "value": "18.9%",
+     "period": "FY26",
+     "url": "https://www.screener.in/company/MARUTI/consolidated"
+    },
+    {
+     "label": "Dividend yield",
+     "value": "1.03%",
+     "period": "22 Dec 2026",
+     "url": "https://www.screener.in/company/MARUTI/consolidated"
+    },
+    {
+     "label": "52-week range",
+     "value": "₹10,984 to ₹17,372",
+     "period": "22 Dec 2026",
+     "url": "https://www.screener.in/company/MARUTI/consolidated"
+    },
+    {
+     "label": "Borrowings",
+     "value": "₹83 crore",
+     "period": "Sep 2026",
+     "url": "https://www.screener.in/company/MARUTI/consolidated"
+    },
+    {
+     "label": "Promoter holding",
+     "value": "58.72%",
+     "period": "Sep 2026",
+     "url": "https://www.screener.in/company/MARUTI/consolidated"
+    }
+   ],
+   "years": [
+    {
+     "period": "FY22",
+     "revenue": 88330,
+     "profit": 3880,
+     "url": "https://www.screener.in/company/MARUTI/consolidated"
+    },
+    {
+     "period": "FY23",
+     "revenue": 118410,
+     "profit": 8264,
+     "url": "https://www.screener.in/company/MARUTI/consolidated"
+    },
+    {
+     "period": "FY24",
+     "revenue": 141858,
+     "profit": 13488,
+     "url": "https://www.screener.in/company/MARUTI/consolidated"
+    },
+    {
+     "period": "FY25",
+     "revenue": 152913,
+     "profit": 14500,
+     "url": "https://www.screener.in/company/MARUTI/consolidated"
+    },
+    {
+     "period": "FY26",
+     "revenue": 183316,
+     "profit": 14680,
+     "url": "https://www.screener.in/company/MARUTI/consolidated"
+    }
+   ],
+   "quarter": {
+    "period": "July to September 2026",
+    "revenue": "₹53,356 crore",
+    "revenueGrowth": "+26.0% from a year earlier",
+    "profit": "₹2,466 crore",
+    "profitGrowth": "−26.4% from a year earlier",
+    "url": "https://www.screener.in/company/MARUTI/consolidated"
+   },
+   "peers": []
+  },
+  "b": {
+   "name": "Maruti Suzuki India Limited",
+   "ticker": "MARUTI",
+   "news": [
+    {
+     "date": "2026-12-22",
+     "title": "A supplier fire may cut output by up to 35,000 cars",
+     "text": "That is the company’s maximum estimate for 2026–27, about 1.5% of the previous year’s production. The shares fell about 2% the next day.",
+     "so": "A backlog of about 2.25 lakh cars means many sales may be delayed and not lost.",
+     "url": "https://www.angelone.in/news/stocks/maruti-suzuki-stock-falls-2-1-percent-as-supplier-fire-incident-raises-concerns-for-fy-2027-production"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "November sales rose 2.8% as exports fell",
+     "text": "It sold 2,35,478 vehicles. Domestic passenger vehicle sales rose 10.6%, but exports fell 23.3%.",
+     "so": "Strong demand at home is hiding weakness abroad.",
+     "url": "https://www.autocarpro.in/news/maruti-suzuki-sales-rise-28-percent-to-235478-units-in-november-2026-136266"
+    }
+   ],
+   "report": null,
+   "deals": [],
+   "upcoming": [],
+   "risks": [
+    "A supplier fire could limit production.",
+    "Profit fell 26% in the latest quarter even as revenue grew 26%.",
+    "Exports are falling."
+   ],
+   "cards": [
+    {
+     "q": "Maruti’s revenue rose 26% but profit fell 26% in the September 2026 quarter. What does that suggest?",
+     "a": "Costs grew faster than sales, so margins shrank. Check raw materials, discounts and new plant costs."
+    },
+    {
+     "q": "Who controls Maruti Suzuki?",
+     "a": "Suzuki of Japan. The promoter holding was 58.72% in September 2026."
+    },
+    {
+     "q": "How much debt does Maruti have?",
+     "a": "Almost none: ₹83 crore of borrowings in September 2026."
+    }
+   ]
+  },
+  "c": {
+   "name": "Maruti Suzuki India Limited",
+   "ticker": "MARUTI",
+   "industry": "passenger cars",
+   "summary": "Mahindra & Mahindra is slightly more valuable, though it also sells tractors. Maruti trades at 31.8 times earnings against Mahindra’s 21.5.",
+   "competitors": [
+    {
+     "name": "Mahindra & Mahindra",
+     "listed": true,
+     "ticker": "M&M",
+     "country": "India",
+     "overlap": "SUVs and tractors",
+     "revenue": null,
+     "profit": null,
+     "value": "₹4.33 lakh crore",
+     "valueNote": "market value, 22 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/MARUTI/consolidated"
+    },
+    {
+     "name": "Hyundai Motor India",
+     "listed": true,
+     "ticker": "HYUNDAI",
+     "country": "India",
+     "overlap": "Cars and SUVs",
+     "revenue": null,
+     "profit": null,
+     "value": "₹1.49 lakh crore",
+     "valueNote": "market value, 22 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/MARUTI/consolidated"
+    },
+    {
+     "name": "Tata Motors Passenger Vehicles",
+     "listed": true,
+     "ticker": "TMPV",
+     "country": "India",
+     "overlap": "Cars, electric cars and JLR",
+     "revenue": null,
+     "profit": null,
+     "value": "₹92,316 crore",
+     "valueNote": "market value, 22 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/MARUTI/consolidated"
+    }
+   ],
+   "news": [],
+   "sectors": [
+    "Auto"
+   ]
+  },
+  "srca": [],
+  "srcb": [],
+  "srcc": []
+ },
+ {
+  "q": "Sun Pharma",
+  "at": "2026-12-24T04:40:00+05:30",
+  "a": {
+   "found": true,
+   "name": "Sun Pharmaceutical Industries Limited",
+   "short": "Sun Pharma",
+   "ticker": "SUNPHARMA",
+   "exchange": "NSE",
+   "country": "India",
+   "sector": "Pharma",
+   "about": "India’s largest drugmaker by market value. It sells generic and patented medicines, mainly in India and the US.",
+   "currency": "₹",
+   "unit": "crore",
+   "quote": {
+    "price": "2,154",
+    "change": "+0.19%",
+    "date": "2026-12-23",
+    "url": "https://screener.in/company/SUNPHARMA/consolidated"
+   },
+   "stats": [
+    {
+     "label": "Market value",
+     "value": "₹5.17 lakh crore",
+     "period": "23 Dec 2026",
+     "url": "https://screener.in/company/SUNPHARMA/consolidated"
+    },
+    {
+     "label": "P/E",
+     "value": "42.0",
+     "period": "23 Dec 2026",
+     "url": "https://screener.in/company/SUNPHARMA/consolidated"
+    },
+    {
+     "label": "Return on equity",
+     "value": "16.0%",
+     "period": "FY26",
+     "url": "https://screener.in/company/SUNPHARMA/consolidated"
+    },
+    {
+     "label": "Return on capital",
+     "value": "20.5%",
+     "period": "FY26",
+     "url": "https://screener.in/company/SUNPHARMA/consolidated"
+    },
+    {
+     "label": "Dividend yield",
+     "value": "0.74%",
+     "period": "23 Dec 2026",
+     "url": "https://screener.in/company/SUNPHARMA/consolidated"
+    },
+    {
+     "label": "52-week range",
+     "value": "₹1,584 to ₹2,183",
+     "period": "23 Dec 2026",
+     "url": "https://screener.in/company/SUNPHARMA/consolidated"
+    },
+    {
+     "label": "Borrowings",
+     "value": "₹3,241 crore",
+     "period": "Sep 2026, before the Organon deal",
+     "url": "https://screener.in/company/SUNPHARMA/consolidated"
+    },
+    {
+     "label": "Promoter holding",
+     "value": "52.68%",
+     "period": "Sep 2026",
+     "url": "https://screener.in/company/SUNPHARMA/consolidated"
+    }
+   ],
+   "years": [
+    {
+     "period": "FY22",
+     "revenue": 38654,
+     "profit": 3389,
+     "url": "https://screener.in/company/SUNPHARMA/consolidated"
+    },
+    {
+     "period": "FY23",
+     "revenue": 43886,
+     "profit": 8513,
+     "url": "https://screener.in/company/SUNPHARMA/consolidated"
+    },
+    {
+     "period": "FY24",
+     "revenue": 48497,
+     "profit": 9610,
+     "url": "https://screener.in/company/SUNPHARMA/consolidated"
+    },
+    {
+     "period": "FY25",
+     "revenue": 52578,
+     "profit": 10965,
+     "url": "https://screener.in/company/SUNPHARMA/consolidated"
+    },
+    {
+     "period": "FY26",
+     "revenue": 58462,
+     "profit": 11509,
+     "url": "https://screener.in/company/SUNPHARMA/consolidated"
+    }
+   ],
+   "quarter": {
+    "period": "July to September 2026",
+    "revenue": "₹16,199 crore",
+    "revenueGrowth": "+11.9% from a year earlier",
+    "profit": "₹1,995 crore",
+    "profitGrowth": "−36.2% from a year earlier",
+    "url": "https://screener.in/company/SUNPHARMA/consolidated"
+   },
+   "peers": []
+  },
+  "b": {
+   "name": "Sun Pharmaceutical Industries Limited",
+   "ticker": "SUNPHARMA",
+   "news": [
+    {
+     "date": "2026-12-11",
+     "title": "Sun Pharma completed its $11.75bn purchase of Organon",
+     "text": "It paid $14 a share in cash, about $3.99bn for the equity. The rest reflects Organon’s existing debt and other obligations.",
+     "so": "It is Sun’s largest deal. The first test is how fast it brings debt down.",
+     "url": "https://business-news-today.com/sun-pharma-closes-11-75bn-organon-deal-can-its-biggest-bet-deliver/"
+    }
+   ],
+   "report": {
+    "year": "FY26",
+    "points": [
+     "Innovative medicines reached 22% of sales, and passed generics within US sales for the first time.",
+     "India sales rose 14%.",
+     "Research spending was 6.1% of sales."
+    ],
+    "watch": "The US FDA gave the Halol and Baska plants its “Official Action Indicated” status.",
+    "url": "https://thefootnotes.in/articles/sun-pharma-annual-report-2025-26-review"
+   },
+   "deals": [
+    {
+     "date": "2026-12-11",
+     "title": "Bought Organon",
+     "text": "$11.75bn including debt. It targets savings of about $350m a year by year four.",
+     "url": "https://business-news-today.com/sun-pharma-closes-11-75bn-organon-deal-can-its-biggest-bet-deliver/"
+    }
+   ],
+   "upcoming": [],
+   "risks": [
+    "Organon’s sales were falling about 2% a year when the deal closed.",
+    "US regulators have flagged two plants.",
+    "Growth is slowing at Ilumya, a key patented drug."
+   ],
+   "cards": [
+    {
+     "q": "Sun paid $3.99bn for Organon’s shares, but the deal is called $11.75bn. Why?",
+     "a": "$11.75bn is enterprise value. It adds Organon’s net debt and other obligations to the equity price."
+    },
+    {
+     "q": "What savings does Sun Pharma target from Organon?",
+     "a": "About $350m a year by the fourth year."
+    },
+    {
+     "q": "Why does innovative medicine matter for Sun Pharma?",
+     "a": "Patented drugs usually carry better margins than generics. They reached 22% of sales in FY26."
+    }
+   ]
+  },
+  "c": {
+   "name": "Sun Pharmaceutical Industries Limited",
+   "ticker": "SUNPHARMA",
+   "industry": "Indian pharma",
+   "summary": "It is almost four times the size of Zydus, the next largest listed Indian rival shown here, by market value.",
+   "competitors": [
+    {
+     "name": "Zydus Lifesciences",
+     "listed": true,
+     "ticker": "ZYDUSLIFE",
+     "country": "India",
+     "overlap": "Generics and vaccines",
+     "revenue": null,
+     "profit": null,
+     "value": "₹1.33 lakh crore",
+     "valueNote": "market value, 23 Dec 2026",
+     "valueUrl": "https://screener.in/company/SUNPHARMA/consolidated"
+    },
+    {
+     "name": "Cipla",
+     "listed": true,
+     "ticker": "CIPLA",
+     "country": "India",
+     "overlap": "Respiratory and generics",
+     "revenue": null,
+     "profit": null,
+     "value": "₹1.26 lakh crore",
+     "valueNote": "market value, 23 Dec 2026",
+     "valueUrl": "https://screener.in/company/SUNPHARMA/consolidated"
+    },
+    {
+     "name": "Dr Reddy’s",
+     "listed": true,
+     "ticker": "DRREDDY",
+     "country": "India",
+     "overlap": "Generics, strong in the US",
+     "revenue": null,
+     "profit": null,
+     "value": "₹1.12 lakh crore",
+     "valueNote": "market value, 23 Dec 2026",
+     "valueUrl": "https://screener.in/company/SUNPHARMA/consolidated"
+    },
+    {
+     "name": "Aurobindo Pharma",
+     "listed": true,
+     "ticker": "AUROPHARMA",
+     "country": "India",
+     "overlap": "Generics",
+     "revenue": null,
+     "profit": null,
+     "value": "₹1.12 lakh crore",
+     "valueNote": "market value, 23 Dec 2026",
+     "valueUrl": "https://screener.in/company/SUNPHARMA/consolidated"
+    },
+    {
+     "name": "Lupin",
+     "listed": true,
+     "ticker": "LUPIN",
+     "country": "India",
+     "overlap": "Generics and respiratory",
+     "revenue": null,
+     "profit": null,
+     "value": "₹98,480 crore",
+     "valueNote": "market value, 23 Dec 2026",
+     "valueUrl": "https://screener.in/company/SUNPHARMA/consolidated"
+    },
+    {
+     "name": "Glenmark Pharma",
+     "listed": true,
+     "ticker": "GLENMARK",
+     "country": "India",
+     "overlap": "Generics and skin care",
+     "revenue": null,
+     "profit": null,
+     "value": "₹93,961 crore",
+     "valueNote": "market value, 23 Dec 2026",
+     "valueUrl": "https://screener.in/company/SUNPHARMA/consolidated"
+    }
+   ],
+   "news": [],
+   "sectors": [
+    "Pharma"
+   ]
+  },
+  "srca": [],
+  "srcb": [],
+  "srcc": []
+ }
+]

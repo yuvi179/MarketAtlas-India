@@ -1,0 +1,32 @@
+# Data format
+
+`site/data.json` holds the daily edition. `python3 scripts/validate_data.py` checks it.
+
+## Top level
+
+| Key | Content |
+| --- | --- |
+| `updated` | When the last update ran, with the time zone |
+| `edition` | The date of the last market close shown |
+| `headline`, `figures`, `chart`, `flows`, `world` | The market summary on the Today page |
+| `top` | Six news ids for "What to know today" |
+| `calendar` | `[date, title, note, [source, url]]` |
+| `news`, `deals`, `signals`, `reports`, `sectors` | The main lists |
+| `cards` | Extra quiz cards |
+| `guide` | How common announcements are usually read |
+
+## Items
+
+**News:** `id`, `date`, `region` (`India` or `Global`), `sector`, `title`, `text`, `so` (why it matters), `source`.
+
+**Deals:** `id`, `date`, `buyer`, `target`, `value`, `usd` (millions, for sorting), `status`, `terms`, `why`, `learn`, `q`, `a`, `source`.
+
+**Signals:** `id`, `date`, `company`, `type`, `title`, `fact`, `move`, `shares`, `deal`, `tilt` (`Supportive`, `Mixed` or `Cautious`), `check` (three things to watch), `sources`, `q`, `a`, `outcome` (filled in later).
+
+**Reports:** `id`, `company`, `year`, `metrics` as `[name, value, change]`, `insights`, `watch`, `q`, `a`, `source`.
+
+A `source` is always `[name, https link]`.
+
+## Company profiles
+
+`site/companies.json` is a list. In each entry, `a` holds the numbers, `b` the news, annual report points, risks and quiz cards, and `c` the competitors. `c.sectors` names the news sectors to show under "Industry news". Each figure carries its own `url`.

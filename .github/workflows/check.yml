@@ -1,0 +1,34 @@
+name: Checks
+
+on:
+  push:
+  pull_request:
+  schedule:
+    # 9:20 AM India time. Fails, and so emails the owner, if the daily update has stopped.
+    - cron: '50 3 * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the data
+        run: python3 scripts/validate_data.py ${{ github.event_name == 'schedule' && '--max-age-days 2' || '' }}
+
+  site:
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Open every page in Chrome
+        run: npm test
+        env:
+          CHROME_PATH: /usr/bin/google-chrome

@@ -1,0 +1,128 @@
+// Opens the site in Chrome the way a GitHub Pages visitor would and checks the main features.
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import http from 'node:http';
+import path from 'node:path';
+import { after, before, test } from 'node:test';
+import puppeteer from 'puppeteer-core';
+
+const SITE = path.resolve(import.meta.dirname, '../site');
+const TYPES = {
+  '.html': 'text/html',
+  '.css': 'text/css',
+  '.js': 'text/javascript',
+  '.json': 'application/json',
+  '.svg': 'image/svg+xml',
+  '.png': 'image/png',
+};
+const VIEWS = ['today', 'company', 'news', 'signals', 'deals', 'sectors', 'reports', 'recall', 'about'];
+let server, browser, base;
+
+before(async () => {
+  server = http.createServer(async (req, res) => {
+    const file = path.join(
+      SITE,
+      path.normalize(new URL(req.url, 'http://x').pathname).replace(/\/$/, '/index.html'),
+    );
+    try {
+      const body = await readFile(file);
+      res.setHeader('content-type', TYPES[path.extname(file)] ?? 'application/octet-stream').end(body);
+    } catch {
+      res.writeHead(404).end();
+    }
+  });
+  await new Promise((r) => server.listen(0, r));
+  base = `http://localhost:${server.address().port}/`;
+  browser = await puppeteer.launch({
+    executablePath: process.env.CHROME_PATH ?? '/usr/bin/google-chrome',
+    args: ['--no-sandbox'],
+  });
+});
+after(async () => {
+  await browser?.close();
+  server?.close();
+});
+
+async function open(hash = 'today', width = 1200) {
+  const context = await browser.createBrowserContext();
+  const page = await context.newPage();
+  page.errors = [];
+  page.on('pageerror', (e) => page.errors.push(e.message));
+  await page.setViewport({ width, height: 850 });
+  await page.goto(`${base}#${hash}`, { waitUntil: 'domcontentloaded' });
+  await page.waitForSelector('#app h1');
+  await page.waitForFunction(() => saveState !== 'wait');
+  return page;
+}
+const text = (page, selector) => page.$eval(selector, (e) => e.innerText);
+
+for (const width of [1200, 390])
+  test(`every page loads without sideways scroll at ${width}px`, async () => {
+    const page = await open('today', width);
+    for (const view of VIEWS) {
+      await page.evaluate((v) => (location.hash = v), view);
+      await page.waitForFunction(
+        (v) => document.querySelector('nav [aria-current]')?.hash === '#' + v,
+        {},
+        view,
+      );
+      assert.ok((await text(page, 'h1')).length > 5, view);
+      assert.ok(
+        (await page.evaluate(() => document.documentElement.scrollWidth)) <= width,
+        `${view} is too wide`,
+      );
+    }
+    assert.deepEqual(page.errors, []);
+  });
+
+test('a prepared company profile shows numbers and competitors', async () => {
+  const page = await open('company');
+  await page.type('#coq', 'TCS');
+  await page.keyboard.press('Enter');
+  await page.waitForSelector('.cohead');
+  assert.match(await text(page, '.cohead h2'), /Tata Consultancy/);
+  assert.match(await text(page, '#coC'), /Infosys/);
+  assert.deepEqual(page.errors, []);
+});
+
+test('an unknown company gives a helpful answer', async () => {
+  const page = await open('company');
+  await page.type('#coq', '<b>Nope</b>');
+  await page.keyboard.press('Enter');
+  await page.waitForFunction(() =>
+    document.querySelector('#coA')?.innerText.includes('nothing about this company'),
+  );
+  assert.equal(await page.$('#coA h2 b'), null);
+});
+
+test('a note on a deal survives a reload', async () => {
+  const page = await open('deals');
+  await page.evaluate(() => {
+    const d = document.querySelector('details.deal');
+    d.open = true;
+    d.querySelector('textarea').value = 'My view';
+    d.querySelector('textarea').dispatchEvent(new Event('input', { bubbles: true }));
+    d.querySelector('form').requestSubmit();
+  });
+  await page.waitForFunction(() => Object.keys(localStorage).some((k) => k.startsWith('marketatlas:note_')));
+  await page.reload();
+  await page.waitForSelector('details.deal textarea');
+  await page.waitForFunction(() => document.querySelector('details.deal textarea').value === 'My view');
+});
+
+test('a quiz answer moves the card to a later day', async () => {
+  const page = await open('recall');
+  await page.click('#show');
+  await page.click('[data-grade="1"]');
+  await page.waitForFunction(() => Object.keys(localStorage).some((k) => k.startsWith('marketatlas:card_')));
+  const due = await page.evaluate(
+    () => JSON.parse(localStorage.getItem(Object.keys(localStorage).find((k) => k.includes('card_')))).due,
+  );
+  assert.ok(due > new Date().toISOString().slice(0, 10));
+});
+
+test('the deal calculators give the expected answers', async () => {
+  const page = await open('signals');
+  assert.match(await text(page, '#o-arb'), /95% chance/);
+  assert.match(await text(page, '#o-dil'), /Holders keep 91\.1%/);
+});

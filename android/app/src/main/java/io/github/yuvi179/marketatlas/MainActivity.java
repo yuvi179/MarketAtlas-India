@@ -8,6 +8,7 @@ import android.graphics.Insets;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
+import android.util.Log;
 import android.view.View;
 import android.view.WindowInsets;
 import android.webkit.RenderProcessGoneDetail;
@@ -24,6 +25,7 @@ public class MainActivity extends Activity {
     private static final String HOST = "yuvi179.github.io";
     private static final String PATH = "/MarketAtlas-India/";
     private static final String HOME = "https://" + HOST + PATH;
+    private static final int RETRY_MS = 5000;
 
     private WebView web;
     private View offline;
@@ -36,7 +38,7 @@ public class MainActivity extends Activity {
         setContentView(R.layout.main);
         web = findViewById(R.id.web);
         offline = findViewById(R.id.offline);
-        findViewById(R.id.retry).setOnClickListener(v -> web.reload());
+        findViewById(R.id.retry).setOnClickListener(v -> load());
         keepClearOfSystemBars(findViewById(R.id.root));
 
         WebSettings settings = web.getSettings();
@@ -48,8 +50,15 @@ public class MainActivity extends Activity {
         web.setWebViewClient(new Client());
 
         if (state == null || web.restoreState(state) == null) {
-            web.loadUrl(HOME);
+            load();
         }
+    }
+
+    private final Runnable load = this::load;
+
+    private void load() {
+        web.removeCallbacks(load);
+        web.loadUrl(HOME);
     }
 
     @Override
@@ -72,6 +81,7 @@ public class MainActivity extends Activity {
 
     @Override
     protected void onDestroy() {
+        web.removeCallbacks(load);
         web.destroy();
         super.onDestroy();
     }
@@ -152,6 +162,7 @@ public class MainActivity extends Activity {
         public void onReceivedError(WebView view, WebResourceRequest request, WebResourceError error) {
             if (request.isForMainFrame()) {
                 failed = true;
+                Log.w("MarketAtlas", "Page did not load: " + error.getDescription());
             }
         }
 
@@ -159,6 +170,10 @@ public class MainActivity extends Activity {
         public void onPageFinished(WebView view, String url) {
             offline.setVisibility(failed ? View.VISIBLE : View.GONE);
             web.setVisibility(failed ? View.INVISIBLE : View.VISIBLE);
+            if (failed) {
+                web.removeCallbacks(load);
+                web.postDelayed(load, RETRY_MS); // tries again by itself once the phone is online
+            }
         }
 
         @Override

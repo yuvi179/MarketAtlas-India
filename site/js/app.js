@@ -1,7 +1,7 @@
 // Routing, events, saved items and start-up.
 function draw() {
   const v = view();
-  app.innerHTML = V[v]();
+  app.innerHTML = V[v]() + ask();
   if (v === 'deals') list();
   if (v === 'news') newsList();
   if (v === 'company') fillCo();

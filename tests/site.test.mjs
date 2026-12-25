@@ -239,6 +239,7 @@ test('page views are counted without cookies, and a browser can opt out', async 
     assert.equal(await page.$eval('.ask-note a', (e) => e.href), 'https://forms.example/f');
     await page.evaluate(() => (location.hash = 'deals'));
     await page.waitForSelector('details.deal');
+    assert.ok(await page.$('.ask-note'), 'every page ends with the feedback link');
     await page.waitForNetworkIdle();
     assert.deepEqual(
       counted.map((c) => c.get('p')),

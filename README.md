@@ -89,6 +89,10 @@ docs/            Architecture, data format and method
 .github/         Checks and deployment
 ```
 
+## Feedback
+
+Tried the site? [Tell me what to fix first](https://forms.gle/eAj5c8JBu5F255yu5). It takes about two minutes.
+
 ## Good to know
 
 - Prices are the last reported close, not live quotes.

@@ -2,12 +2,13 @@
 
 ## Overview
 
-The site is a single page. `site/index.html` loads five plain scripts in order, and `app.js` fetches `data.json` and draws the page named in the address, such as `#deals`.
+The site is a single page. `site/index.html` loads six plain scripts in order, and `app.js` fetches `data.json` and draws the page named in the address, such as `#deals`.
 
 | File | Job |
 | --- | --- |
 | `core.js` | Shared state (`D` for data, `st` for what the visitor typed, `saved` for stored items), escaping, dates and percentages |
-| `company.js` | Finds a company, draws its profile, competitors and industry news |
+| `company.js` | Opens a company and draws its profile, competitors and industry news |
+| `search.js` | Suggests companies while the visitor types, and answers when a company has no profile or is not listed |
 | `signals.js` | Draws announcement readings and runs the three calculators |
 | `views.js` | One function per page that returns HTML |
 | `app.js` | Routing, clicks, forms, storage and start-up |
@@ -20,11 +21,21 @@ The scripts share one global scope, so there is no bundler. Load order matters: 
 
 | | GitHub Pages | claude.ai |
 | --- | --- | --- |
-| Company page | Prepared profiles from `companies.json` | Live web search for any listed company |
+| Company page | Prepared profiles from `companies.json`, and a short page for every other listed company | Live web search for any listed company |
 | Reading a pasted article | Hidden | Available |
 | Notes and quiz progress | Browser storage | The viewer's private storage |
 
 Both use the same item ids, so ids must never change once they are published.
+
+## Company search
+
+`search.js` loads `listed.json` the first time someone uses the search box, then matches in the browser, so no search leaves the device. `findCos` scores every company:
+
+1. A short name in the `alias` list (SBI, L&T, Zomato), or the exact name or ticker.
+2. A name, short name or ticker that starts with the typed text, or has words that do.
+3. If fewer than three match, spelling guesses. `edits` counts the letters to change, with two swapped letters as one change, and allows one to three depending on length.
+
+Companies with a full profile and those in the Nifty 100 and Nifty 500 move up. When nothing really matches, the list says so and offers the guesses as "Did you mean". The box follows the ARIA combobox pattern, so the arrow keys, Enter, Escape and screen readers work.
 
 ## Phones and offline use
 

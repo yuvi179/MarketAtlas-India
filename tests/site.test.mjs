@@ -127,14 +127,81 @@ test('a prepared company profile shows numbers and competitors', async () => {
   assert.deepEqual(page.errors, []);
 });
 
-test('an unknown company gives a helpful answer', async () => {
+const options = (page) =>
+  page.$$eval('#colist li', (all) => all.map((li) => li.querySelector('b').textContent));
+
+test('typing a name suggests companies, and a pick opens the page', async () => {
+  const page = await open('company', 390);
+  await page.type('#coq', 'mrf');
+  await page.waitForSelector('#colist li');
+  assert.deepEqual(await options(page), ['MRF']);
+  await page.click('#colist li');
+  await page.waitForSelector('.cohead');
+  assert.match(await text(page, '.cohead'), /NSE: MRF/);
+  assert.match(await text(page, '#coC'), /Apollo Tyres[^]*Bridgestone India\s*Not listed/);
+  assert.deepEqual(page.errors, []);
+});
+
+test('suggestions understand short names and spelling mistakes', async () => {
   const page = await open('company');
-  await page.type('#coq', '<b>Nope</b>');
+  await page.evaluate(() => loadListed());
+  const first = (q) => page.evaluate((q) => findCos(q)[0]?.e.name, q);
+  for (const [typed, name] of [
+    ['mfr', 'MRF'],
+    ['mrf ltd share price', 'MRF'],
+    ['relianse', 'Reliance Industries'],
+    ['infosis', 'Infosys'],
+    ['tata moters', 'Tata Motors'],
+    ['zomato', 'Eternal'],
+    ['L&T', 'Larsen & Toubro'],
+    ['sbi', 'State Bank of India'],
+    ['good year', 'Goodyear India'],
+    ['flipcart', 'Flipkart'],
+  ])
+    assert.equal(await first(typed), name, typed);
+});
+
+test('the arrow keys and Enter pick a suggestion', async () => {
+  const page = await open('company');
+  await page.type('#coq', 'tata mot');
+  await page.waitForSelector('#colist li');
+  const [name] = await options(page);
+  await page.keyboard.press('ArrowDown');
+  assert.equal(await page.$eval('#coq', (e) => e.getAttribute('aria-activedescendant')), 'co-0');
   await page.keyboard.press('Enter');
-  await page.waitForFunction(() =>
-    document.querySelector('#coA')?.innerText.includes('nothing about this company'),
-  );
+  await page.waitForSelector('#coA h2');
+  assert.equal(await text(page, '#coA h2'), name);
+});
+
+test('a listed company without a full profile still gets a useful page', async () => {
+  const page = await open('company');
+  await page.type('#coq', 'Asian Paints');
+  await page.keyboard.press('Enter');
+  await page.waitForSelector('#coA h2');
+  assert.match(await text(page, '#coA'), /NSE: ASIANPAINT[^]*does not have a full profile[^]*Screener/);
+  assert.ok(await page.$('#coA a[href="https://www.screener.in/company/ASIANPAINT/"]'));
+});
+
+test('the site says when a company is not listed', async () => {
+  const page = await open('company');
+  const search = async (name) => {
+    await page.type('#coq', name);
+    await page.keyboard.press('Enter');
+    await page.waitForFunction((n) => document.querySelector('#coA h2')?.innerText === n, {}, name);
+    return text(page, '#coA');
+  };
+  assert.match(await search('Flipkart'), /Not listed\.[^]*no share price/);
+  assert.match(await search('Apple'), /Listed in the US\.[^]*AAPL/);
+  assert.match(await search('<b>Nope</b>'), /No listed company found/);
   assert.equal(await page.$('#coA h2 b'), null);
+  assert.deepEqual(page.errors, []);
+});
+
+test('typing a name that is on no list says so before the search', async () => {
+  const page = await open('company');
+  await page.type('#coq', 'qqqzzz');
+  await page.waitForFunction(() => document.querySelector('#conote').innerText.includes('No company called'));
+  assert.deepEqual(await options(page), []);
 });
 
 test('a note on a deal survives a reload', async () => {

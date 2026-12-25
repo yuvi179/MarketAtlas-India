@@ -16,7 +16,7 @@ Financial news is spread across papers, exchange filings, annual reports and dea
 | Page | What you get |
 | --- | --- |
 | **Today** | The market close, sector moves, six stories to know and dates to watch |
-| **Company** | A one-page profile with valuation, five years of results, competitors, news and annual report points |
+| **Company** | Search 5,580 companies listed in India, with suggestions as you type and a clear answer when a company is not listed. Full profiles show valuation, five years of results, competitors, news and annual report points |
 | **News** | Stories across Indian sectors, with search, filters and an archive by month |
 | **Signals** | What an announcement may mean for the share price or a deal, and three calculators |
 | **Deals** | A tracker with terms, the logic of each deal and space for your own view |
@@ -46,7 +46,7 @@ flowchart LR
 ```
 
 - The site is plain HTML, CSS and JavaScript. It has no framework, build step or tracker.
-- All content sits in [`site/data.json`](site/data.json) and [`site/companies.json`](site/companies.json).
+- All content sits in [`site/data.json`](site/data.json) and [`site/companies.json`](site/companies.json). [`site/listed.json`](site/listed.json) is the list behind the company search.
 - Notes and quiz progress stay in the visitor's own browser.
 - A failed data check stops the deployment.
 - A daily check fails on any day without an update.
@@ -77,12 +77,13 @@ npm ci && npm test # open every page in Chrome
 site/            The website, deployed as it is
   js/core.js       Shared state and formatting
   js/company.js    Company profiles and competitors
+  js/search.js     Company suggestions and matching
   js/signals.js    Announcement readings and calculators
   js/views.js      One function per page
   js/app.js        Routing, events and saved items
   sw.js            Keeps a copy for use without a connection
 android/         The Android app
-scripts/         Data checks, news archive and headline collector
+scripts/         Data checks, news archive, company list and headline collector
 tests/           Browser tests
 docs/            Architecture, data format and method
 .github/         Checks and deployment

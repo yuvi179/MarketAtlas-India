@@ -1,8 +1,4 @@
 // Company page: live web lookup inside claude.ai, prepared profiles everywhere else.
-const NAMES =
-  'Reliance Industries|HDFC Bank|ICICI Bank|State Bank of India|Axis Bank|Kotak Mahindra Bank|IndusInd Bank|Bajaj Finance|Bajaj Finserv|Shriram Finance|Jio Financial Services|SBI Life|HDFC Life|LIC|TCS|Infosys|HCL Technologies|Wipro|Tech Mahindra|LTIMindtree|Coforge|Persistent Systems|Bharti Airtel|Vodafone Idea|Larsen & Toubro|Adani Enterprises|Adani Ports|Adani Power|NTPC|Power Grid|Tata Power|ONGC|Coal India|GAIL|Indian Oil|Tata Steel|JSW Steel|Hindalco|Vedanta|UltraTech Cement|Grasim|Ambuja Cements|Asian Paints|Hindustan Unilever|ITC|Nestle India|Britannia|Tata Consumer Products|Dabur|Titan|Trent|Eternal|Swiggy|Maruti Suzuki|Mahindra & Mahindra|Tata Motors|Bajaj Auto|Eicher Motors|Hero MotoCorp|TVS Motor|Sun Pharma|Dr Reddy’s|Cipla|Lupin|Zydus Lifesciences|Divi’s Laboratories|Apollo Hospitals|Max Healthcare|DLF|Godrej Properties|Oberoi Realty|Lodha Developers|Bharat Electronics|HAL|InterGlobe Aviation|Apple|Microsoft|Alphabet|Amazon|Nvidia|Meta|Tesla|JPMorgan Chase|Goldman Sachs|Morgan Stanley|Berkshire Hathaway|Samsung Electronics|TSMC|ASML|Nestle|Sanofi|HSBC|Toyota'.split(
-    '|',
-  );
 const slug = (s) =>
   String(s)
     .toLowerCase()
@@ -18,9 +14,6 @@ const num = (x) => {
 };
 const arr = (x) => (Array.isArray(x) ? x : []);
 let profiles = []; // from companies.json, same shape as a saved lookup
-const readyNames = () => [
-  ...new Set([...profiles.map((p) => p.a.short || p.a.name), ...D.reports.map((x) => x.company)]),
-];
 let cur = null,
   tick = null;
 const claudeAsk = (async () => {
@@ -139,8 +132,6 @@ const savedCos = () =>
     .filter(([k]) => k.startsWith('co_'))
     .map(([k, v]) => ({ key: k.slice(3), ...v }))
     .sort((a, b) => String(b.at).localeCompare(String(a.at)));
-const findForm = () =>
-  `<form class="find" data-find><label for="coq">Company name or ticker</label><input id="coq" type="search" list="conames" autocomplete="off" required maxlength="80" placeholder="${LIVE ? 'Tata Steel, INFY, Nvidia' : 'Reliance, TCS, HDFC Bank'}" value="${esc(st.coq)}"><button>Get a glimpse</button><datalist id="conames">${(LIVE ? NAMES : [...new Set([...readyNames(), ...D.deals.flatMap((d) => [d.buyer, d.target]), ...arr(D.signals).map((x) => x.company)])]).map((n) => `<option value="${esc(n)}">`).join('')}</datalist></form>`;
 async function part(c, k) {
   const load = 'l' + k,
     err = 'e' + k;
@@ -212,29 +203,32 @@ function openCo(c) {
   cur = { turns: [], ctl: new AbortController(), ...c };
   st.co = cur.key || '';
 }
-function lookup(q, fresh) {
+// Opens a company page. "e" is the company picked from the list; without it the name is matched first.
+async function lookup(q, fresh, e) {
   q = q.trim();
   if (!q) return;
-  const old = savedCos().find((c) => has(c, q));
   st.coq = '';
+  await loadListed();
+  const found = e ? { e } : resolveCo(q);
+  e = found.e;
+  const old = savedCos().find((c) => has(c, q) || (e?.exchange && c.a?.ticker === e.ticker)),
+    ready = !LIVE && (e ? profileOf(e) : !index && profiles.find((p) => has(p, q)));
   if (old && !fresh) openCo(old);
-  else if (!LIVE) {
-    const l = q.toLowerCase(),
-      ready =
-        profiles.find((p) => has(p, q)) ||
-        profiles.find((p) => l.length > 2 && p.a.name.toLowerCase().includes(l));
-    openCo(ready ? { ...ready, key: slug(ready.a.short || ready.a.name) } : { key: slug(q), q, local: true });
-  } else {
-    openCo({ key: slug(q), q, fresh: !!fresh });
-    part(cur, 'a');
-    part(cur, 'b');
-    part(cur, 'c');
-  }
+  else if (ready) openCo({ ...ready, key: slug(ready.a.short || ready.a.name) });
+  else if (LIVE && (fresh || (e && e.status !== 'Not listed')))
+    liveCo(e ? `${e.name} (${e.exchange || e.status}${e.ticker ? ': ' + e.ticker : ''})` : q, fresh);
+  else openCo({ key: slug(e?.name || q), q: e?.name || q, local: true, ...found });
   if (view() !== 'company') location.hash = 'company';
   else {
     draw();
     scrollTo(0, 0);
   }
+}
+function liveCo(q, fresh) {
+  openCo({ key: slug(q), q, fresh: !!fresh });
+  part(cur, 'a');
+  part(cur, 'b');
+  part(cur, 'c');
 }
 function finBars(list, k, title, c) {
   const v = list.map((y) => ({ p: y.period, n: num(y[k]) })).filter((y) => y.n != null);
@@ -442,35 +436,23 @@ const partM = (c) =>
   c.a?.found || c.local
     ? `<section><h2>Read more about ${esc(c.a?.short || c.a?.name || c.q)}</h2><p style="margin-top:10px">These open a search on each site, using your own subscription or sign-in where one is needed.${LIVE ? ' Paste any story into <a href="#signals">Signals</a> for a reading.' : ''}</p><p class="chips">${SITES.map(([n, f]) => `<a href="${esc(f(c.a?.short || c.a?.name || c.q))}" target="_blank" rel="noopener">${n}</a>`).join('')}</p></section>`
     : '';
-// Used outside claude.ai when no prepared profile exists: everything the site already knows.
 const repCard = (r, more = '') =>
   `<article class="rep"><div><h3>${esc(r.company)}</h3><p class="s">${esc(r.sector)}<br>${esc(r.year)}<br>${link(r.source)}</p>${more}</div><div><div class="kpi">${r.metrics.map((m) => `<div><span class="s">${esc(m[0])}</span><b>${esc(m[1])}</b><span class="s">${esc(m[2])}</span></div>`).join('')}</div>${r.insights.map((i) => `<p>${esc(i)}</p>`).join('')}<p class="so"><strong>Watch.</strong> ${esc(r.watch)}</p></div></article>`;
-function localCo(c) {
-  const l = c.q.toLowerCase(),
-    rep = D.reports.filter((r) => r.company.toLowerCase().includes(l) || l.includes(r.company.toLowerCase())),
-    any = rep.length || onSite(c);
-  return `<section>${rep.length ? '' : `<h2>${esc(c.q)}</h2>`}${rep.map((r) => repCard(r)).join('')}${
-    any
-      ? ''
-      : `<p style="margin-top:10px">There is nothing about this company on the site yet. Try one of these, or use the links below.</p><p class="chips">${readyNames()
-          .map((n) => `<button class="q" data-co="${esc(n)}">${esc(n)}</button>`)
-          .join('')}</p>`
-  }</section>`;
-}
 function onSite(c) {
-  const n = [c.q, c.a?.short, c.a?.ticker]
-      .filter((x) => x && String(x).length > 1)
-      .map(
-        (x) =>
-          new RegExp(
-            '(^|[^a-z0-9])' +
-              String(x)
-                .toLowerCase()
-                .replace(/[.*+?^${}()|[\]\\]/g, '\\$&') +
-              '($|[^a-z0-9])',
-          ),
+  if (c.local && !c.e) return '';
+  const word = (x, flags) =>
+      new RegExp(
+        '(^|[^a-zA-Z0-9])' + String(x).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[^a-zA-Z0-9])',
+        flags,
       ),
-    hit = (...t) => n.some((r) => r.test(t.join(' ').toLowerCase()));
+    ticker = c.a?.ticker || c.e?.ticker,
+    // A short name counts only when no other company starts with it, so Apollo Tyres is not Apollo Hospitals.
+    short = arr(c.e?.alias).filter((n) => !index.some((x) => x !== c.e && x.names[0].startsWith(n))),
+    n = [c.q, c.a?.short, ...arr(c.e?.also), ...short]
+      .filter((x) => x && String(x).length > 1)
+      .map((x) => word(x, 'i'));
+  if (ticker?.length > 2) n.push(word(ticker)); // capitals only: IDEA is a ticker, idea is a word
+  const hit = (...t) => n.some((r) => r.test(t.join(' ')));
   const rep = D.reports.filter((r) => hit(r.company)),
     de = D.deals.filter((d) => hit(d.buyer, d.target)),
     ne = D.news.filter((x) => hit(x.title, x.text));
@@ -570,7 +552,7 @@ function fillCo() {
   g('coB').innerHTML = c && !c.local ? partB(c) : '';
   g('coC').innerHTML = c && !c.local ? partC(c) : '';
   g('coB2').innerHTML = c && !c.local ? partB2(c) : '';
-  g('coL').innerHTML = c ? onSite(c) + partM(c) : '';
+  g('coL').innerHTML = c ? onSite(c) + (c.local ? localNews(c) : '') + partM(c) : '';
   if (!g('askq') || g('coQ').dataset.key !== c?.key) {
     fillQ();
     if (c) g('coQ').dataset.key = c.key;

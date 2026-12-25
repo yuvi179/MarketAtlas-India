@@ -29,6 +29,9 @@ app.addEventListener('input', (e) => {
   else if (t.id.startsWith('k-')) {
     st.k[t.id.slice(2)] = t.value;
     calc();
+  } else if (t.id === 'coq') {
+    st.coq = t.value;
+    suggest();
   } else if (t.id in st) {
     st[t.id] = t.value;
     list();
@@ -90,7 +93,12 @@ app.addEventListener('click', async (e) => {
     const id = t.dataset.deal;
     setTimeout(() => document.querySelector(`[data-id="${CSS.escape(id)}"]`)?.scrollIntoView(), 80);
   }
-  if (t.dataset.co) lookup(t.dataset.co);
+  if (t.dataset.co)
+    lookup(t.dataset.co, false, t.dataset.page && index?.find((x) => x.page === t.dataset.page));
+  if ('any' in t.dataset && cur) {
+    liveCo(cur.q);
+    draw();
+  }
   if (t.dataset.open) {
     const c = savedCos().find((x) => x.key === t.dataset.open);
     if (c) {

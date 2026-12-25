@@ -1413,5 +1413,301 @@
     "Banks"
    ]
   }
+ },
+ {
+  "q": "MRF",
+  "at": "2026-12-25T22:45:00+05:30",
+  "a": {
+   "found": true,
+   "name": "MRF Limited",
+   "short": "MRF",
+   "ticker": "MRF",
+   "exchange": "NSE",
+   "country": "India",
+   "sector": "Tyres",
+   "about": "Makes tyres for trucks, cars, two-wheelers and tractors. It earns money from vehicle makers, from replacement tyres sold through dealers, and from exports.",
+   "currency": "₹",
+   "unit": "crore",
+   "quote": {
+    "price": "1,30,485",
+    "change": null,
+    "date": "2026-12-24",
+    "url": "https://www.screener.in/company/MRF/consolidated/"
+   },
+   "stats": [
+    {
+     "label": "Market value",
+     "value": "₹55,341 crore",
+     "period": "24 Dec 2026",
+     "url": "https://www.screener.in/company/MRF/consolidated/"
+    },
+    {
+     "label": "P/E",
+     "value": "23.8",
+     "period": "24 Dec 2026",
+     "url": "https://www.screener.in/company/MRF/consolidated/"
+    },
+    {
+     "label": "Price to book",
+     "value": "2.5",
+     "period": "calculated from ₹51,340 book value",
+     "url": "https://www.screener.in/company/MRF/consolidated/"
+    },
+    {
+     "label": "Return on equity",
+     "value": "12.5%",
+     "period": "FY26",
+     "url": "https://www.screener.in/company/MRF/consolidated/"
+    },
+    {
+     "label": "Return on capital",
+     "value": "15.7%",
+     "period": "FY26",
+     "url": "https://www.screener.in/company/MRF/consolidated/"
+    },
+    {
+     "label": "EBITDA margin",
+     "value": "11.05%",
+     "period": "Sep 2026 quarter",
+     "url": "https://upstox.com/news/market-news/stocks/mrf-shares-rise-despite-weak-q2-results-as-raw-materials-costs-surge-check-dividend-record-date-details/article-203280/"
+    },
+    {
+     "label": "Dividend",
+     "value": "₹235 a share",
+     "period": "FY26",
+     "url": "https://www.autocarpro.in/news/mrf-fy26-net-profit-rises-30-revenue-up-11-to-rs-31654-crore-132483"
+    },
+    {
+     "label": "Promoter holding",
+     "value": "27.61%",
+     "period": "Sep 2026",
+     "url": "https://www.screener.in/company/MRF/consolidated/"
+    },
+    {
+     "label": "52-week range",
+     "value": "₹1,15,190 to ₹1,55,205",
+     "period": "24 Dec 2026",
+     "url": "https://www.screener.in/company/MRF/consolidated/"
+    }
+   ],
+   "years": [
+    {
+     "period": "FY22",
+     "revenue": 19317,
+     "profit": 669,
+     "url": "https://www.screener.in/company/MRF/consolidated/"
+    },
+    {
+     "period": "FY23",
+     "revenue": 23008,
+     "profit": 769,
+     "url": "https://www.screener.in/company/MRF/consolidated/"
+    },
+    {
+     "period": "FY24",
+     "revenue": 25169,
+     "profit": 2081,
+     "url": "https://www.screener.in/company/MRF/consolidated/"
+    },
+    {
+     "period": "FY25",
+     "revenue": 28152,
+     "profit": 1873,
+     "url": "https://www.screener.in/company/MRF/consolidated/"
+    },
+    {
+     "period": "FY26",
+     "revenue": 31149,
+     "profit": 2426,
+     "url": "https://www.screener.in/company/MRF/consolidated/"
+    }
+   ],
+   "quarter": {
+    "period": "July to September 2026",
+    "revenue": "₹8,660 crore",
+    "revenueGrowth": "+17.4% from a year earlier",
+    "profit": "₹387 crore",
+    "profitGrowth": "−26.6% from a year earlier",
+    "url": "https://businessupturn.com/business/mrf-q2-results-net-profit-falls-27-to-rs387-crore-as-margins-shrink-on-higher-material-costs/"
+   },
+   "peers": []
+  },
+  "b": {
+   "name": "MRF Limited",
+   "ticker": "MRF",
+   "news": [
+    {
+     "date": "2026-11-10",
+     "title": "Quarterly profit fell 27% even as sales rose 17%",
+     "text": "Net profit was ₹387 crore on revenue of ₹8,660 crore. The EBITDA margin fell to about 11% from about 15% as material costs rose.",
+     "so": "Sales growth did not protect profit, because price rises came later than cost rises.",
+     "url": "https://businessupturn.com/business/mrf-q2-results-net-profit-falls-27-to-rs387-crore-as-margins-shrink-on-higher-material-costs/"
+    },
+    {
+     "date": "2026-11-09",
+     "title": "Tyre makers raised prices but could not cover their costs",
+     "text": "Apollo Tyres raised prices 13% to 15% by the end of October, but needed 16% to 17%. Natural rubber touched ₹300 a kg in India.",
+     "so": "MRF buys the same materials, so its margins depend on how fast it can raise prices too.",
+     "url": "https://www.business-standard.com/industry/news/ceat-to-apollo-tyres-tyre-makers-find-little-grip-on-rising-input-costs-126110901020_1.html"
+    },
+    {
+     "date": "2026-08-25",
+     "title": "Tyre industry margins were forecast to fall in FY27",
+     "text": "Operating margins were projected at about 12%, from about 14.2% in FY26. Six large makers plan about ₹18,000 crore of investment over two years.",
+     "so": "High spending while margins fall leaves less cash for shareholders.",
+     "url": "https://www.sahi.com/news/mrf-tyre-makers-operating-margins-seen-falling-200-250-bps-in-fy27-211-PE1_CORP"
+    },
+    {
+     "date": "2026-05-08",
+     "title": "Yearly profit rose 30% to ₹2,426 crore",
+     "text": "Total income grew 11% to ₹31,654 crore, and sales crossed ₹30,000 crore for the first time. The dividend for the year was ₹235 a share.",
+     "so": "FY26 is a high base, which makes the FY27 falls look sharper.",
+     "url": "https://www.autocarpro.in/news/mrf-fy26-net-profit-rises-30-revenue-up-11-to-rs-31654-crore-132483"
+    }
+   ],
+   "report": {
+    "year": "FY26",
+    "points": [
+     "Total income of the company alone rose 11% to ₹31,140 crore, and net profit rose to ₹2,355 crore from ₹1,823 crore.",
+     "Exports were almost flat at ₹2,324 crore, against ₹2,307 crore a year earlier.",
+     "It spent ₹254.77 crore of capital and ₹228.50 crore of running costs on research and development."
+    ],
+    "watch": "The company expects costlier oil-based materials and freight to hurt margins in FY27.",
+    "url": "https://www.mrftyres.com/downloads/Annual%20Report%20-%20Final%2013.7.2026.pdf"
+   },
+   "deals": [],
+   "upcoming": [],
+   "risks": [
+    "Natural rubber and oil-based materials are its largest costs, and both rose sharply in 2026.",
+    "Its P/E of 23.8 is well above Apollo Tyres at 13.5, so weak results could hurt the price more.",
+    "Large rivals are adding capacity, which could limit price rises."
+   ],
+   "cards": [
+    {
+     "q": "MRF’s sales rose 17% in the September 2026 quarter, but profit fell 27%. Why?",
+     "a": "Rubber and oil-based materials became costlier faster than tyre prices rose. The EBITDA margin fell to about 11% from about 15%."
+    },
+    {
+     "q": "One MRF share costs about ₹1.3 lakh. Does that make it expensive?",
+     "a": "No. The price is high because there are only about 42 lakh shares. Compare the P/E of 23.8 with other tyre makers instead."
+    },
+    {
+     "q": "Which input costs matter most to a tyre maker?",
+     "a": "Natural rubber, and materials made from crude oil such as synthetic rubber and carbon black."
+    }
+   ]
+  },
+  "c": {
+   "name": "MRF Limited",
+   "ticker": "MRF",
+   "industry": "Indian tyres",
+   "summary": "MRF has the highest sales and market value among these tyre makers. In FY26 its net margin was about 7.8%, against 4.8% at Apollo Tyres and 4.4% at CEAT.",
+   "competitors": [
+    {
+     "name": "Apollo Tyres",
+     "listed": true,
+     "ticker": "APOLLOTYRE",
+     "country": "India",
+     "overlap": "Truck and car tyres, India and Europe",
+     "revenue": "₹28,471 crore",
+     "revenuePeriod": "FY26",
+     "revenueUrl": "https://www.screener.in/company/APOLLOTYRE/consolidated/",
+     "profit": "₹1,372 crore",
+     "profitPeriod": "FY26",
+     "profitUrl": "https://www.screener.in/company/APOLLOTYRE/consolidated/",
+     "value": "₹27,976 crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/APOLLOTYRE/consolidated/"
+    },
+    {
+     "name": "JK Tyre",
+     "listed": true,
+     "ticker": "JKTYRE",
+     "country": "India",
+     "overlap": "Truck and car tyres",
+     "revenue": "₹16,327 crore",
+     "revenuePeriod": "FY26",
+     "revenueUrl": "https://www.screener.in/company/JKTYRE/consolidated/",
+     "profit": "₹776 crore",
+     "profitPeriod": "FY26",
+     "profitUrl": "https://www.screener.in/company/JKTYRE/consolidated/",
+     "value": "₹9,687 crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/JKTYRE/consolidated/"
+    },
+    {
+     "name": "CEAT",
+     "listed": true,
+     "ticker": "CEATLTD",
+     "country": "India",
+     "overlap": "Two-wheeler, car and truck tyres",
+     "revenue": "₹15,678 crore",
+     "revenuePeriod": "FY26",
+     "revenueUrl": "https://www.screener.in/company/CEATLTD/consolidated/",
+     "profit": "₹697 crore",
+     "profitPeriod": "FY26",
+     "profitUrl": "https://www.screener.in/company/CEATLTD/consolidated/",
+     "value": "₹14,270 crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/CEATLTD/consolidated/"
+    },
+    {
+     "name": "Bridgestone India",
+     "listed": false,
+     "ticker": null,
+     "country": "India",
+     "overlap": "Car and truck tyres",
+     "revenue": "₹5,432 crore",
+     "revenuePeriod": "FY26, total revenue",
+     "revenueUrl": "https://www.tofler.in/bridgestone-india-private-limited/company/U25111PN1996PTC147267",
+     "profit": "₹645 crore",
+     "profitPeriod": "FY26, total revenue",
+     "profitUrl": "https://www.tofler.in/bridgestone-india-private-limited/company/U25111PN1996PTC147267",
+     "value": null
+    },
+    {
+     "name": "Michelin India",
+     "listed": false,
+     "ticker": null,
+     "country": "India",
+     "overlap": "Truck and car tyres",
+     "revenue": "₹2,474 crore",
+     "revenuePeriod": "FY25, total revenue",
+     "revenueUrl": "https://www.tofler.in/michelin-india-private-limited/company/U25119TN2009PTC071454",
+     "profit": "₹5.9 crore",
+     "profitPeriod": "FY25, total revenue",
+     "profitUrl": "https://www.tofler.in/michelin-india-private-limited/company/U25119TN2009PTC071454",
+     "value": null
+    },
+    {
+     "name": "TVS Srichakra",
+     "listed": true,
+     "ticker": "TVSSRICHAK",
+     "country": "India",
+     "overlap": "Two-wheeler tyres",
+     "revenue": null,
+     "profit": null,
+     "value": "₹3,292 crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/MRF/consolidated/"
+    },
+    {
+     "name": "Goodyear India",
+     "listed": true,
+     "ticker": "GOODYEAR",
+     "country": "India",
+     "overlap": "Farm and car tyres",
+     "revenue": null,
+     "profit": null,
+     "value": "₹1,488 crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/MRF/consolidated/"
+    }
+   ],
+   "news": [],
+   "sectors": [
+    "Auto"
+   ]
+  }
  }
 ]

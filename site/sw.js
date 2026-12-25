@@ -1,16 +1,18 @@
 // Keeps a copy of the site so it opens without a connection. The network always comes first, so the
 // daily update shows as soon as it is live.
-const CACHE = 'marketatlas-1';
+const CACHE = 'marketatlas-2';
 const FILES = [
   './',
   'css/style.css',
   'js/core.js',
   'js/company.js',
+  'js/search.js',
   'js/signals.js',
   'js/views.js',
   'js/app.js',
   'data.json',
   'companies.json',
+  'listed.json',
 ];
 const FONTS = ['https://fonts.googleapis.com', 'https://fonts.gstatic.com'];
 

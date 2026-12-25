@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check site/data.json and site/companies.json before they go live.
+"""Check site/data.json, site/companies.json and site/listed.json before they go live.
 
 Run: python3 scripts/validate_data.py [--today]
 """
@@ -104,6 +104,37 @@ def check_companies(path, today):
     print(f"profiles {len(companies):3} companies")
 
 
+def check_listed(path, today):
+    """The list behind the company search. A company must not be both listed and "Not listed"."""
+    listed = json.loads(path.read_text(encoding="utf-8"))
+    check_date("listed", listed.get("asOf"), today)
+    names, codes = set(), set()
+    for kind in ("nse", "sme", "bse"):
+        for line in listed[kind]:
+            parts = line.split("|")
+            if len(parts) < 2 or not all(parts[:2]):
+                fail(f"listed/{kind}", f"bad line {line!r}")
+                continue
+            if parts[0] in codes:
+                fail(f"listed/{kind}", f"{parts[0]} appears twice")
+            codes.add(parts[0])
+            names.add(parts[1].lower())
+    for name, ticker in listed["alias"].items():
+        if ticker not in codes:
+            fail(f"listed/alias/{name}", f"{ticker} is not on the list")
+    for item in listed["other"]:
+        where = f"listed/other/{item.get('name')}"
+        status = item.get("status", "")
+        if status not in ("Not listed", "Trading suspended") and not status.startswith("Listed in "):
+            fail(where, f"unknown status {status!r}")
+        if status == "Not listed" and names & {n.lower() for n in [item["name"], *item.get("also", [])]}:
+            fail(where, "is on the exchange list now, so remove it here")
+        for ticker in item.get("see", []):
+            if ticker not in codes:
+                fail(where, f"{ticker} is not on the list")
+    print(f"listed {len(codes):5} companies, as of {listed['asOf']}")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--today", action="store_true", help="fail when the site was not updated today, India time")
@@ -114,6 +145,7 @@ def main():
     check_items(data, now.date())
     check_archive(data, now.date())
     check_companies(SITE / "companies.json", now.date())
+    check_listed(SITE / "listed.json", now.date())
     news_ids = {n["id"] for n in data["news"]}
     for top in data["top"]:
         if top not in news_ids:

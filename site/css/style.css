@@ -621,6 +621,73 @@ footer .s {
 .find label {
   grid-column: 1/-1;
 }
+.combo {
+  position: relative;
+}
+.combo input {
+  width: 100%;
+}
+#cobox {
+  position: absolute;
+  z-index: 5;
+  top: calc(100% + 4px);
+  left: 0;
+  width: 100%;
+  max-height: min(430px, 56vh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 4px;
+  background: var(--box);
+  border: 1px solid var(--rule);
+  box-shadow: 0 10px 24px #1d1b1621;
+}
+#colist {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#colist li {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+#colist li:hover,
+#colist li[aria-selected='true'] {
+  background: var(--tint);
+}
+#colist b {
+  font-weight: 600;
+}
+#colist small {
+  display: block;
+  color: var(--soft);
+}
+#colist em {
+  flex: none;
+  font-style: normal;
+  font-size: 13px;
+  color: var(--teal);
+}
+#colist em.off {
+  color: var(--down);
+}
+#conote {
+  padding: 8px 10px;
+}
+#conote:empty {
+  display: none;
+}
+@media (max-width: 560px) {
+  .find:has(.combo) {
+    position: relative;
+  }
+  .combo {
+    position: static;
+  }
+}
 .chips {
   display: flex;
   flex-wrap: wrap;

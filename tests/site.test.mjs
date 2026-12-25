@@ -77,6 +77,21 @@ for (const width of [1200, 390])
     assert.deepEqual(page.errors, []);
   });
 
+test('chart bars stay inside their column on any day', async () => {
+  for (const view of ['today', 'sectors']) {
+    const page = await open(view);
+    const outside = await page.evaluate(
+      () =>
+        [...document.querySelectorAll('.bar i')].filter((bar) => {
+          const a = bar.getBoundingClientRect();
+          const b = bar.parentElement.getBoundingClientRect();
+          return a.left < b.left - 1 || a.right > b.right + 1;
+        }).length,
+    );
+    assert.equal(outside, 0, view);
+  }
+});
+
 test('a prepared company profile shows numbers and competitors', async () => {
   const page = await open('company');
   await page.type('#coq', 'TCS');

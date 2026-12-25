@@ -19,7 +19,12 @@ ${LIVE ? `<section><h2>Read any announcement</h2><p style="margin-top:10px">Past
     return `<h1>${LIVE ? 'Get a glimpse of any listed company' : 'Get a glimpse of a company'}</h1><p style="margin-top:12px">${LIVE ? 'Type a name. Claude searches the web for its numbers, news and annual report, then finds its competitors, listed or not, and news from its industry.' : 'Pick a prepared profile for its numbers, news and competitors, or type any name to see everything the site has on it.'} Each item links to its source.</p>${findForm()}${LIVE ? '' : `<p class="chips"><span class="s">Profiles</span>${profiles.map((p) => `<button class="q" data-co="${esc(p.a.short || p.a.name)}">${esc(p.a.short || p.a.name)}</button>`).join('')}</p>`}<div id="coR"></div><div id="coA" aria-live="polite"></div><div id="coB"></div><div id="coC"></div><div id="coB2"></div><div id="coL"></div><div id="coQ"></div><div id="coS"></div>`;
   },
   today() {
-    const b = bars(0, -1.6, 1.6),
+    const most = Math.max(
+        1,
+        ...D.chart.rows.map((m) => Math.abs(m[1])),
+        ...D.world.map((w) => Math.abs(w[2])),
+      ),
+      b = bars(0, -most, most),
       old = Math.round((new Date(today()) - new Date((D.updated || D.edition).slice(0, 10))) / 864e5),
       row = (n, sub, v, src, tip) =>
         `<div class="row" title="${esc(n + ' ' + pct(v, 2) + (tip ? ', closed at ' + tip : ''))}"><span>${src ? `<a href="${esc(src[1])}">${esc(n)}</a>` : esc(n)}${sub ? `<small>${esc(sub)}</small>` : ''}</span>${b(v)}<span class="num">${pct(v, 2)}</span></div>`;
@@ -74,7 +79,7 @@ ${LIVE ? `<section><h2>Read any announcement</h2><p style="margin-top:10px">Past
   },
   sectors() {
     const L = [...D.sectors].sort((a, b) => b.year - a.year),
-      b = bars(0, -20, 42),
+      b = bars(0, Math.min(0, ...L.map((s) => s.year)), Math.max(1, ...L.map((s) => s.year))),
       top = L[0],
       low = L[L.length - 1];
     return `<h1>${esc(top.name)} lead over one year, and ${esc(low.name)} trail</h1><p style="margin-top:12px">One-year move of each Nifty sector index. Open one to see what moves it, how bankers value it and its latest news.</p><div style="margin-top:24px">${L.map(
@@ -92,7 +97,7 @@ ${LIVE ? `<section><h2>Read any announcement</h2><p style="margin-top:10px">Past
     ).join(
       '',
     )}</div><p class="s" style="margin-top:12px">${esc(D.sectorsNote)} ${D.sectorsSources.map(link).join(', ')}</p>
-<section><h2>US sectors for comparison</h2><div class="scroll"><table><thead><tr><th>S&amp;P 500 sector</th><th>Day</th><th>1 month</th><th>2026 so far</th></tr></thead><tbody>${D.us.map((r) => `<tr><td>${esc(r[0])}</td><td>${pct(r[1], 2)}</td><td>${pct(r[2])}</td><td>${pct(r[3])}</td></tr>`).join('')}</tbody></table></div><p class="s" style="margin-top:12px">Sector ETFs to the 22 December close. ${link(D.usSource)}</p></section>`;
+<section><h2>US sectors for comparison</h2><div class="scroll"><table><thead><tr><th>S&amp;P 500 sector</th><th>Day</th><th>1 month</th><th>2026 so far</th></tr></thead><tbody>${D.us.map((r) => `<tr><td>${esc(r[0])}</td><td>${pct(r[1], 2)}</td><td>${pct(r[2])}</td><td>${pct(r[3])}</td></tr>`).join('')}</tbody></table></div><p class="s" style="margin-top:12px">${esc(D.usNote)} ${link(D.usSource)}</p></section>`;
   },
   reports() {
     return `<h1>What the annual reports say</h1><p style="margin-top:12px">The numbers that matter, what is behind them and what to watch, from the latest annual reports.</p>${[

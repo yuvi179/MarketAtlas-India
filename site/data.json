@@ -1,42 +1,42 @@
 {
- "edition": "2026-12-23",
- "headline": "Indian shares ended a two-day slide as oil fell, but IT held them back",
+ "edition": "2026-12-24",
+ "headline": "Indian shares fell almost 1% as US inflation and oil raised rate fears",
  "figures": [
   {
    "name": "Nifty 50",
-   "value": "25,526",
-   "move": "+0.24%",
+   "value": "25,280.40",
+   "move": "−0.96%",
    "source": [
     "HDFC Sky",
-    "https://hdfcsky.com/news/market-close-report-today-december-23-2026-sensex-nifty-snap-two-day-losing-streak-as-crude-oil-reverses-gains"
+    "https://hdfcsky.com/news/market-close-report-today-december-24-2026-nifty-sensex-plunge-as-oil-fed-scare-stocks"
    ]
   },
   {
    "name": "Sensex",
-   "value": "82,965.33",
-   "move": "+0.16%",
+   "value": "82,179.20",
+   "move": "−0.95%",
    "source": [
     "HDFC Sky",
-    "https://hdfcsky.com/news/market-close-report-today-december-23-2026-sensex-nifty-snap-two-day-losing-streak-as-crude-oil-reverses-gains"
+    "https://hdfcsky.com/news/market-close-report-today-december-24-2026-nifty-sensex-plunge-as-oil-fed-scare-stocks"
    ]
   },
   {
    "name": "Rupees per dollar",
-   "value": "92.845",
-   "move": "from 92.79",
+   "value": "92.93",
+   "move": "from 92.845",
    "source": [
-    "Business Recorder / Reuters",
-    "https://www.brecorder.com/news/40454991/indian-rupee-dips-as-year-end-flows-oil-worries-pinch"
+    "HDFC Sky",
+    "https://hdfcsky.com/news/market-close-report-today-december-24-2026-nifty-sensex-plunge-as-oil-fed-scare-stocks"
    ]
   },
   {
    "name": "Brent crude",
-   "value": "$88.13",
-   "move": "−3.5%",
-   "note": "Afternoon in New York",
+   "value": "$90.80",
+   "move": "+0.2%",
+   "note": "24 December settlement",
    "source": [
-    "AP via Korea Times",
-    "https://www.koreatimes.co.kr/world/20261224/wall-street-drifts-in-its-last-full-day-of-trading-this-week"
+    "The Edge",
+    "https://edgeconsultancykw.com/oil-update-24-december-2026/"
    ]
   },
   {
@@ -62,187 +62,179 @@
   "title": "One-day move by Nifty sector index",
   "rows": [
    [
-    "Realty",
-    1.02
-   ],
-   [
-    "Auto",
-    0.97
-   ],
-   [
-    "PSU Bank",
-    0.92
+    "Bank",
+    -0.02
    ],
    [
     "Media",
-    0.84
-   ],
-   [
-    "FMCG",
-    0.62
-   ],
-   [
-    "Pharma",
-    0.6
-   ],
-   [
-    "Financial Services",
-    0.45
-   ],
-   [
-    "Bank",
-    0.4
-   ],
-   [
-    "Energy",
-    0.21
+    -0.17
    ],
    [
     "Metal",
-    0.13
+    -0.19
+   ],
+   [
+    "PSU Bank",
+    -0.21
+   ],
+   [
+    "Financial Services",
+    -0.37
+   ],
+   [
+    "Energy",
+    -0.42
+   ],
+   [
+    "Pharma",
+    -0.55
+   ],
+   [
+    "Auto",
+    -1.63
+   ],
+   [
+    "Realty",
+    -1.95
+   ],
+   [
+    "FMCG",
+    -2.09
    ],
    [
     "IT",
-    -1.28
+    -2.38
    ]
   ],
   "source": [
    "DSIJ",
-   "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-and-sensex-end-higher-realty-stocks-gain-102-it-falls-128-61156"
+   "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-falls-over-800-points-nifty-50-ends-below-25300-it-and-fmcg-stocks-lead-losses-61198"
   ]
  },
- "flows": "On Tuesday, foreign investors sold ₹2,534 crore of Indian shares and domestic institutions bought ₹3,331 crore (provisional).",
+ "flows": "On Thursday, foreign investors sold ₹1,855 crore of Indian shares and domestic institutions bought ₹2,211 crore (provisional).",
  "flowsSource": [
-  "HDFC Sky",
-  "https://hdfcsky.com/news/market-close-report-today-december-23-2026-sensex-nifty-snap-two-day-losing-streak-as-crude-oil-reverses-gains"
+  "KC Securities",
+  "https://kcsecurities.com/news-detail/stock-market-today-24-dec-2026/"
  ],
  "world": [
   [
-   "DAX",
-   "Germany",
-   1.41,
-   null,
-   [
-    "The Edge",
-    "https://edgeconsultancykw.com/europe-market-wrap-23-december-2026/"
-   ]
-  ],
-  [
-   "Nasdaq",
+   "Dow",
    "US",
-   1.14,
-   "25,028.96",
+   0.86,
+   "50,539.15",
    [
-    "Vista Partners",
-    "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
-   ]
-  ],
-  [
-   "CAC 40",
-   "France",
-   1.07,
-   "8,355.68",
-   [
-    "ad-hoc-news",
-    "https://www.ad-hoc-news.de/boerse/news/marktberichte/cac-40-closes-1-07-prozent-higher-at-8-355-68-on-wednesday/70698259"
+    "CEO Economy",
+    "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
    ]
   ],
   [
    "S&P 500",
    "US",
-   0.82,
-   "7,378.44",
+   0.71,
+   "7,430.93",
    [
-    "Vista Partners",
-    "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
+    "CEO Economy",
+    "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
    ]
   ],
   [
-   "Dow",
+   "Nikkei 225",
+   "Japan",
+   0.7,
+   "60,615.39",
+   [
+    "The Edge",
+    "https://edgeconsultancykw.com/europe-market-wrap-24-december-2026/"
+   ]
+  ],
+  [
+   "Nasdaq",
    "US",
-   0.65,
-   "50,106.46",
+   0.63,
+   "25,187.15",
    [
-    "Vista Partners",
-    "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
+    "CEO Economy",
+    "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
    ]
   ],
   [
-   "Nifty 50",
-   "India",
-   0.24,
-   "25,526",
+   "Hang Seng",
+   "Hong Kong",
+   0.46,
+   "22,697.41",
    [
-    "HDFC Sky",
-    "https://hdfcsky.com/news/market-close-report-today-december-23-2026-sensex-nifty-snap-two-day-losing-streak-as-crude-oil-reverses-gains"
+    "The Edge",
+    "https://edgeconsultancykw.com/europe-market-wrap-24-december-2026/"
    ]
   ],
   [
-   "Sensex",
-   "India",
-   0.16,
-   "82,965.33",
+   "FTSE 100",
+   "UK",
+   0.36,
+   "10,946.32",
    [
-    "HDFC Sky",
-    "https://hdfcsky.com/news/market-close-report-today-december-23-2026-sensex-nifty-snap-two-day-losing-streak-as-crude-oil-reverses-gains"
+    "The Edge",
+    "https://edgeconsultancykw.com/europe-market-wrap-24-december-2026/"
+   ]
+  ],
+  [
+   "CAC 40",
+   "France",
+   0.32,
+   "8,382.20",
+   [
+    "The Edge",
+    "https://edgeconsultancykw.com/europe-market-wrap-24-december-2026/"
    ]
   ],
   [
    "Shanghai",
    "China",
-   -0.7,
-   null,
+   0.14,
+   "3,583.72",
    [
-    "AP via Korea Times",
-    "https://www.koreatimes.co.kr/world/20261224/wall-street-drifts-in-its-last-full-day-of-trading-this-week"
+    "The Edge",
+    "https://edgeconsultancykw.com/europe-market-wrap-24-december-2026/"
    ]
   ],
   [
-   "Tokyo",
-   "Japan",
-   -1.3,
-   null,
+   "Sensex",
+   "India",
+   -0.95,
+   "82,179.20",
    [
-    "AP via Korea Times",
-    "https://www.koreatimes.co.kr/world/20261224/wall-street-drifts-in-its-last-full-day-of-trading-this-week"
+    "HDFC Sky",
+    "https://hdfcsky.com/news/market-close-report-today-december-24-2026-nifty-sensex-plunge-as-oil-fed-scare-stocks"
+   ]
+  ],
+  [
+   "Nifty 50",
+   "India",
+   -0.96,
+   "25,280.40",
+   [
+    "HDFC Sky",
+    "https://hdfcsky.com/news/market-close-report-today-december-24-2026-nifty-sensex-plunge-as-oil-fed-scare-stocks"
    ]
   ]
  ],
- "worldNote": "AP also reports gains of at least 1% in the UK, Hong Kong and South Korea. DAX, Shanghai and Tokyo closing levels are left out because they could not be confirmed.",
+ "worldNote": "Closes for 24 December, when Germany was shut. On 25 December most markets were closed. AP reports that Tokyo fell 0.6% and Shanghai 0.4%.",
  "top": [
-  "lt-jv",
-  "vedanta-buyback",
-  "core-nov",
-  "cpi-nov",
-  "g-oil",
-  "g-pce"
+  "yes-bank-smfg",
+  "mkt-dec24",
+  "rbi-bulletin-dec",
+  "oil-psu-loss",
+  "quest-global-ipo",
+  "g-chip-bill"
  ],
  "calendar": [
   [
-   "2026-12-24",
-   "Carlsberg India lists on NSE and BSE",
-   "See whether 64.75 times subscription turns into a listing gain.",
+   "2026-12-28",
+   "India’s industrial production for November",
+   "Indian markets also reopen after the Christmas break.",
    [
-    "Chittorgarh",
-    "https://www.chittorgarh.com/news-detail/ipo/ipo-allotment/carlsberg-india-ipo/33192/"
-   ]
-  ],
-  [
-   "2026-12-24",
-   "Deadline for the Imperial Brands bid",
-   "5 pm London time. The bidders commit, walk away or get an extension.",
-   [
-    "Altria release",
-    "https://finance.yahoo.com/markets/stocks/articles/altria-announces-best-final-offer-133800417.html"
-   ]
-  ],
-  [
-   "2026-12-25",
-   "Christmas",
-   "NSE, BSE and major global markets are closed.",
-   [
-    "Marketcalls",
-    "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-19-december-2026.html"
+    "Business Today",
+    "https://www.businesstoday.in/markets/stocks/story/markets-next-week-budget-expectations-global-cues-and-fii-flows-among-key-triggers-for-d-street-575646-2026-12-24"
    ]
   ],
   [
@@ -264,12 +256,30 @@
    ]
   ],
   [
+   "2026-12-31",
+   "Minutes of the last US Federal Reserve meeting",
+   "Look for how many members want another rate rise.",
+   [
+    "Business Today",
+    "https://www.businesstoday.in/markets/stocks/story/markets-next-week-budget-expectations-global-cues-and-fii-flows-among-key-triggers-for-d-street-575646-2026-12-24"
+   ]
+  ],
+  [
    "2027-01-15",
    "BLS International shareholder vote",
    "Look for the use of the ₹975 crore it wants to raise.",
    [
     "StockWatch",
     "https://www.stockwatch.live/in/reports/bls-board-clears-a-975-cr-preferential-issue-at-242-full-conversion-would-add-about-98-to-the-share-count-ebab98c0-4623-4a87-95ac-39a2f616e981"
+   ]
+  ],
+  [
+   "2027-01-15",
+   "New deadline for the Imperial Brands bid",
+   "5 pm London time. Altria and Japan Tobacco make a firm offer, walk away or get more time.",
+   [
+    "Imperial Brands",
+    "https://www.imperialbrandsplc.com/news/key-announcements/2026/imperial-brands-response-to-statement-from-altria--acting-togeth1"
    ]
   ],
   [
@@ -310,6 +320,214 @@
   ]
  ],
  "news": [
+  {
+   "id": "yes-bank-smfg",
+   "date": "2026-12-25",
+   "region": "India",
+   "sector": "Banks",
+   "title": "SMFG reportedly wants more than 51% of Yes Bank",
+   "text": "The Economic Times reports that the Japanese group, which holds 24.99%, may add up to ₹40,000 crore of new capital and make an open offer for 26%. Neither side has announced a deal.",
+   "so": "Emirates NBD is already buying control of RBL Bank. A second foreign owner of a private bank would also need RBI approval.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/latest/corporate/story/japans-smfg-wants-to-double-stake-in-yes-bank-to-over-51-percent-infuse-up-to-rs-40000-crore-report-575648-2026-12-25"
+   ]
+  },
+  {
+   "id": "mkt-dec24",
+   "date": "2026-12-24",
+   "region": "India",
+   "sector": "Markets",
+   "title": "Sensex lost 786 points as every sector index fell",
+   "text": "The Nifty 50 closed at 25,280.40, down 0.96%. IT fell 2.38% and FMCG 2.09%. US inflation of 3.8% revived fear of another Fed rate rise.",
+   "so": "IT earns most of its money abroad, so US rates and spending can move it more than Indian news.",
+   "source": [
+    "HDFC Sky",
+    "https://hdfcsky.com/news/market-close-report-today-december-24-2026-nifty-sensex-plunge-as-oil-fed-scare-stocks"
+   ]
+  },
+  {
+   "id": "rbi-bulletin-dec",
+   "date": "2026-12-24",
+   "region": "India",
+   "sector": "Economy",
+   "title": "RBI staff say inflation is becoming entrenched and broad-based",
+   "text": "November inflation was 6.17%, above the 6% upper limit for a second month. Analysts expect the repo rate to rise another 0.25 to 0.50 points from 6%.",
+   "so": "Higher rates raise the cost of capital, which lowers valuations and makes debt-funded deals harder.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/india/story/more-rate-hikes-loom-as-rbi-officials-warn-inflation-is-becoming-entrenched-and-broad-based-575683-2026-12-25"
+   ]
+  },
+  {
+   "id": "oil-psu-loss",
+   "date": "2026-12-24",
+   "region": "India",
+   "sector": "Energy",
+   "title": "State oil companies lost ₹88,153 crore on petrol and diesel in eight months",
+   "text": "The government gave the April to November figure in Parliament. Pump prices rose only slightly while crude stayed high.",
+   "so": "Watch their borrowing. They may need ₹1.2 to ₹1.4 lakh crore of funding this year.",
+   "source": [
+    "Business Standard",
+    "https://www.business-standard.com/amp/economy/news/omcs-incur-88-153-cr-loss-on-petrol-diesel-sales-in-april-november-126122401235_1.html"
+   ]
+  },
+  {
+   "id": "quest-global-ipo",
+   "date": "2026-12-25",
+   "region": "India",
+   "sector": "IPOs",
+   "title": "Quest Global filed for an IPO of up to ₹10,766 crore",
+   "text": "The engineering services company plans ₹4,800 crore of new shares and ₹5,966 crore of sales by holders. FY26 revenue rose 19.39% to ₹10,146.8 crore, and profit was ₹897.8 crore. Straive, owned by EQT, also filed for up to ₹3,000 crore.",
+   "so": "Only the new shares bring money into the company. The rest pays existing holders.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/markets/ipo-corner/story/upcoming-ipos-straive-quest-global-vertis-invit-file-drhps-jakson-power-files-confidential-papers-575695-2026-12-25"
+   ]
+  },
+  {
+   "id": "carlsberg-listing",
+   "date": "2026-12-24",
+   "region": "India",
+   "sector": "IPOs",
+   "title": "Carlsberg India listed almost 20% above its issue price",
+   "text": "It opened at ₹509 on NSE and ₹510 on BSE, against an issue price of ₹425.",
+   "so": "A gain of ₹84 a share went to buyers and not to the seller, so the issue could have been priced higher.",
+   "source": [
+    "Free Press Journal",
+    "https://www.freepressjournal.in/business/christmas-cheer-for-carlsberg-india-investors-shares-make-sparkling-debut-at-20-premium"
+   ]
+  },
+  {
+   "id": "sbi-infra-bonds",
+   "date": "2026-12-24",
+   "region": "India",
+   "sector": "Banks",
+   "title": "SBI raised ₹10,000 crore of 10-year infrastructure bonds at 7.86%",
+   "text": "It received bids of ₹11,219 crore. The money will fund infrastructure and affordable housing loans.",
+   "so": "The coupon shows what the largest AAA-rated bank pays for long-term money after the RBI’s rate rises.",
+   "source": [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/sbi-raises-infrastructure-bonds-786-announcement"
+   ]
+  },
+  {
+   "id": "trai-nov",
+   "date": "2026-12-24",
+   "region": "India",
+   "sector": "Telecom",
+   "title": "Jio added 1.84 million mobile users in November and Airtel 1.05 million",
+   "text": "All three private operators grew. Jio has about 42% of mobile subscribers, Airtel 35% and Vodafone Idea 15%.",
+   "so": "Vodafone Idea gained 0.23 million, which helps its case with lenders.",
+   "source": [
+    "TelecomTalk",
+    "https://telecomtalk.info/jio-airtel-vi-bsnl-mobile-subscribers-november2026/1015489/"
+   ]
+  },
+  {
+   "id": "bondada-bharatnet",
+   "date": "2026-12-24",
+   "region": "India",
+   "sector": "Infrastructure",
+   "title": "Bondada Engineering won a ₹5,601 crore broadband order in Gujarat",
+   "text": "It is the group’s largest order. The work covers building and running the BharatNet rural network for a state company.",
+   "so": "Shares rose as much as 17% and then gave up part of the gain. A large order also needs cash before it earns any.",
+   "source": [
+    "Upstox",
+    "https://upstox.com/news/market-news/stocks/bondada-engineering-shares-rally-17-on-securing-order-worth-5601-crore-check-details/article-205603/"
+   ]
+  },
+  {
+   "id": "nh65-highway",
+   "date": "2026-12-24",
+   "region": "India",
+   "sector": "Infrastructure",
+   "title": "Cabinet cleared a ₹10,287 crore upgrade of the Hyderabad to Vijayawada highway",
+   "text": "About 226 km of NH-65 will have six lanes. The concession runs for 20 years, including two and a half years of construction.",
+   "so": "Long concessions such as this feed the infrastructure trusts that later buy finished roads.",
+   "source": [
+    "The Pioneer",
+    "https://dailypioneer.com/telangana/cabinet-approves-six-lane-hyderabad-vijayawada-highway-project"
+   ]
+  },
+  {
+   "id": "acko-ipo",
+   "date": "2026-12-22",
+   "region": "India",
+   "sector": "IPOs",
+   "title": "Acko filed for an IPO with ₹1,250 crore of new shares",
+   "text": "Holders will also sell up to 1.9 crore shares. The online insurer cut its net loss to ₹226 crore in FY26 from ₹425 crore.",
+   "so": "Its combined ratio is 101.6%. Above 100% means claims and costs exceed premiums.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/markets/ipo-corner/story/acko-files-drhp-with-sebi-to-launch-ipo-eyes-rs-1250-crore-fresh-issue-574910-2026-12-22"
+   ]
+  },
+  {
+   "id": "belrise-aercal-news",
+   "date": "2026-12-21",
+   "region": "India",
+   "sector": "Auto",
+   "title": "Belrise buys Spanish aircraft parts maker Aercal for about ₹900 crore",
+   "text": "The auto parts company pays cash to the private equity firm CAPZA. The price is about 6.5 times expected EBITDA.",
+   "so": "It moves Belrise beyond two-wheeler parts into aerospace. The deal needs Spanish foreign investment approval.",
+   "source": [
+    "Business Standard",
+    "https://www.business-standard.com/markets/news/belrise-share-price-zooms-14-as-aercal-s-acquisition-could-boost-aerospace-ambition-126122100241_1.html"
+   ]
+  },
+  {
+   "id": "ril-kg-settlement",
+   "date": "2026-12-11",
+   "region": "India",
+   "sector": "Energy",
+   "title": "Reliance settled its gas dispute with the government for ₹16,371 crore",
+   "text": "It pays in two equal parts, in December 2026 and April 2027, and admits no wrongdoing. BP is still negotiating its share.",
+   "so": "It removes a legal risk that buyers of the shares could not value, at a known cost.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/latest/corporate/story/reliance-and-centre-settle-kg-basin-gas-migration-case-for-rs16371-crore-572550-2026-12-11"
+   ]
+  },
+  {
+   "id": "g-chip-bill",
+   "date": "2026-12-24",
+   "region": "Global",
+   "sector": "IT",
+   "title": "Trump says he will sign tighter controls on AI chip exports to China",
+   "text": "Both houses of Congress passed the bill unanimously. China criticised it, and Reuters reports that Beijing is considering new limits on rare earth exports.",
+   "so": "Export rules can cut the sales of Nvidia and its suppliers, and rare earth limits would hit car and defence makers.",
+   "source": [
+    "Reuters, via Yahoo",
+    "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
+   ]
+  },
+  {
+   "id": "g-xplr-ares",
+   "date": "2026-12-24",
+   "region": "Global",
+   "sector": "Energy",
+   "title": "Ares will buy the clean energy company XPLR for $11 a unit",
+   "text": "The cash price is about double the last close of $5.51. XPLR can seek better offers for 45 days.",
+   "so": "A go-shop clause lets the seller look for a higher bid after signing.",
+   "source": [
+    "XPLR release",
+    "https://finance.yahoo.com/energy/articles/xplr-infrastructure-acquired-ares-11-123000914.html"
+   ]
+  },
+  {
+   "id": "g-imperial-extension",
+   "date": "2026-12-24",
+   "region": "Global",
+   "sector": "FMCG",
+   "title": "Imperial Brands is minded to recommend a £40 a share offer",
+   "text": "The board gave Altria and Japan Tobacco until 15 January to make a firm offer. The price values Imperial at about £30.2bn.",
+   "so": "Board support removes the risk of a hostile fight. Regulators in several countries are the next test.",
+   "source": [
+    "Imperial Brands",
+    "https://www.imperialbrandsplc.com/news/key-announcements/2026/imperial-brands-response-to-statement-from-altria--acting-togeth1"
+   ]
+  },
   {
    "id": "it-lag",
    "date": "2026-12-23",
@@ -898,23 +1116,128 @@
  ],
  "deals": [
   {
+   "id": "smfg-yes-bank",
+   "buyer": "SMFG",
+   "target": "Yes Bank",
+   "usd": 4.3,
+   "value": "Up to ₹40,000 crore of new capital",
+   "date": "2026-12-25",
+   "region": "India",
+   "sector": "Banks",
+   "status": "Reported",
+   "terms": "SMFG holds 24.99% and reportedly wants more than 51%. An open offer for 26% would cost about ₹16,079 crore at the current price. Nothing has been announced.",
+   "why": "SMFG plans to turn its Indian branches into a local subsidiary by March 2027 and then merge its Indian business with Yes Bank.",
+   "learn": "In India, a buyer that crosses 25% of a listed company must offer to buy at least another 26% from the public.",
+   "q": "SMFG already holds almost 25% of Yes Bank. Why does buying more trigger an open offer?",
+   "a": "Crossing 25% of a listed Indian company requires an offer for at least another 26%, so small holders can also sell.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/latest/corporate/story/japans-smfg-wants-to-double-stake-in-yes-bank-to-over-51-percent-infuse-up-to-rs-40000-crore-report-575648-2026-12-25"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "ares-xplr",
+   "buyer": "Ares",
+   "target": "XPLR Infrastructure",
+   "usd": 1.5,
+   "value": "$1.5bn equity investment",
+   "date": "2026-12-24",
+   "region": "North America",
+   "sector": "Energy",
+   "status": "Agreed",
+   "terms": "$11.00 cash per public unit, about 100% above the last close. A new $1.9bn term loan is part of the funding. Closing is expected in the second quarter of 2027.",
+   "why": "XPLR owns clean energy assets and was set up by NextEra. About $3.3bn of its convertible equity financing ends with the deal.",
+   "learn": "Go-shop: after signing, the seller may look for a better bid for a set time, here 45 days.",
+   "q": "What is a go-shop period?",
+   "a": "A set time after signing when the seller may look for a higher offer. XPLR has 45 days after its deal with Ares.",
+   "source": [
+    "XPLR release",
+    "https://finance.yahoo.com/energy/articles/xplr-infrastructure-acquired-ares-11-123000914.html"
+   ],
+   "advisers": "XPLR: Citi; its conflicts committee: Evercore. NextEra: Lazard. Ares: Barclays."
+  },
+  {
+   "id": "chalet-vana",
+   "buyer": "Chalet Hotels",
+   "target": "Six Senses Vana",
+   "usd": 0.051,
+   "value": "₹478.5 crore",
+   "date": "2026-12-23",
+   "region": "India",
+   "sector": "Travel",
+   "status": "Agreed",
+   "terms": "Cash purchase of the 86-room wellness resort in Dehradun, subject to adjustments and third-party consents. Its revenue and profit were not disclosed.",
+   "why": "It adds a luxury wellness property to a portfolio of large city hotels. The price is about ₹5.6 crore a room (calculated here).",
+   "learn": "Hotels are often compared on price per room, which works even when profit is not disclosed.",
+   "q": "Chalet pays ₹478.5 crore for an 86-room resort. What is the price per room, and what does it leave out?",
+   "a": "About ₹5.6 crore. It ignores occupancy, room rates and the land, so compare it only with similar luxury resorts.",
+   "source": [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/chalet-hotels-limited-vana-deal-announcement"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "belrise-aercal",
+   "buyer": "Belrise Industries",
+   "target": "Aercal",
+   "usd": 0.097,
+   "value": "About ₹900 crore",
+   "date": "2026-12-21",
+   "region": "India",
+   "sector": "Auto",
+   "status": "Awaiting approvals",
+   "terms": "All cash, bought from the private equity firm CAPZA at about 6.5 times expected EBITDA. Closing is expected in April to June 2027, after Spanish foreign investment approval.",
+   "why": "Aercal makes aircraft structures. Belrise expects €43m of revenue and €14m of EBITDA from it in the year to September 2027.",
+   "learn": "A multiple on future EBITDA looks cheaper than one on past EBITDA when profit is growing. Always check which year is used.",
+   "q": "A deal is quoted at 6.5 times EBITDA. What should you ask first?",
+   "a": "Which year. Belrise’s 6.5 times for Aercal uses expected EBITDA to September 2027, not past results.",
+   "source": [
+    "Business Standard",
+    "https://www.business-standard.com/markets/news/belrise-share-price-zooms-14-as-aercal-s-acquisition-could-boost-aerospace-ambition-126122100241_1.html"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "apar-lamifil",
+   "buyer": "APAR Industries",
+   "target": "Lamifil (50%)",
+   "usd": 0.065,
+   "value": "€60m upfront (about ₹600 crore)",
+   "date": "2026-12-17",
+   "region": "India",
+   "sector": "Industrials",
+   "status": "Awaiting approvals",
+   "terms": "APAR takes 50% of Lessius, the parent of the Belgian conductor maker Lamifil, alongside Koramic. It needs Belgian investment screening approval.",
+   "why": "Lamifil has about €180m of revenue and gives APAR a base in Europe’s power grid market.",
+   "learn": "A 50% stake shares control, so the agreement on who decides matters as much as the price.",
+   "q": "What is the main risk of owning exactly 50% of a company?",
+   "a": "Deadlock. Neither side can decide alone, so the shareholder agreement must say how to settle disputes.",
+   "source": [
+    "Wire & Cable India",
+    "https://www.wirecable.in/apar-industries-to-acquire/"
+   ],
+   "advisers": ""
+  },
+  {
    "id": "altria-jt-imperial",
    "buyer": "Altria and Japan Tobacco",
    "target": "Imperial Brands",
-   "usd": 36.4,
-   "value": "$36.4bn",
-   "date": "2026-12-23",
+   "usd": 40.4,
+   "value": "About £30.2bn",
+   "date": "2026-12-24",
    "region": "Europe",
    "sector": "FMCG",
    "status": "In talks",
-   "terms": "Final proposal of £40 cash per share, a 32.0% premium to the 25 November close. The $36.4bn figure dates from 16 December, before this increase. It is still not a firm offer.",
-   "why": "Japan Tobacco would take Imperial’s US business, and Altria plans to dispose of its Logista shares. The bidders must commit or walk away by 5 pm London time on 24 December unless the Takeover Panel agrees to extend.",
+   "terms": "Proposal of £40 cash per share, a 32.0% premium to the 25 November close. Imperial’s board said on 24 December that it is minded to recommend it. It is still not a firm offer.",
+   "why": "Japan Tobacco would take Imperial’s US business, and Altria plans to dispose of its Logista shares. The deadline for a firm offer moved from 24 December to 5 pm London time on 15 January 2027.",
    "learn": "Put up or shut up: under UK takeover rules a named bidder gets a deadline to make a firm offer or leave.",
-   "q": "What does “put up or shut up” mean, and which live bid faces it on 24 December 2026?",
+   "q": "What does “put up or shut up” mean, and which live bid faces it on 15 January 2027?",
    "a": "A UK deadline for a named bidder to make a firm offer or walk away. Altria and Japan Tobacco face it on Imperial Brands, at £40 a share.",
    "source": [
-    "Altria release",
-    "https://finance.yahoo.com/markets/stocks/articles/altria-announces-best-final-offer-133800417.html"
+    "Imperial Brands",
+    "https://www.imperialbrandsplc.com/news/key-announcements/2026/imperial-brands-response-to-statement-from-altria--acting-togeth1"
    ],
    "advisers": "Altria: Deutsche Bank, Perella Weinberg. Japan Tobacco: Citi."
   },
@@ -1324,9 +1647,9 @@
    "id": "pharma",
    "name": "Pharma and hospitals",
    "index": "Nifty Pharma",
-   "day": 0.6,
-   "month": 10,
-   "year": 37.3,
+   "day": -0.55,
+   "month": 11.9,
+   "year": 38.4,
    "tags": [
     "Pharma"
    ],
@@ -1339,9 +1662,9 @@
    "id": "psu",
    "name": "State-run banks",
    "index": "Nifty PSU Bank",
-   "day": 0.92,
-   "month": -7.3,
-   "year": 9.6,
+   "day": -0.21,
+   "month": -3.3,
+   "year": 10.8,
    "tags": [
     "Banks"
    ],
@@ -1354,9 +1677,9 @@
    "id": "metal",
    "name": "Metals and mining",
    "index": "Nifty Metal",
-   "day": 0.13,
-   "month": -6.7,
-   "year": 8.8,
+   "day": -0.19,
+   "month": -3.3,
+   "year": 6.6,
    "tags": [
     "Metals"
    ],
@@ -1369,9 +1692,9 @@
    "id": "bank",
    "name": "Banks and NBFCs",
    "index": "Nifty Bank",
-   "day": 0.4,
-   "month": -2.7,
-   "year": 6.5,
+   "day": -0.02,
+   "month": 0.6,
+   "year": 6.2,
    "tags": [
     "Banks"
    ],
@@ -1384,9 +1707,9 @@
    "id": "realty",
    "name": "Real estate and cement",
    "index": "Nifty Realty",
-   "day": 1.02,
-   "month": -1,
-   "year": 5,
+   "day": -1.95,
+   "month": -0.8,
+   "year": 5.7,
    "tags": [
     "Real estate"
    ],
@@ -1399,9 +1722,9 @@
    "id": "energy",
    "name": "Energy and power",
    "index": "Nifty Energy",
-   "day": 0.21,
-   "month": -2.7,
-   "year": 4.3,
+   "day": -0.42,
+   "month": -1.2,
+   "year": 2.8,
    "tags": [
     "Energy"
    ],
@@ -1414,9 +1737,9 @@
    "id": "auto",
    "name": "Auto",
    "index": "Nifty Auto",
-   "day": 0.97,
-   "month": -1.9,
-   "year": 2.1,
+   "day": -1.63,
+   "month": -0.4,
+   "year": 1.8,
    "tags": [
     "Auto"
    ],
@@ -1429,9 +1752,9 @@
    "id": "fmcg",
    "name": "FMCG and consumer",
    "index": "Nifty FMCG",
-   "day": 0.62,
-   "month": 0,
-   "year": -11.4,
+   "day": -2.09,
+   "month": 0.6,
+   "year": -12.2,
    "tags": [
     "FMCG"
    ],
@@ -1444,9 +1767,9 @@
    "id": "it",
    "name": "IT services",
    "index": "Nifty IT",
-   "day": -1.28,
-   "month": 4.5,
-   "year": -15.4,
+   "day": -2.38,
+   "month": 1.6,
+   "year": -17.4,
    "tags": [
     "IT"
    ],
@@ -1456,7 +1779,7 @@
    "a": "Revenue is mostly in foreign currency and many costs are in rupees, so margins tend to improve."
   }
  ],
- "sectorsNote": "One-year moves run to 21 December 2026.",
+ "sectorsNote": "One-day moves are for 24 December. One-month and one-year moves run to 23 December 2026.",
  "sectorsSources": [
   [
    "SectorAlpha",
@@ -1464,77 +1787,78 @@
   ],
   [
    "DSIJ",
-   "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-and-sensex-end-higher-realty-stocks-gain-102-it-falls-128-61156"
+   "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-falls-over-800-points-nifty-50-ends-below-25300-it-and-fmcg-stocks-lead-losses-61198"
   ]
  ],
  "us": [
   [
    "Energy",
-   1.49,
-   1.6,
-   40.2
+   0.15,
+   3.5,
+   41.3
   ],
   [
    "Health care",
-   0.27,
-   0.7,
-   16.8
+   0.68,
+   0.6,
+   18.0
   ],
   [
    "Consumer staples",
-   0.8,
-   -2.8,
-   15.4
+   0.47,
+   -1.2,
+   17.1
   ],
   [
    "Technology",
-   -2.28,
-   10.6,
-   14.8
+   1.26,
+   2.9,
+   16.5
   ],
   [
    "Real estate",
-   0.68,
-   4.2,
-   12.3
+   0.9,
+   5.1,
+   14.4
   ],
   [
    "Materials",
-   0.08,
-   2,
-   10.1
+   0.86,
+   -0.4,
+   11.0
   ],
   [
    "Industrials",
-   -0.19,
-   6.4,
-   8.2
+   1.28,
+   4.1,
+   9.9
   ],
   [
    "Utilities",
-   0.58,
+   0.6,
    0.9,
-   3
+   4.5
   ],
   [
    "Financials",
-   0.55,
-   1.2,
-   2.1
-  ],
-  [
-   "Consumer discretionary",
-   0.46,
-   5.2,
-   -0.3
+   0.49,
+   0.2,
+   3.0
   ],
   [
    "Communication services",
-   0.87,
-   16.2,
-   -0.4
+   0.34,
+   12.9,
+   0.3
+  ],
+  [
+   "Consumer discretionary",
+   0.26,
+   1.5,
+   0
   ]
  ],
+ "usNote": "Sector ETFs to the 23 December close.",
  "usSource": [
   "ChartRow",
   "https://chartrow.com/sp500/sector-performance"
@@ -1962,6 +2286,130 @@
   }
  ],
  "signals": [
+  {
+   "id": "yes-bank-smfg-stake",
+   "date": "2026-12-25",
+   "company": "Yes Bank",
+   "region": "India",
+   "sector": "Banks",
+   "type": "Reported takeover",
+   "title": "SMFG may move from a minority stake to control of Yes Bank",
+   "fact": "The Economic Times reports a plan to go above 51% with up to ₹40,000 crore of new capital and an open offer for 26%. The boards are expected to meet within a week.",
+   "move": "Rose as much as 10% on 24 December and closed 7% higher at ₹19.70. Markets were closed when the detailed report came out.",
+   "shares": "New shares worth up to ₹40,000 crore are large against a market value of about ₹61,800 crore, so the issue price decides how much holders are diluted. The open offer price would act as a guide for the shares.",
+   "deal": "SMFG already owns 24.99% and has put in more than ₹16,300 crore, so it has a strong reason to finish. The main hurdle is RBI approval.",
+   "tilt": "Mixed",
+   "check": [
+    "A stock exchange filing from Yes Bank.",
+    "The price of the new shares and of the open offer.",
+    "The court case on ₹8,415 crore of written-off AT1 bonds, which could cut its capital."
+   ],
+   "sources": [
+    [
+     "Business Today",
+     "https://www.businesstoday.in/latest/corporate/story/japans-smfg-wants-to-double-stake-in-yes-bank-to-over-51-percent-infuse-up-to-rs-40000-crore-report-575648-2026-12-25"
+    ],
+    [
+     "HDFC Sky",
+     "https://hdfcsky.com/news/trending-stocks-today-december-24-2026-yes-bank-oyo-parent-oravel-stays-vodafone-idea-motisons-jewellers"
+    ],
+    [
+     "Screener",
+     "https://www.screener.in/company/YESBANK/consolidated/"
+    ]
+   ],
+   "q": "A buyer plans to put new capital into a bank and also make an open offer. How do the two affect existing holders?",
+   "a": "New capital strengthens the bank but dilutes them. The open offer lets them sell at a set price. The two prices decide which matters more.",
+   "outcome": null
+  },
+  {
+   "id": "bondada-order",
+   "date": "2026-12-24",
+   "company": "Bondada Engineering",
+   "region": "India",
+   "sector": "Infrastructure",
+   "type": "Large order",
+   "title": "Bondada won its largest order, worth ₹5,601 crore",
+   "fact": "It is an advance work order from Gujarat Fibre Grid Network for the BharatNet rural broadband programme. UNI reports that Bondada leads a consortium.",
+   "move": "Rose as much as 17% to ₹277.20 on 24 December, and was up about 10% at 1:09 PM.",
+   "shares": "The fade from 17% to 10% shows buyers asking how much of the order reaches Bondada, at what margin and over how many years.",
+   "deal": "A large order needs working capital and guarantees. That can lead to a share issue or new loans.",
+   "tilt": "Supportive",
+   "check": [
+    "Bondada’s own share of the consortium order.",
+    "The signed contract, since this is only an advance order.",
+    "Any plan to raise money."
+   ],
+   "sources": [
+    [
+     "Upstox",
+     "https://upstox.com/news/market-news/stocks/bondada-engineering-shares-rally-17-on-securing-order-worth-5601-crore-check-details/article-205603/"
+    ],
+    [
+     "UNI",
+     "https://www.uniindia.com/business-economy/business-telangana-bondada-engineering-24dc4/288047"
+    ]
+   ],
+   "q": "A company announces a very large order. Name three things to check before you call it good news.",
+   "a": "Its own share if it is a consortium, the profit margin, and the cash it needs before the customer pays.",
+   "outcome": null
+  },
+  {
+   "id": "imperial-extension",
+   "date": "2026-12-24",
+   "company": "Imperial Brands",
+   "region": "Global",
+   "sector": "FMCG",
+   "type": "Bid deadline extended",
+   "title": "Imperial’s board backs the price and gives the bidders more time",
+   "fact": "The board is minded to recommend £40 a share in cash from Altria and Japan Tobacco. The deadline for a firm offer moved to 15 January 2027.",
+   "move": "Not checked here. Compare the share price with £40 to see how likely the market thinks the deal is.",
+   "shares": "A gap between the share price and £40 is the reward for the risk that the deal fails or takes long. It should narrow if a firm offer arrives.",
+   "deal": "A recommended price and an extension are usually signs that both sides want a deal. It is still not a firm offer.",
+   "tilt": "Supportive",
+   "check": [
+    "A firm offer by 5 pm London time on 15 January.",
+    "Competition reviews in the US and Europe.",
+    "How Altria funds its part."
+   ],
+   "sources": [
+    [
+     "Imperial Brands",
+     "https://www.imperialbrandsplc.com/news/key-announcements/2026/imperial-brands-response-to-statement-from-altria--acting-togeth1"
+    ]
+   ],
+   "q": "What is a merger arbitrage spread?",
+   "a": "The gap between the target’s share price and the offer price. It pays an investor for the risk and time until the deal closes.",
+   "outcome": null
+  },
+  {
+   "id": "belrise-aercal-jump",
+   "date": "2026-12-21",
+   "company": "Belrise Industries",
+   "region": "India",
+   "sector": "Auto",
+   "type": "Acquisition",
+   "title": "Belrise jumped 14% after buying an aircraft parts maker",
+   "fact": "It pays about ₹900 crore in cash for Spain’s Aercal, or about 6.5 times expected EBITDA.",
+   "move": "Rose 13.9% to a record ₹275.90 on 21 December.",
+   "shares": "Buyers often fall on a deal. A rise means the market likes the price or the move into aerospace, where multiples are higher than in auto parts.",
+   "deal": "Auto parts makers want growth outside two-wheelers. More purchases of small European suppliers are possible, since private equity owners there want exits.",
+   "tilt": "Supportive",
+   "check": [
+    "Spanish foreign investment approval.",
+    "How the cash is funded.",
+    "Whether Aercal reaches €14m of EBITDA."
+   ],
+   "sources": [
+    [
+     "Business Standard",
+     "https://www.business-standard.com/markets/news/belrise-share-price-zooms-14-as-aercal-s-acquisition-could-boost-aerospace-ambition-126122100241_1.html"
+    ]
+   ],
+   "q": "Why might an acquirer’s share price rise on a deal?",
+   "a": "The market may see a low price, clear synergies, or a move into a business that earns a higher multiple.",
+   "outcome": null
+  },
   {
    "id": "vedanta-buyback",
    "date": "2026-12-22",
@@ -2506,6 +2954,6 @@
    "https://www.bseindia.com/corporates/ann.html"
   ]
  ],
- "updated": "2026-12-24T04:39:47+05:30",
+ "updated": "2026-12-25T21:29:51+05:30",
  "archive": {}
 }

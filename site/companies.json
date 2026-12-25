@@ -1165,5 +1165,253 @@
   "srca": [],
   "srcb": [],
   "srcc": []
+ },
+ {
+  "q": "Yes Bank",
+  "at": "2026-12-25T21:29:51+05:30",
+  "a": {
+   "found": true,
+   "name": "Yes Bank Limited",
+   "short": "Yes Bank",
+   "ticker": "YESBANK",
+   "exchange": "NSE",
+   "country": "India",
+   "sector": "Banks",
+   "about": "A private bank that lends to people, small businesses and companies. It was rescued by a group led by SBI in 2020, and Japan’s SMBC is now its largest shareholder.",
+   "currency": "₹",
+   "unit": "crore",
+   "quote": {
+    "price": "19.7",
+    "change": "+6.61%",
+    "date": "2026-12-24",
+    "url": "https://www.screener.in/company/YESBANK/consolidated/"
+   },
+   "stats": [
+    {
+     "label": "Market value",
+     "value": "₹61,813 crore",
+     "period": "24 Dec 2026",
+     "url": "https://www.screener.in/company/YESBANK/consolidated/"
+    },
+    {
+     "label": "P/E",
+     "value": "14.7",
+     "period": "24 Dec 2026",
+     "url": "https://www.screener.in/company/YESBANK/consolidated/"
+    },
+    {
+     "label": "Price to book",
+     "value": "1.2",
+     "period": "calculated from ₹17.0 book value",
+     "url": "https://www.screener.in/company/YESBANK/consolidated/"
+    },
+    {
+     "label": "Return on equity",
+     "value": "7.1%",
+     "period": "FY26",
+     "url": "https://www.screener.in/company/YESBANK/consolidated/"
+    },
+    {
+     "label": "Net interest margin",
+     "value": "2.6%",
+     "period": "Sep 2026 quarter",
+     "url": "https://www.equitybulls.com/news/377187/yes-bank-net-profit-surges-65-yoy-to-1-080-crore-in-q2-fy27-total-assets-cross-5"
+    },
+    {
+     "label": "Gross bad loans",
+     "value": "1.2%",
+     "period": "Sep 2026",
+     "url": "https://www.equitybulls.com/news/377187/yes-bank-net-profit-surges-65-yoy-to-1-080-crore-in-q2-fy27-total-assets-cross-5"
+    },
+    {
+     "label": "SMBC holding",
+     "value": "24.99%",
+     "period": "Dec 2026",
+     "url": "https://www.businesstoday.in/latest/corporate/story/japans-smfg-wants-to-double-stake-in-yes-bank-to-over-51-percent-infuse-up-to-rs-40000-crore-report-575648-2026-12-25"
+    },
+    {
+     "label": "52-week range",
+     "value": "₹15.1 to ₹25.8",
+     "period": "24 Dec 2026",
+     "url": "https://www.screener.in/company/YESBANK/consolidated/"
+    }
+   ],
+   "years": [
+    {
+     "period": "FY22",
+     "revenue": 19019,
+     "profit": 1064,
+     "url": "https://www.screener.in/company/YESBANK/consolidated/"
+    },
+    {
+     "period": "FY23",
+     "revenue": 22702,
+     "profit": 736,
+     "url": "https://www.screener.in/company/YESBANK/consolidated/"
+    },
+    {
+     "period": "FY24",
+     "revenue": 27606,
+     "profit": 1285,
+     "url": "https://www.screener.in/company/YESBANK/consolidated/"
+    },
+    {
+     "period": "FY25",
+     "revenue": 30919,
+     "profit": 2447,
+     "url": "https://www.screener.in/company/YESBANK/consolidated/"
+    },
+    {
+     "period": "FY26",
+     "revenue": 30208,
+     "profit": 3512,
+     "url": "https://www.screener.in/company/YESBANK/consolidated/"
+    }
+   ],
+   "quarter": {
+    "period": "July to September 2026",
+    "revenue": "₹8,650 crore",
+    "revenueGrowth": "+17.1% from a year earlier",
+    "profit": "₹1,084 crore",
+    "profitGrowth": "+63.3% from a year earlier",
+    "url": "https://www.screener.in/company/YESBANK/consolidated/"
+   },
+   "peers": []
+  },
+  "b": {
+   "name": "Yes Bank Limited",
+   "ticker": "YESBANK",
+   "news": [
+    {
+     "date": "2026-12-25",
+     "title": "SMFG reportedly wants more than 51%",
+     "text": "A report says it may add up to ₹40,000 crore of capital and make an open offer for 26%. Nothing has been announced.",
+     "so": "Control by a large foreign bank could lower funding costs, but new shares would dilute holders.",
+     "url": "https://www.businesstoday.in/latest/corporate/story/japans-smfg-wants-to-double-stake-in-yes-bank-to-over-51-percent-infuse-up-to-rs-40000-crore-report-575648-2026-12-25"
+    },
+    {
+     "date": "2026-10-17",
+     "title": "Quarterly profit rose 65%, before a court ruling on bonds",
+     "text": "The bank alone earned ₹1,080 crore. If the Supreme Court ruling on its AT1 bonds had been counted, it would have shown a loss of ₹5,217 crore.",
+     "so": "Read the notes. A pro forma loss can matter more than the reported profit.",
+     "url": "https://www.equitybulls.com/news/377187/yes-bank-net-profit-surges-65-yoy-to-1-080-crore-in-q2-fy27-total-assets-cross-5"
+    }
+   ],
+   "report": {
+    "year": "FY26",
+    "points": [
+     "Net profit for the bank alone rose 44.5% to ₹3,476 crore.",
+     "Deposits grew 12.1% and loans 11.1%.",
+     "Low-cost current and savings accounts were 35.1% of deposits."
+    ],
+    "watch": "The low-cost share of deposits fell to 30.0% by September 2026, which can squeeze margins.",
+    "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTBCA140C944B041D5B84446680F363E80/native/yes_bank_investor_presentation_mar_2026.pdf?download=false"
+   },
+   "deals": [],
+   "upcoming": [],
+   "risks": [
+    "The court case on ₹8,415 crore of written-off AT1 bonds could cut its capital.",
+    "Return on equity of about 7% is far below the larger private banks.",
+    "The reported SMFG deal may not happen, or may be priced low."
+   ],
+   "cards": [
+    {
+     "q": "What are AT1 bonds, and why do they matter for Yes Bank?",
+     "a": "Bonds that count as bank capital and can be written off in a crisis. A court ruling on ₹8,415 crore written off in 2020 could reverse that."
+    },
+    {
+     "q": "Yes Bank trades at about 1.2 times book and HDFC Bank at about 2.2. Why?",
+     "a": "Return on equity. Yes Bank earned about 7% in FY26, against about 14% at HDFC Bank."
+    },
+    {
+     "q": "What must SMFG do if it crosses 25% of Yes Bank?",
+     "a": "Make an open offer for at least another 26% from public shareholders."
+    }
+   ]
+  },
+  "c": {
+   "name": "Yes Bank Limited",
+   "ticker": "YESBANK",
+   "industry": "Indian banking",
+   "summary": "It is one of the smaller private banks here. ICICI Bank is about 19 times larger by market value.",
+   "competitors": [
+    {
+     "name": "ICICI Bank",
+     "listed": true,
+     "ticker": "ICICIBANK",
+     "country": "India",
+     "overlap": "Large private bank",
+     "revenue": null,
+     "profit": null,
+     "value": "₹11.72 lakh crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/YESBANK/consolidated/"
+    },
+    {
+     "name": "Axis Bank",
+     "listed": true,
+     "ticker": "AXISBANK",
+     "country": "India",
+     "overlap": "Large private bank",
+     "revenue": null,
+     "profit": null,
+     "value": "₹4.34 lakh crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/YESBANK/consolidated/"
+    },
+    {
+     "name": "Federal Bank",
+     "listed": true,
+     "ticker": "FEDERALBNK",
+     "country": "India",
+     "overlap": "Mid-sized private bank",
+     "revenue": null,
+     "profit": null,
+     "value": "₹84,381 crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/YESBANK/consolidated/"
+    },
+    {
+     "name": "IndusInd Bank",
+     "listed": true,
+     "ticker": "INDUSINDBK",
+     "country": "India",
+     "overlap": "Mid-sized private bank",
+     "revenue": null,
+     "profit": null,
+     "value": "₹79,099 crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/YESBANK/consolidated/"
+    },
+    {
+     "name": "IDBI Bank",
+     "listed": true,
+     "ticker": "IDBI",
+     "country": "India",
+     "overlap": "Mid-sized bank, with Fairfax buying control",
+     "revenue": null,
+     "profit": null,
+     "value": "₹78,041 crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/YESBANK/consolidated/"
+    },
+    {
+     "name": "RBL Bank",
+     "listed": true,
+     "ticker": "RBLBANK",
+     "country": "India",
+     "overlap": "Mid-sized bank, with Emirates NBD buying control",
+     "revenue": null,
+     "profit": null,
+     "value": "₹64,549 crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/YESBANK/consolidated/"
+    }
+   ],
+   "news": [],
+   "sectors": [
+    "Banks"
+   ]
+  }
  }
 ]

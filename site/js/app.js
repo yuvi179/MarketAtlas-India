@@ -5,6 +5,11 @@ function draw() {
   if (v === 'deals') list();
   if (v === 'news') newsList();
   if (v === 'company') fillCo();
+  if (v === 'about' && !index)
+    loadListed().then((all) => {
+      const box = document.getElementById('nlisted');
+      if (box && all) box.textContent = all.filter((e) => e.exchange).length.toLocaleString('en-IN');
+    });
   if (v === 'signals') {
     sigList();
     fillRun();

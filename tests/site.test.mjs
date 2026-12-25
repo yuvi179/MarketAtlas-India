@@ -204,6 +204,16 @@ test('typing a name that is on no list says so before the search', async () => {
   assert.deepEqual(await options(page), []);
 });
 
+test('the About page counts the project from its own files', async () => {
+  const page = await open('about');
+  await page.waitForFunction(() => /^\d,\d{3}$/.test(document.querySelector('#nlisted').textContent));
+  const data = JSON.parse(await readFile(path.join(SITE, 'data.json')));
+  const shown = await text(page, '.kpi.co');
+  assert.match(shown, new RegExp(`${data.deals.length}\\s*deals tracked`));
+  assert.match(shown, /\d+\s*websites linked as sources/);
+  assert.deepEqual(page.errors, []);
+});
+
 test('a note on a deal survives a reload', async () => {
   const page = await open('deals');
   await page.evaluate(() => {

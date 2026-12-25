@@ -2,9 +2,9 @@
 // The site runs in two places. Inside claude.ai (LIVE) it can search the web and save to the
 // viewer's account. Anywhere else, such as GitHub Pages, it uses prepared data and browser storage.
 const LIVE = typeof window.claude?.use === 'function';
-// Fill in both before this goes live. The private copy uses neither.
-const FORM = '', // address of the Google Form for feedback
-  COUNTER = ''; // GoatCounter code: the "name" in name.goatcounter.com
+// The private copy uses neither of these.
+const FORM = '', // address of the Google Form for feedback; the feedback links stay hidden while it is empty
+  COUNTER = 'yuvrajverma'; // GoatCounter code: the "name" in name.goatcounter.com
 const app = document.getElementById('app'),
   VIEWS = ['today', 'company', 'news', 'signals', 'deals', 'sectors', 'reports', 'recall', 'about'];
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => '&#' + c.charCodeAt(0) + ';');

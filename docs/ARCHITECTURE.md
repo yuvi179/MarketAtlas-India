@@ -47,7 +47,7 @@ The Android app in `android/` is a small shell around the public site. It holds 
 
 - Every value from the data files is escaped before it is added to the page.
 - Links are drawn only when they start with `https://`.
-- The site sets no cookies, uses no analytics and sends no visitor data anywhere. Fonts load from Google Fonts.
+- The site sets no cookies. `countView` in `app.js` sends each page view to GoatCounter, which keeps totals and no personal data. Opening the site once with `?count=off` stops it in that browser. Fonts load from Google Fonts.
 
 ## Deployment
 

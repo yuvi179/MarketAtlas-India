@@ -45,7 +45,7 @@ flowchart LR
   D -->|fail| F[Not deployed]
 ```
 
-- The site is plain HTML, CSS and JavaScript. It has no framework, build step or tracker.
+- The site is plain HTML, CSS and JavaScript. It has no framework or build step. Page views are counted without cookies or personal data.
 - All content sits in [`site/data.json`](site/data.json) and [`site/companies.json`](site/companies.json). [`site/listed.json`](site/listed.json) is the list behind the company search.
 - Notes and quiz progress stay in the visitor's own browser.
 - A failed data check stops the deployment.

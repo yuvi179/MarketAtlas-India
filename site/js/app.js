@@ -21,8 +21,30 @@ function draw() {
       a.hash === '#' + v ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'),
     );
 }
+// Counts a page view with GoatCounter, which sets no cookies and stores no personal data. Opening the
+// site once with ?count=off keeps that browser out of the figures, so the owner's visits do not count.
+const COUNTED = { host: 'yuvi179.github.io', off: 'marketatlas-count-off' };
+function countView() {
+  if (LIVE || !COUNTER || location.hostname !== COUNTED.host) return;
+  try {
+    if (new URLSearchParams(location.search).get('count') === 'off') localStorage.setItem(COUNTED.off, '1');
+    if (localStorage.getItem(COUNTED.off)) return;
+  } catch {}
+  new Image().src =
+    `https://${COUNTER}.goatcounter.com/count?` +
+    new URLSearchParams({
+      p: '/' + view(),
+      t: document.title,
+      r: document.referrer,
+      q: location.search,
+      s: screen.width,
+      b: navigator.webdriver ? 153 : 0,
+      rnd: Math.random().toString(36).slice(2),
+    });
+}
 addEventListener('hashchange', () => {
   if (D) {
+    countView();
     draw();
     scrollTo(0, 0);
   }
@@ -329,6 +351,7 @@ async function start(h) {
         .catch(() => []);
     loaded = Date.now();
     draw();
+    countView();
     connect();
     loadHeads();
   } catch {

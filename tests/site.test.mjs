@@ -214,6 +214,47 @@ test('the About page counts the project from its own files', async () => {
   assert.deepEqual(page.errors, []);
 });
 
+test('page views are counted without cookies, and a browser can opt out', async () => {
+  const file = (name) => readFile(path.join(SITE, name), 'utf8');
+  override['js/core.js'] = (await file('js/core.js'))
+    .replace(/FORM = '[^']*'/, "FORM = 'https://forms.example/f'")
+    .replace(/COUNTER = '[^']*'/, "COUNTER = 'test'");
+  override['js/app.js'] = (await file('js/app.js')).replace("host: 'yuvi179.github.io'", "host: 'localhost'");
+  try {
+    const context = await browser.createBrowserContext();
+    const page = await context.newPage();
+    const counted = [];
+    await page.setRequestInterception(true);
+    page.on('request', (r) => {
+      const url = new URL(r.url());
+      if (url.hostname !== 'test.goatcounter.com') return r.continue();
+      counted.push(url.searchParams);
+      r.respond({ status: 200, contentType: 'image/gif', body: '' });
+    });
+    const visit = async (address) => {
+      counted.length = 0;
+      await page.goto(base + address, { waitUntil: 'networkidle0' });
+    };
+    await visit('?utm_campaign=professors#today');
+    assert.equal(await page.$eval('.ask-note a', (e) => e.href), 'https://forms.example/f');
+    await page.evaluate(() => (location.hash = 'deals'));
+    await page.waitForSelector('details.deal');
+    await page.waitForNetworkIdle();
+    assert.deepEqual(
+      counted.map((c) => c.get('p')),
+      ['/today', '/deals'],
+    );
+    assert.equal(counted[0].get('q'), '?utm_campaign=professors');
+    assert.deepEqual(await context.cookies(), []);
+    await visit('?count=off');
+    await visit('#news');
+    assert.equal(counted.length, 0);
+  } finally {
+    delete override['js/core.js'];
+    delete override['js/app.js'];
+  }
+});
+
 test('a note on a deal survives a reload', async () => {
   const page = await open('deals');
   await page.evaluate(() => {

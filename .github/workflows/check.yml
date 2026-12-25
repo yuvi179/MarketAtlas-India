@@ -4,8 +4,9 @@ on:
   push:
   pull_request:
   schedule:
-    # 9:20 AM India time. Fails, and so emails the owner, if the daily update has stopped.
-    - cron: '50 3 * * *'
+    # 2:10 PM India time, an hour after the second try. Fails if the site was not updated today.
+    # GitHub often starts it hours late, which still leaves it on the same day.
+    - cron: '40 8 * * *'
 
 permissions:
   contents: read
@@ -15,8 +16,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Test the headline collector
+        run: python3 -m unittest discover tests
       - name: Check the data
-        run: python3 scripts/validate_data.py ${{ github.event_name == 'schedule' && '--max-age-days 2' || '' }}
+        run: python3 scripts/validate_data.py ${{ github.event_name == 'schedule' && '--today' || '' }}
 
   site:
     if: github.event_name != 'schedule'

@@ -11,6 +11,14 @@ const date = (d, o) =>
     'en-GB',
     o || { day: 'numeric', month: 'short', year: 'numeric' },
   );
+const clock = (t) =>
+  new Date(t).toLocaleString('en-GB', {
+    day: 'numeric',
+    month: 'short',
+    hour: 'numeric',
+    minute: '2-digit',
+    hour12: true,
+  });
 const today = () => {
   const d = new Date();
   return [

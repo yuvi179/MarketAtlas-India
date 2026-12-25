@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check site/data.json and site/companies.json before they go live.
 
-Run: python3 scripts/validate_data.py [--max-age-days N]
+Run: python3 scripts/validate_data.py [--today]
 """
 import argparse
 import json
@@ -106,7 +106,7 @@ def check_companies(path, today):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--max-age-days", type=float, help="fail when the last update is older than this")
+    parser.add_argument("--today", action="store_true", help="fail when the site was not updated today, India time")
     args = parser.parse_args()
     now = datetime.now(IST)
     data = json.loads((SITE / "data.json").read_text(encoding="utf-8"))
@@ -119,10 +119,9 @@ def main():
         if top not in news_ids:
             fail("top", f"{top} is not a news id")
     check_date("edition", data.get("edition"), now.date())
-    age = (now - datetime.fromisoformat(data["updated"])).total_seconds() / 86400
-    print(f"last updated {data['updated']} ({age:.1f} days ago)")
-    if args.max_age_days is not None and age > args.max_age_days:
-        fail("updated", f"the daily update has not run for {age:.1f} days")
+    print(f"last updated {data['updated']}")
+    if args.today and datetime.fromisoformat(data["updated"]).astimezone(IST).date() != now.date():
+        fail("updated", "the daily update has not run today")
 
     for e in errors:
         print("ERROR", e)

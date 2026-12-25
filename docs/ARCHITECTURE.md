@@ -40,4 +40,6 @@ The Android app in `android/` is a small shell around the public site. It holds 
 
 ## Deployment
 
-A push to `main` that changes `site/` runs `pages.yml`. It checks the data, then deploys the folder. `check.yml` runs the data checks and browser tests on every push and pull request. It also runs each morning and fails if the last update is more than two days old.
+A push to `main` that changes `site/` runs `pages.yml`. It checks the data, then deploys the folder. `check.yml` runs the data checks and browser tests on every push and pull request. Once a day, after both daily update times, it also fails if the site was not updated that day, and GitHub then emails the owner.
+
+`pages.yml` also runs every three hours on its own. Before it deploys, `scripts/fetch_headlines.py` collects the latest headlines from public news feeds into `site/headlines.json`. That file is built during the deployment and is never committed. If no feed answers, the site deploys without the headlines section. So the front page keeps moving even when the daily update is late.

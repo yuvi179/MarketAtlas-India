@@ -2,7 +2,7 @@
 
 ## Daily update
 
-An AI research run starts at 7:10 AM India time every day.
+An AI research run starts at 7:10 AM India time every day. A second run at 1:10 PM does the work if the first one did not.
 
 1. Search public news, exchange filings, regulators, company releases and annual reports.
 2. Open the source of each new item. Check the date, the year and every figure.
@@ -12,6 +12,10 @@ An AI research run starts at 7:10 AM India time every day.
 6. Run the checks. The site deploys only if they pass.
 
 On weekends and market holidays the last market figures stay, and the news is still refreshed.
+
+## Latest headlines
+
+Every few hours a script collects headlines from the public feeds of news publishers, the RBI and SEBI. It keeps only the headline, the link, the publisher and the time, and links to the publisher's own page. Nobody checks these headlines, and the site says so beside them.
 
 ## Rules
 

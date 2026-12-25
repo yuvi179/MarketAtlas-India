@@ -77,6 +77,31 @@ for (const width of [1200, 390])
     assert.deepEqual(page.errors, []);
   });
 
+test('collected headlines show on the front page and unsafe ones do not run', async () => {
+  const time = '2026-12-25T20:00+05:30';
+  override['headlines.json'] = JSON.stringify({
+    updated: time,
+    items: [
+      {
+        title: 'Nifty <img src=x onerror=alert(1)> rises',
+        url: 'https://example.com/a',
+        source: 'Mint',
+        time,
+      },
+      { title: 'Bad link', url: 'javascript:alert(1)', source: 'Mint', time },
+    ],
+  });
+  try {
+    const page = await open();
+    await page.waitForSelector('.heads a');
+    assert.match(await text(page, '#heads'), /Nifty <img src=x onerror=alert\(1\)> rises/);
+    assert.equal(await page.$$eval('.heads a, .heads img', (x) => x.length), 1);
+    assert.deepEqual(page.errors, []);
+  } finally {
+    delete override['headlines.json'];
+  }
+});
+
 test('chart bars stay inside their column on any day', async () => {
   for (const view of ['today', 'sectors']) {
     const page = await open(view);

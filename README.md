@@ -48,7 +48,9 @@ flowchart LR
 - The site is plain HTML, CSS and JavaScript. It has no framework, build step or tracker.
 - All content sits in [`site/data.json`](site/data.json) and [`site/companies.json`](site/companies.json).
 - Notes and quiz progress stay in the visitor's own browser.
-- A failed data check stops the deployment. A daily check also fails if the updates stop.
+- A failed data check stops the deployment.
+- A daily check fails on any day without an update.
+- Between updates, a script collects the latest headlines from public feeds every few hours.
 
 More detail: [architecture](docs/ARCHITECTURE.md), [data format](docs/DATA.md), [research method](docs/METHOD.md).
 
@@ -80,7 +82,7 @@ site/            The website, deployed as it is
   js/app.js        Routing, events and saved items
   sw.js            Keeps a copy for use without a connection
 android/         The Android app
-scripts/         Data checks
+scripts/         Data checks, news archive and headline collector
 tests/           Browser tests
 docs/            Architecture, data format and method
 .github/         Checks and deployment

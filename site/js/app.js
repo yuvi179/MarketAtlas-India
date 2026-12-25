@@ -278,11 +278,22 @@ function refresh() {
     }
   }
 }
-// An app or tab left open for hours gets the new edition when the reader returns to it.
+async function loadHeads() {
+  if (LIVE) return;
+  try {
+    const r = await fetch('headlines.json');
+    if (!r.ok) return;
+    heads = await r.json();
+    const box = document.getElementById('heads');
+    if (box) box.innerHTML = latest();
+  } catch {}
+}
+// An app or tab left open gets the new edition and headlines when the reader returns to it.
 let loaded = 0;
 document.addEventListener('visibilitychange', async () => {
-  if (document.hidden || !D || Date.now() - loaded < 3 * 36e5) return;
+  if (document.hidden || !D || Date.now() - loaded < 18e5) return;
   loaded = Date.now();
+  loadHeads();
   try {
     const next = await (await fetch('data.json')).json();
     if (next.updated === D.updated) return;
@@ -306,6 +317,7 @@ async function start(h) {
     loaded = Date.now();
     draw();
     connect();
+    loadHeads();
   } catch {
     app.innerHTML =
       '<h1>The latest edition did not load</h1><p style="margin-top:12px">Reload the page to try again.</p>';

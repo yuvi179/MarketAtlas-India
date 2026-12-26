@@ -218,14 +218,14 @@
    ]
   ]
  ],
- "worldNote": "Closes for 24 December, when Germany was shut. On 25 December most markets were closed. AP reports that Tokyo fell 0.6% and Shanghai 0.4%.",
+ "worldNote": "Closes for 24 December, when Germany was shut. On 25 December most markets were closed. Tokyo fell 0.6% and Shanghai 0.4%, AP reports.",
  "top": [
   "yes-bank-smfg",
-  "mkt-dec24",
-  "rbi-bulletin-dec",
-  "oil-psu-loss",
-  "quest-global-ipo",
-  "g-chip-bill"
+  "psb-fdi-bill",
+  "drreddy-ceo",
+  "rbi-dollar-sales-oct",
+  "sebi-sme-ipo",
+  "g-copper-bronces"
  ],
  "calendar": [
   [
@@ -247,6 +247,15 @@
    ]
   ],
   [
+   "2026-12-30",
+   "Sagar Defence Engineering expected to list",
+   "The IPO was subscribed 1.74 times. The date may change.",
+   [
+    "Groww",
+    "https://groww.in/blog/sagar-defence-engineering-ipo-day-3-subscription-status-timeline-and-key-issue-details"
+   ]
+  ],
+  [
    "2026-12-31",
    "Comments close on the RBI’s NBFC takeover rules",
    "The final version will affect deals for lenders.",
@@ -262,6 +271,15 @@
    [
     "Business Today",
     "https://www.businesstoday.in/markets/stocks/story/markets-next-week-budget-expectations-global-cues-and-fii-flows-among-key-triggers-for-d-street-575646-2026-12-24"
+   ]
+  ],
+  [
+   "2027-01-11",
+   "Bombay High Court hears Tata Trusts’ new pleas",
+   "They concern the reappointment of the Tata Sons chairman.",
+   [
+    "Business Today",
+    "https://www.businesstoday.in/latest/corporate/story/bombay-hc-to-hear-tata-trusts-pleas-on-jan-11-in-chandrasekaran-reappointment-row-575671-2026-12-25"
    ]
   ],
   [
@@ -289,6 +307,15 @@
    [
     "The Federal",
     "https://thefederal.com/category/personal-finance/ipo-india-tata-sons-oyo-carlsberg-svatantra-listing-266125"
+   ]
+  ],
+  [
+   "2027-01-21",
+   "Dr Reddy’s third-quarter results",
+   "The first results since its chief executive resigned.",
+   [
+    "Screener",
+    "https://www.screener.in/company/DRREDDY/consolidated/"
    ]
   ],
   [
@@ -320,6 +347,149 @@
   ]
  ],
  "news": [
+  {
+   "id": "rbi-dollar-sales-oct",
+   "date": "2026-12-25",
+   "region": "India",
+   "sector": "Economy",
+   "title": "The RBI sold a net $23.84bn in October to steady the rupee",
+   "text": "It bought $24.96bn and sold $48.79bn, after net purchases of $6.94bn in September. Net sales were more than double those of October 2025.",
+   "so": "Heavy dollar sales slow a fall in the rupee but use up reserves. The rupee affects import costs, foreign loans and the price a foreign buyer pays.",
+   "source": [
+    "ANI, via Asianet Newsable",
+    "https://newsable.asianetnews.com/business/rbi-reports-net-sale-of-usd-23-84-billion-in-october-2026-forex-market-articleshow-2mtu7xq"
+   ]
+  },
+  {
+   "id": "samsung-dri",
+   "date": "2026-12-25",
+   "region": "India",
+   "sector": "Industrials",
+   "title": "India summoned Samsung’s regional chief in a TV import duty probe",
+   "text": "Reuters reports that investigators allege Samsung and LG paid 5% duty on OLED TV parts when 15% applied. Samsung has said it follows the law and is cooperating. No amount has been set.",
+   "so": "Tax disputes can surface years later. In a takeover, buyers ask for an indemnity to cover them.",
+   "source": [
+    "Free Press Journal",
+    "https://www.freepressjournal.in/business/samsung-southwest-asia-ceo-jb-park-senior-executives-summoned-by-dri-in-alleged-oled-tv-import-duty-evasion-case-report"
+   ]
+  },
+  {
+   "id": "spicejet-offices",
+   "date": "2026-12-25",
+   "region": "India",
+   "sector": "Travel",
+   "title": "SpiceJet was told to vacate offices at government-run airports",
+   "text": "Its flights are suspended until 31 December and trading in its shares is suspended. The airports authority has cashed a ₹21 crore bank guarantee. The airline is reported to be in talks with three investors.",
+   "so": "An airline that is not flying earns nothing while leases and wages build up. New investors usually want old debts settled first.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/latest/corporate/story/cash-strapped-spicejet-loses-airport-offices-while-flight-suspension-runs-till-december-31-575652-2026-12-25"
+   ]
+  },
+  {
+   "id": "drreddy-ceo",
+   "date": "2026-12-24",
+   "region": "India",
+   "sector": "Pharma",
+   "title": "Dr Reddy’s chief executive Erez Israeli will leave on 31 March",
+   "text": "He joined in 2018 and is leaving to pursue other opportunities. The board has started a search, and co-chairman G V Prasad will oversee the leadership until a successor is named.",
+   "so": "A change at the top often brings a review of strategy, including which businesses to buy or sell.",
+   "source": [
+    "Angel One",
+    "https://www.angelone.in/news/stocks/dr-reddy-s-laboratories-ceo-erez-israeli-resigns-effective-march-31-2027"
+   ]
+  },
+  {
+   "id": "psb-fdi-bill",
+   "date": "2026-12-24",
+   "region": "India",
+   "sector": "Banks",
+   "title": "A bill would let foreigners own up to 49% of state-run banks",
+   "text": "The limit is 20% now. The government would keep a majority, and anyone else would need RBI approval to buy 5% or more. The bill has gone to a parliamentary committee and is not yet law.",
+   "so": "State-run banks could raise more capital from abroad, but a foreign buyer still could not take control.",
+   "source": [
+    "BigGo Finance",
+    "https://finance.biggo.com/news/cd638f60-751c-4c41-ada2-134de22394cd"
+   ]
+  },
+  {
+   "id": "sagar-defence-ipo",
+   "date": "2026-12-24",
+   "region": "India",
+   "sector": "IPOs",
+   "title": "Sagar Defence’s ₹3,409 crore IPO was subscribed 1.74 times",
+   "text": "Retail investors bid for 2.79 times their share and large institutions for 1.40 times. The price band is ₹93 to ₹98. Listing is expected on 30 December.",
+   "so": "Carlsberg India drew bids for 64.75 times its shares days earlier. Thin demand from institutions leaves less support on listing day.",
+   "source": [
+    "Groww",
+    "https://groww.in/blog/sagar-defence-engineering-ipo-day-3-subscription-status-timeline-and-key-issue-details"
+   ]
+  },
+  {
+   "id": "tata-chair-hearing",
+   "date": "2026-12-24",
+   "region": "India",
+   "sector": "Services",
+   "title": "Court will hear Tata Trusts’ new pleas on the Tata Sons chairman on 11 January",
+   "text": "Two trusts are challenging the resolution that reappointed N Chandrasekaran for five years from February 2027. They say it broke the company’s articles. Tata Sons says the articles cannot override the Companies Act.",
+   "so": "The articles can give a large shareholder more rights than its votes alone. Whether those rights hold up is the point of this case.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/latest/corporate/story/bombay-hc-to-hear-tata-trusts-pleas-on-jan-11-in-chandrasekaran-reappointment-row-575671-2026-12-25"
+   ]
+  },
+  {
+   "id": "sebi-sme-ipo",
+   "date": "2026-12-22",
+   "region": "India",
+   "sector": "IPOs",
+   "title": "SEBI approved new rules for small company IPOs",
+   "text": "Companies worth up to ₹1,000 crore after the issue must list on the SME platform, and those above ₹4,000 crore on the main board. The minimum application falls from ₹2 lakh to ₹1 lakh.",
+   "so": "Size will decide where a company lists. That affects its costs, its disclosures and which investors can buy.",
+   "source": [
+    "TaxGuru",
+    "https://taxguru.in/sebi/sebi-board-approves-major-regulatory-reforms-216th-meeting-22nd-december-2026.html"
+   ]
+  },
+  {
+   "id": "essar-irh-news",
+   "date": "2026-12-23",
+   "region": "India",
+   "sector": "Energy",
+   "title": "Abu Dhabi’s IRH will invest $1.25bn in Essar’s energy business",
+   "text": "IRH Global Trading will buy preference shares in the Essar Energy Platform, which includes the Stanlow refinery business in the UK. It also plans to supply crude oil to Essar’s refineries.",
+   "so": "A supplier that also invests gains a steady customer. Essar gains capital and a source of crude.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/latest/corporate/story/essar-group-irh-global-trading-ink-1-25-billion-energy-investment-partnership-575393-2026-12-23"
+   ]
+  },
+  {
+   "id": "g-copper-bronces",
+   "date": "2026-12-24",
+   "region": "Global",
+   "sector": "Metals",
+   "title": "Copper passed $12,000 a tonne after Chile halted a large mine",
+   "text": "Anglo American’s Los Bronces will stay shut for 15 business days from 24 December to repair its water system. London copper rose 1.2% to $12,042.",
+   "so": "Costlier copper raises costs for makers of cables, motors and appliances, in India too.",
+   "source": [
+    "Reuters, via Business Recorder",
+    "https://www.brecorder.com/news/40455180/copper-climbs-on-chilean-mine-halt-us-china-trade-truce"
+   ]
+  },
+  {
+   "id": "g-skhynix-fund",
+   "date": "2026-12-24",
+   "region": "Global",
+   "sector": "IT",
+   "title": "SK Hynix will put $10bn into an AI and chip investment fund",
+   "text": "The South Korean memory chip maker will pay in quarterly instalments during 2027, and an outside manager will run the fund. It has not named any targets.",
+   "so": "Chip makers are using record profits to back their own customers and suppliers. That can lift startup valuations.",
+   "source": [
+    "Reuters, via The Daily Star",
+    "https://www.thedailystar.net/business/global-economy/news/sk-hynix-invest-10b-ai-chip-industry-4369081"
+   ]
+  },
   {
    "id": "yes-bank-smfg",
    "date": "2026-12-25",
@@ -1137,6 +1307,48 @@
    "advisers": ""
   },
   {
+   "id": "essar-irh",
+   "buyer": "IRH Global Trading",
+   "target": "Essar Energy Platform (preference shares)",
+   "usd": 1.25,
+   "value": "$1.25bn",
+   "date": "2026-12-23",
+   "region": "India",
+   "sector": "Energy",
+   "status": "Awaiting approvals",
+   "terms": "Investment through preference shares. The companies have not given a stake, a valuation or a closing date.",
+   "why": "IRH, part of Abu Dhabi’s International Holding Company, wants to supply more crude to Essar’s refineries and to buy their fuels.",
+   "learn": "Preference shares are paid before ordinary shares and usually carry a set dividend. Many can be converted into ordinary shares.",
+   "q": "Why might an investor choose preference shares over ordinary shares?",
+   "a": "They rank ahead of ordinary shares for dividends and repayment, so the risk is lower. A right to convert can still give some of the upside.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/latest/corporate/story/essar-group-irh-global-trading-ink-1-25-billion-energy-investment-partnership-575393-2026-12-23"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "ajax-veerya",
+   "buyer": "Ajax Engineering",
+   "target": "Veerya Attachments (85%)",
+   "usd": 0.098,
+   "value": "₹913 crore",
+   "date": "2026-12-21",
+   "region": "India",
+   "sector": "Industrials",
+   "status": "First tranche completed",
+   "terms": "All cash for 85%. Ajax will buy the other 15% later, at a price based on Veerya’s audited FY27 results.",
+   "why": "Ajax leads India’s market for self-loading concrete mixers. Veerya makes excavator attachments and earns about 95% of its revenue from exports.",
+   "learn": "Buying in two steps with the second price tied to results keeps the founders focused on profit after the sale.",
+   "q": "Ajax paid ₹913 crore for 85% of Veerya, which had FY26 EBITDA of about ₹100 crore. What multiple is that?",
+   "a": "₹913 crore for 85% values all the equity at about ₹1,074 crore, or about 10.7 times EBITDA before any debt or cash.",
+   "source": [
+    "Investing.com",
+    "https://www.investing.com/news/transcripts/earnings-call-transcript-ajax-engineering-shares-rise-on-virya-deal-in-q3-2027-93CH-5103698"
+   ],
+   "advisers": ""
+  },
+  {
    "id": "ares-xplr",
    "buyer": "Ares",
    "target": "XPLR Infrastructure",
@@ -1793,72 +2005,72 @@
  "us": [
   [
    "Energy",
-   0.15,
-   3.5,
-   41.3
+   0.88,
+   3.4,
+   42.5
   ],
   [
    "Health care",
-   0.68,
-   0.6,
-   18.0
+   0.96,
+   -1.4,
+   19.2
   ],
   [
    "Consumer staples",
-   0.47,
-   -1.2,
-   17.1
+   0.72,
+   -2.1,
+   18.0
   ],
   [
    "Technology",
-   1.26,
-   2.9,
-   16.5
+   0.45,
+   6.8,
+   17.0
   ],
   [
    "Real estate",
-   0.9,
-   5.1,
-   14.4
+   1.19,
+   4.9,
+   15.8
   ],
   [
    "Materials",
-   0.86,
-   -0.4,
-   11.0
+   0.85,
+   -0.1,
+   12.0
   ],
   [
    "Industrials",
-   1.28,
-   4.1,
-   9.9
+   0.65,
+   5.3,
+   10.6
   ],
   [
    "Utilities",
-   0.6,
-   0.9,
-   4.5
+   0.78,
+   1.5,
+   5.3
   ],
   [
    "Financials",
-   0.49,
-   0.2,
-   3.0
+   1.04,
+   0.4,
+   4.1
   ],
   [
    "Communication services",
-   0.34,
-   12.9,
-   0.3
+   1.21,
+   13.4,
+   1.5
   ],
   [
    "Consumer discretionary",
-   0.26,
-   1.5,
-   0
+   0.52,
+   1.3,
+   0.5
   ]
  ],
- "usNote": "Sector ETFs to the 23 December close.",
+ "usNote": "Sector ETFs to the 24 December close.",
  "usSource": [
   "ChartRow",
   "https://chartrow.com/sp500/sector-performance"
@@ -2320,6 +2532,78 @@
    ],
    "q": "A buyer plans to put new capital into a bank and also make an open offer. How do the two affect existing holders?",
    "a": "New capital strengthens the bank but dilutes them. The open offer lets them sell at a set price. The two prices decide which matters more.",
+   "outcome": null
+  },
+  {
+   "id": "drreddy-ceo-exit",
+   "date": "2026-12-24",
+   "company": "Dr Reddy’s",
+   "region": "India",
+   "sector": "Pharma",
+   "type": "Leadership change",
+   "title": "Dr Reddy’s loses its chief executive with no successor named",
+   "fact": "Erez Israeli resigned on 24 December and leaves on 31 March 2027. The board has started a search, and co-chairman G V Prasad will oversee the leadership until then.",
+   "move": "Closed 1.15% lower at ₹1,329.50 on 24 December, when the Nifty 50 fell 0.96%. The reports do not say whether the news came out before the close.",
+   "shares": "Three months of notice and a founder-family co-chairman may limit the disruption. Profit was already falling as US sales of lenalidomide fade, so investors may want a clear plan from the next chief.",
+   "deal": "A new chief may review the portfolio, which can lead to purchases or sales. Large deals may wait until the post is filled.",
+   "tilt": "Cautious",
+   "check": [
+    "The name of the successor, and whether they come from inside.",
+    "Third-quarter results on 21 January 2027.",
+    "The next US FDA step on the Hyderabad biologics plant."
+   ],
+   "sources": [
+    [
+     "Angel One",
+     "https://www.angelone.in/news/stocks/dr-reddy-s-laboratories-ceo-erez-israeli-resigns-effective-march-31-2027"
+    ],
+    [
+     "CNBC-TV18, via TradingView",
+     "https://www.tradingview.com/news/cnbctv:b5c0bbff0094b:0/"
+    ],
+    [
+     "Screener",
+     "https://www.screener.in/company/DRREDDY/consolidated/"
+    ]
+   ],
+   "q": "A chief executive resigns and no successor is named. What do you look at first?",
+   "a": "The reason given, the notice period, who leads in between, and whether results or a regulator’s action are due soon.",
+   "outcome": null
+  },
+  {
+   "id": "ajax-veerya-buy",
+   "date": "2026-12-21",
+   "company": "Ajax Engineering",
+   "region": "India",
+   "sector": "Industrials",
+   "type": "Acquisition",
+   "title": "Ajax completed the first step of a ₹913 crore purchase",
+   "fact": "It bought 85% of Veerya Attachments in cash on 21 December and will buy the rest after FY27 results. Veerya made a profit of ₹72 crore on revenue of ₹292 crore in FY26.",
+   "move": "Rose 6% to ₹705.55 in morning trading on 16 December, when the board approved the deal.",
+   "shares": "Veerya’s EBITDA margin of about 34% may lift the group’s margin. The risk is concentration, because ten customers bring in about 70% of its revenue.",
+   "deal": "Tying the price of the last 15% to FY27 results rewards the founders for growth, so the final bill may be higher.",
+   "tilt": "Supportive",
+   "check": [
+    "Veerya’s audited FY27 results, which set the final price.",
+    "Whether the founders stay beyond their 12-month commitment.",
+    "US demand and tariffs, since most sales are exports."
+   ],
+   "sources": [
+    [
+     "Multibagg",
+     "https://www.multibagg.ai/market-pulse/articles/ajax-veerya-stake-acquisition-2026-12-21"
+    ],
+    [
+     "Investing.com",
+     "https://www.investing.com/news/transcripts/earnings-call-transcript-ajax-engineering-shares-rise-on-virya-deal-in-q3-2027-93CH-5103698"
+    ],
+    [
+     "Angel One",
+     "https://www.angelone.in/news/stocks/ajax-engineering-share-price-gains-6-as-board-approves-100-acquisition-of-veerya-attachments"
+    ]
+   ],
+   "q": "Why would a buyer leave 15% of a company to be bought later?",
+   "a": "It keeps the sellers involved and ties part of the price to results that are not known yet.",
    "outcome": null
   },
   {
@@ -2954,6 +3238,6 @@
    "https://www.bseindia.com/corporates/ann.html"
   ]
  ],
- "updated": "2026-12-25T21:29:51+05:30",
+ "updated": "2026-12-26T07:14:13+05:30",
  "archive": {}
 }

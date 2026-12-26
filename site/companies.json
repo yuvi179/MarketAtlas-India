@@ -1709,5 +1709,262 @@
     "Auto"
    ]
   }
+ },
+ {
+  "q": "Dr Reddy’s",
+  "at": "2026-12-26T07:14:13+05:30",
+  "a": {
+   "found": true,
+   "name": "Dr. Reddy’s Laboratories Limited",
+   "short": "Dr Reddy’s",
+   "ticker": "DRREDDY",
+   "exchange": "NSE",
+   "country": "India",
+   "sector": "Pharma",
+   "about": "Makes generic medicines and drug ingredients. It sells mainly in North America, India, Europe and other emerging markets.",
+   "currency": "₹",
+   "unit": "crore",
+   "quote": {
+    "price": "1,330",
+    "change": "−1.15%",
+    "date": "2026-12-24",
+    "url": "https://www.screener.in/company/DRREDDY/consolidated/"
+   },
+   "stats": [
+    {
+     "label": "Market value",
+     "value": "₹1.11 lakh crore",
+     "period": "24 Dec 2026",
+     "url": "https://www.screener.in/company/DRREDDY/consolidated/"
+    },
+    {
+     "label": "P/E",
+     "value": "39.7",
+     "period": "24 Dec 2026",
+     "url": "https://www.screener.in/company/DRREDDY/consolidated/"
+    },
+    {
+     "label": "Return on equity",
+     "value": "11.2%",
+     "period": "FY26",
+     "url": "https://www.screener.in/company/DRREDDY/consolidated/"
+    },
+    {
+     "label": "Return on capital",
+     "value": "13.0%",
+     "period": "FY26",
+     "url": "https://www.screener.in/company/DRREDDY/consolidated/"
+    },
+    {
+     "label": "Dividend yield",
+     "value": "0.60%",
+     "period": "24 Dec 2026",
+     "url": "https://www.screener.in/company/DRREDDY/consolidated/"
+    },
+    {
+     "label": "52-week range",
+     "value": "₹1,080 to ₹1,452",
+     "period": "24 Dec 2026",
+     "url": "https://www.screener.in/company/DRREDDY/consolidated/"
+    },
+    {
+     "label": "Borrowings",
+     "value": "₹7,229 crore",
+     "period": "Sep 2026",
+     "url": "https://www.screener.in/company/DRREDDY/consolidated/"
+    },
+    {
+     "label": "Promoter holding",
+     "value": "26.63%",
+     "period": "Sep 2026",
+     "url": "https://www.screener.in/company/DRREDDY/consolidated/"
+    }
+   ],
+   "years": [
+    {
+     "period": "FY22",
+     "revenue": 21545,
+     "profit": 2182,
+     "url": "https://www.screener.in/company/DRREDDY/consolidated/"
+    },
+    {
+     "period": "FY23",
+     "revenue": 24670,
+     "profit": 4507,
+     "url": "https://www.screener.in/company/DRREDDY/consolidated/"
+    },
+    {
+     "period": "FY24",
+     "revenue": 28011,
+     "profit": 5578,
+     "url": "https://www.screener.in/company/DRREDDY/consolidated/"
+    },
+    {
+     "period": "FY25",
+     "revenue": 32644,
+     "profit": 5725,
+     "url": "https://www.screener.in/company/DRREDDY/consolidated/"
+    },
+    {
+     "period": "FY26",
+     "revenue": 33700,
+     "profit": 4158,
+     "url": "https://www.screener.in/company/DRREDDY/consolidated/"
+    }
+   ],
+   "quarter": {
+    "period": "July to September 2026",
+    "revenue": "₹8,671 crore",
+    "revenueGrowth": "−1.5% from a year earlier",
+    "profit": "₹925 crore",
+    "profitGrowth": "−36% from a year earlier",
+    "url": "https://www.equitypandit.com/dr-reddys-ceo-erez-israeli-to-step-down-in-march-2027/"
+   },
+   "peers": []
+  },
+  "b": {
+   "name": "Dr. Reddy’s Laboratories Limited",
+   "ticker": "DRREDDY",
+   "news": [
+    {
+     "date": "2026-12-24",
+     "title": "Chief executive Erez Israeli will leave on 31 March",
+     "text": "The board has started a search. Co-chairman G V Prasad will oversee the leadership until a successor is named.",
+     "so": "A new chief may review the strategy and the portfolio.",
+     "url": "https://www.angelone.in/news/stocks/dr-reddy-s-laboratories-ceo-erez-israeli-resigns-effective-march-31-2027"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "It resumed supplies of generic semaglutide",
+     "text": "Supplies had stopped for almost five months because of an impurity problem with the ingredient. Semaglutide is the drug in Ozempic and Wegovy.",
+     "so": "The company sees it as a major source of growth as older US products fade.",
+     "url": "https://whtc.com/2026/11/30/indias-dr-reddys-resumes-commercial-supplies-of-semaglutide/"
+    }
+   ],
+   "report": {
+    "year": "FY26",
+    "points": [
+     "North America sales fell 22% to ₹11,374 crore, while India grew 16% and emerging markets 23%.",
+     "Gross margin fell to 52.8% from 58.5%.",
+     "It ended the year with net cash of ₹3,271 crore."
+    ],
+    "watch": "The March quarter carried a ₹453 crore charge for price cuts on lenalidomide already held by US buyers.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1135951/000157587226000301/rdy0894_ex99-2.htm"
+   },
+   "deals": [],
+   "upcoming": [
+    {
+     "date": "2027-01-21",
+     "text": "Results for October to December 2026",
+     "url": "https://www.screener.in/company/DRREDDY/consolidated/"
+    }
+   ],
+   "risks": [
+    "No successor to the chief executive has been named.",
+    "US sales are falling as lenalidomide fades.",
+    "The US FDA has open concerns about its Hyderabad biologics plant."
+   ],
+   "cards": [
+    {
+     "q": "Why did Dr Reddy’s profit fall in FY26 while its sales rose?",
+     "a": "High-margin US sales fell 22% and gross margin dropped to 52.8% from 58.5%. It also took one-off charges."
+    },
+    {
+     "q": "Which drug’s decline hurts Dr Reddy’s in the US?",
+     "a": "Lenalidomide, a cancer drug. Its sales are fading, which pulled North America down."
+    },
+    {
+     "q": "Why does a company with a net cash balance matter to a banker?",
+     "a": "It can fund a purchase without new shares, and its enterprise value is lower than its market value."
+    }
+   ]
+  },
+  "c": {
+   "name": "Dr. Reddy’s Laboratories Limited",
+   "ticker": "DRREDDY",
+   "industry": "Indian pharma",
+   "summary": "It is close in size to Aurobindo, Cipla and Zydus. Sun Pharma is more than four times larger by market value.",
+   "competitors": [
+    {
+     "name": "Sun Pharma",
+     "listed": true,
+     "ticker": "SUNPHARMA",
+     "country": "India",
+     "overlap": "Generics and patented medicines",
+     "revenue": null,
+     "profit": null,
+     "value": "₹5.11 lakh crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/DRREDDY/consolidated/"
+    },
+    {
+     "name": "Zydus Lifesciences",
+     "listed": true,
+     "ticker": "ZYDUSLIFE",
+     "country": "India",
+     "overlap": "Generics and vaccines",
+     "revenue": null,
+     "profit": null,
+     "value": "₹1.31 lakh crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/DRREDDY/consolidated/"
+    },
+    {
+     "name": "Cipla",
+     "listed": true,
+     "ticker": "CIPLA",
+     "country": "India",
+     "overlap": "Respiratory and generics",
+     "revenue": null,
+     "profit": null,
+     "value": "₹1.24 lakh crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/DRREDDY/consolidated/"
+    },
+    {
+     "name": "Aurobindo Pharma",
+     "listed": true,
+     "ticker": "AUROPHARMA",
+     "country": "India",
+     "overlap": "Generics",
+     "revenue": null,
+     "profit": null,
+     "value": "₹1.11 lakh crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/DRREDDY/consolidated/"
+    },
+    {
+     "name": "Lupin",
+     "listed": true,
+     "ticker": "LUPIN",
+     "country": "India",
+     "overlap": "Generics and respiratory",
+     "revenue": null,
+     "profit": null,
+     "value": "₹97,085 crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/DRREDDY/consolidated/"
+    },
+    {
+     "name": "Glenmark Pharma",
+     "listed": true,
+     "ticker": "GLENMARK",
+     "country": "India",
+     "overlap": "Generics and skin care",
+     "revenue": null,
+     "profit": null,
+     "value": "₹92,931 crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/DRREDDY/consolidated/"
+    }
+   ],
+   "news": [],
+   "sectors": [
+    "Pharma"
+   ]
+  },
+  "srca": [],
+  "srcb": [],
+  "srcc": []
  }
 ]

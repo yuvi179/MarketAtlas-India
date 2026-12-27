@@ -220,12 +220,12 @@
  ],
  "worldNote": "Closes for 24 December, when Germany was shut. On 25 December most markets were closed. Tokyo fell 0.6% and Shanghai 0.4%, AP reports.",
  "top": [
-  "yes-bank-smfg",
-  "psb-fdi-bill",
-  "drreddy-ceo",
-  "rbi-dollar-sales-oct",
-  "sebi-sme-ipo",
-  "g-copper-bronces"
+  "gold-loans-dec",
+  "chola-qip-done",
+  "nifty-2026-loss",
+  "olectra-bmtc",
+  "ipo-week-dec28",
+  "g-hormuz-mines"
  ],
  "calendar": [
   [
@@ -235,6 +235,24 @@
    [
     "Business Today",
     "https://www.businesstoday.in/markets/stocks/story/markets-next-week-budget-expectations-global-cues-and-fii-flows-among-key-triggers-for-d-street-575646-2026-12-24"
+   ]
+  ],
+  [
+   "2026-12-28",
+   "Anjali Labtech expected to list",
+   "Its ₹1,100 crore IPO drew bids for 108.72 times the shares. It makes machines for lab-grown diamonds.",
+   [
+    "KC Securities",
+    "https://kcsecurities.com/news-detail/anjali-labtech-ipo-allotment-status/"
+   ]
+  ],
+  [
+   "2026-12-28",
+   "Three main-board IPOs open",
+   "Oswal Cables, Transline Technologies and Shriram Food Industry take bids until 30 December.",
+   [
+    "Upstox",
+    "https://upstox.com/news/market-news/ipo/oswal-cables-shriram-food-industry-transline-tech-ipos-open-dec-28-check-price-bands-lot-sizes-and-issue-details/article-205495/"
    ]
   ],
   [
@@ -271,6 +289,15 @@
    [
     "Business Today",
     "https://www.businesstoday.in/markets/stocks/story/markets-next-week-budget-expectations-global-cues-and-fii-flows-among-key-triggers-for-d-street-575646-2026-12-24"
+   ]
+  ],
+  [
+   "2026-12-31",
+   "SpiceJet’s flight suspension is due to end",
+   "Watch for new investment or a longer suspension.",
+   [
+    "Business Today",
+    "https://www.businesstoday.in/latest/corporate/story/cash-strapped-spicejet-loses-airport-offices-while-flight-suspension-runs-till-december-31-575652-2026-12-25"
    ]
   ],
   [
@@ -347,6 +374,292 @@
   ]
  ],
  "news": [
+  {
+   "id": "gold-loans-dec",
+   "date": "2026-12-27",
+   "region": "India",
+   "sector": "Banks",
+   "title": "Falling gold prices are squeezing India’s ₹23 lakh crore gold loan market",
+   "text": "Outstanding gold loans grew 61% in the year to September, Jefferies says. Gold is now about 28% below its January peak, according to the head of collections firm DPDzero.",
+   "so": "A lower gold price shrinks the security behind each loan. Lenders may ask for repayment sooner, and Jefferies expects growth to slow to 25–30%.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/latest/corporate/story/gold-loan-lenders-face-a-double-whammy-why-falling-gold-prices-could-make-loan-recovery-costlier-575755-2026-12-26"
+   ]
+  },
+  {
+   "id": "chola-qip-done",
+   "date": "2026-12-26",
+   "region": "India",
+   "sector": "Banks",
+   "title": "Cholamandalam raised ₹5,000 crore from institutions",
+   "text": "It sold ₹3,000 crore of shares at ₹1,730 each, 1.42% below the floor price, and ₹2,000 crore of convertible debentures at 8.3%. ICICI Prudential funds took a third of the shares.",
+   "so": "A small discount shows firm demand from Indian funds. The new shares add about 2% to the share count (calculated here).",
+   "source": [
+    "Kalkine",
+    "https://www.kalkine.co.in/article/announcements/cholamandalam-investment-nsecholafin-how-was-its-rs-5000-crore-qip-structured"
+   ]
+  },
+  {
+   "id": "olectra-bmtc",
+   "date": "2026-12-26",
+   "region": "India",
+   "sector": "Auto",
+   "title": "Olectra will supply 700 electric buses to Bengaluru for about ₹800 crore",
+   "text": "Its subsidiary Evey Trans won the city bus contract and will run and maintain the buses for 12 years. Olectra will deliver them over 20 months.",
+   "so": "The city pays for the service and does not buy the buses, so the operator must finance the fleet first.",
+   "source": [
+    "Tesla Newswire",
+    "https://teslanewswire.com/articles/olectra-greentech-supply-700-electric-buses-bmtc-evey-trans-800-crore-dec-2026"
+   ]
+  },
+  {
+   "id": "kvb-app",
+   "date": "2026-12-26",
+   "region": "India",
+   "sector": "Banks",
+   "title": "Karur Vysya Bank briefly shut its mobile app over suspicious activity",
+   "text": "It blocked certain IP addresses, then restored the DLite app. It reports no further suspicious activity in its systems.",
+   "so": "It comes days after a ₹92.55 crore cyber fraud at Bank of Maharashtra. Security spending is becoming a normal cost of banking.",
+   "source": [
+    "IANS, via Telangana Today",
+    "https://telanganatoday.com/kvb-restores-mobile-banking-services"
+   ]
+  },
+  {
+   "id": "spicejet-denial",
+   "date": "2026-12-26",
+   "region": "India",
+   "sector": "Travel",
+   "title": "SpiceJet denied that funds were diverted and said it is seeking investment",
+   "text": "A letter from employees made the allegation and complained of unpaid dues. The airline called the claims false, admitted delayed salaries and said its promoter had put in over ₹500 crore.",
+   "so": "Neither side’s account has been independently verified. Unpaid dues and unfiled results make checks harder for any new investor.",
+   "source": [
+    "The Week",
+    "https://www.theweek.in/news/biz-tech/2026/12/26/committed-to-reviving-the-airline-spicejet-denies-fund-diversion-claims-says-promoter-ajay-singh-not-leaving-india.html"
+   ]
+  },
+  {
+   "id": "jet-airways-banks",
+   "date": "2026-12-26",
+   "region": "India",
+   "sector": "Travel",
+   "title": "SBI must pass ₹322.65 crore of Jet Airways money to six banks",
+   "text": "The appeals tribunal set IDBI Bank’s share at ₹130.85 crore, the largest. Jet stopped flying in April 2019, and lenders’ admitted claims were about ₹7,800 crore.",
+   "so": "It shows how slow and small recoveries can be when a rescue fails and a company is liquidated.",
+   "source": [
+    "Hello Banker",
+    "https://hellobanker.in/nclat-directs-sbi-to-transfer-rs-322-65-crore-to-six-banks-in-jet-airways-case/"
+   ]
+  },
+  {
+   "id": "ipo-week-dec28",
+   "date": "2026-12-26",
+   "region": "India",
+   "sector": "IPOs",
+   "title": "Three main-board IPOs worth about ₹1,015 crore open on Monday",
+   "text": "Oswal Cables seeks ₹435 crore, Transline Technologies ₹429 crore and Shriram Food Industry ₹150 crore. All three close on 30 December.",
+   "so": "Check where the money goes. Transline’s issue is entirely existing holders selling, so the company itself receives nothing.",
+   "source": [
+    "Upstox",
+    "https://upstox.com/news/market-news/ipo/oswal-cables-shriram-food-industry-transline-tech-ipos-open-dec-28-check-price-bands-lot-sizes-and-issue-details/article-205495/"
+   ]
+  },
+  {
+   "id": "startup-week-dec26",
+   "date": "2026-12-26",
+   "region": "India",
+   "sector": "Startups",
+   "title": "Startup funding fell 42% to $197.6m in the week to 26 December",
+   "text": "Nineteen startups raised money. Hair care firm Traya led with $54m, followed by ice cream maker Hocco with $49.5m.",
+   "so": "Consumer brands took the two largest rounds. Holiday weeks are usually quiet, so compare with the eight-week average of $238m.",
+   "source": [
+    "Entrackr",
+    "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767"
+   ]
+  },
+  {
+   "id": "mkt-week-dec24",
+   "date": "2026-12-24",
+   "region": "India",
+   "sector": "Markets",
+   "title": "Foreign investors sold ₹13,804 crore of Indian shares in a four-day week",
+   "text": "Domestic institutions bought ₹13,357 crore. The Nifty 50 still fell 1.74%, and every sector index ended lower.",
+   "so": "Domestic money almost matched the foreign selling. That cushions falls but has not been enough to lift prices.",
+   "source": [
+    "Marketcalls",
+    "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-26-december-2026.html"
+   ]
+  },
+  {
+   "id": "forex-reserves-dec18",
+   "date": "2026-12-25",
+   "region": "India",
+   "sector": "Economy",
+   "title": "India’s foreign exchange reserves fell $1.17bn to $700.87bn",
+   "text": "That is for the week to 18 December. Gold holdings lost $2.09bn, while foreign currency assets rose $0.92bn.",
+   "so": "The fall came from gold, not from currency assets, so this week’s figure does not point to heavier defence of the rupee.",
+   "source": [
+    "Millennium Post",
+    "https://www.millenniumpost.in/business/forex-reserves-fall-1173-bn-to-70087-bn-688330"
+   ]
+  },
+  {
+   "id": "nifty-2026-loss",
+   "date": "2026-12-25",
+   "region": "India",
+   "sector": "Markets",
+   "title": "The Nifty 50 is heading for its first yearly loss since 2015",
+   "text": "It was down about 3.3% for 2026 with four trading days left. It has fallen for seven weeks in a row, the longest run since the Covid-19 fall.",
+   "so": "A weak market lowers the prices sellers can expect in IPOs and share sales, and can make listed targets cheaper to buy.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/markets/story/nifty-headed-for-first-negative-close-in-11-years-whats-next-575654-2026-12-25"
+   ]
+  },
+  {
+   "id": "sarvam-fy26",
+   "date": "2026-12-24",
+   "region": "India",
+   "sector": "IT",
+   "title": "Sarvam AI’s loss grew to ₹366 crore as computing costs jumped",
+   "text": "Operating revenue rose to ₹45 crore from ₹1.5 crore in the year to March 2026. Computing and infrastructure cost ₹340 crore, against ₹52 crore a year earlier.",
+   "so": "It spent almost ₹12 for each rupee of operating revenue. AI model builders depend on new funding until revenue catches up.",
+   "source": [
+    "Entrackr",
+    "https://entrackr.com/fintrackr/sarvam-ai-posts-rs-45-cr-revenue-in-fy26-losses-widen-to-rs-366-cr-12942753"
+   ]
+  },
+  {
+   "id": "odisha-rail-ham",
+   "date": "2026-12-24",
+   "region": "India",
+   "sector": "Infrastructure",
+   "title": "Cabinet approved ₹11,220 crore of coal rail lines in Odisha",
+   "text": "The two lines cover 163 km and link 32 coal blocks. They are the railways’ first projects under the hybrid annuity model.",
+   "so": "The railways pay 40% during construction. The builder funds the other 60% and earns it back in fixed payments, so it does not carry traffic risk.",
+   "source": [
+    "Swarajya",
+    "https://swarajyamag.com/infrastructure/indian-railways-first-ppp-hybrid-annuity-model-projects-get-cabinet-nod-to-add-163-km-of-railway-lines-in-odisha"
+   ]
+  },
+  {
+   "id": "swan-wilson-ships",
+   "date": "2026-12-24",
+   "region": "India",
+   "sector": "Industrials",
+   "title": "Swan Defence won an order for four cargo ships from Norway’s Wilson",
+   "text": "The 9,000-tonne ships can be adapted to run on methanol. The first is due within 27 months. It is the yard’s fifth export order in 12 months, and the value was not disclosed.",
+   "so": "Foreign orders are rebuilding the Pipavav shipyard. Swan lost ₹227.5 crore in the year to March 2026, so delivery and margins matter most.",
+   "source": [
+    "DSIJ",
+    "https://insights.dsij.in/dsijarticledetail/swan-defence-wins-wilson-asa-order-for-four-methanol-ready-cargo-ships-61200"
+   ]
+  },
+  {
+   "id": "sudarshan-buyback",
+   "date": "2026-12-24",
+   "region": "India",
+   "sector": "Chemicals",
+   "title": "Sudarshan Chemical approved a buyback of up to ₹210 crore",
+   "text": "It will buy shares on the exchanges at up to ₹1,250 each, about 2.11% of its equity. Promoters will not take part.",
+   "so": "In an open-market buyback the company buys gradually at market prices, so holders are not promised the maximum price.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/markets/stocks/story/sudarshan-chemical-approves-rs210-crore-buyback-check-stock-reaction-575515-2026-12-24"
+   ]
+  },
+  {
+   "id": "eicher-bounce-news",
+   "date": "2026-12-23",
+   "region": "India",
+   "sector": "Auto",
+   "title": "Eicher Motors will take up to 4.8% of electric scooter firm Bounce",
+   "text": "It is investing up to ₹43 crore in a round of about ₹250 crore led by Sofina. Bounce rents scooters to delivery workers.",
+   "so": "A small stake lets the maker of Royal Enfield learn about electric fleets without buying a whole company.",
+   "source": [
+    "Deccan Herald",
+    "https://www.deccanherald.com/business/startups/bounce-raises-rs-250-crore-eicher-motors-to-acquire-48-stake-4265411"
+   ]
+  },
+  {
+   "id": "bom-cyber-fraud",
+   "date": "2026-12-21",
+   "region": "India",
+   "sector": "Banks",
+   "title": "Bank of Maharashtra was hit by a ₹92.55 crore cyber fraud",
+   "text": "It found 1,113 unauthorised transfers between 14 and 17 December. By 20 December, ₹90.06 crore had been returned to two affected customers. Its shares fell more than 5%.",
+   "so": "Weak internal controls can cost a bank more in trust and regulatory action than in the money taken.",
+   "source": [
+    "Angel One",
+    "https://www.angelone.in/news/stocks/bank-of-maharashtra-share-price-falls-over-5-after-reporting-cyber-fraud-worth-92-55-crore"
+   ]
+  },
+  {
+   "id": "lupin-brazil-sale",
+   "date": "2026-12-18",
+   "region": "India",
+   "sector": "Pharma",
+   "title": "Lupin agreed to sell its Brazilian unit MedQuímica for $40m",
+   "text": "The buyer is Biolab. It pays part upfront and the rest over two years. Lupin will stay in Brazil with specialty medicines.",
+   "so": "MedQuímica made about 2.5% of Lupin’s sales and had negative net worth, so the sale removes a weak business.",
+   "source": [
+    "Ventura",
+    "https://www.venturasecurities.com/news/stocks/fundamental-stock-analysis/lupin-to-sell-brazilian-subsidiary-medquimica-for-40-million-shares-in-focus/"
+   ]
+  },
+  {
+   "id": "g-hormuz-mines",
+   "date": "2026-12-26",
+   "region": "Global",
+   "sector": "Energy",
+   "title": "Iran says more tankers hit mines near the Strait of Hormuz",
+   "text": "Its navy claimed five tankers caught fire since late Friday. Reuters could not verify this. On 13 December the US military said no ship had hit a mine in the recognised lanes.",
+   "so": "Oil markets were shut for the weekend. A confirmed attack could raise crude and freight costs, and India imports most of its oil.",
+   "source": [
+    "MLQ",
+    "https://mlq.ai/news/iran-says-more-tankers-hit-mines-near-hormuz-with-no-outside-confirmation/"
+   ]
+  },
+  {
+   "id": "g-china-chip-warning",
+   "date": "2026-12-25",
+   "region": "Global",
+   "sector": "IT",
+   "title": "China warned that a US chip export law would disrupt supply chains",
+   "text": "The bill also targets Chinese use of American computing power through data centres abroad. President Trump has pledged to sign it.",
+   "so": "Data centre operators in other countries could lose Chinese customers or face new checks.",
+   "source": [
+    "Al Jazeera",
+    "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill"
+   ]
+  },
+  {
+   "id": "g-nissan-toyota",
+   "date": "2026-12-25",
+   "region": "Global",
+   "sector": "Auto",
+   "title": "Nissan is also in early talks with Toyota, reports say",
+   "text": "Nikkei says Toyota may supply hybrid systems. The FT says an investment is being considered, but NHK says Toyota is not considering a capital tie-up.",
+   "so": "Renault is a large Nissan shareholder and may object to new shares that dilute it.",
+   "source": [
+    "Seoul Economic Daily",
+    "https://en.sedaily.com/world/2026/12/25/nissan-turns-to-longtime-rival-toyota-revives-honda-merger"
+   ]
+  },
+  {
+   "id": "g-us-holiday-sales",
+   "date": "2026-12-22",
+   "region": "Global",
+   "sector": "FMCG",
+   "title": "US holiday retail sales rose 5.7%, Mastercard estimates",
+   "text": "The figure covers 1 November to 20 December and leaves out cars and fuel. Electronics and software grew 18.4%, and online sales 13.7%.",
+   "so": "It is not adjusted for inflation, so part of the rise is higher prices.",
+   "source": [
+    "Mastercard",
+    "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html"
+   ]
+  },
   {
    "id": "rbi-dollar-sales-oct",
    "date": "2026-12-25",
@@ -1285,6 +1598,48 @@
   }
  ],
  "deals": [
+  {
+   "id": "lupin-medquimica",
+   "buyer": "Biolab",
+   "target": "MedQuímica (sold by Lupin)",
+   "usd": 0.04,
+   "value": "$40m",
+   "date": "2026-12-18",
+   "region": "India",
+   "sector": "Pharma",
+   "status": "Agreed",
+   "terms": "Cash-free and debt-free, with adjustments at closing. Biolab pays part upfront and the rest over two years. It needs approval from Brazil’s competition authority and is expected to close by 30 June 2027.",
+   "why": "MedQuímica had sales of ₹698 crore in 2025–26, about 2.5% of Lupin’s total, and negative net worth. Lupin will focus on specialty medicines in Brazil.",
+   "learn": "Cash-free, debt-free means the price is for the business alone. The seller keeps the cash and pays off the debt, and the price adjusts for working capital.",
+   "q": "Lupin sells MedQuímica for $40m on a cash-free, debt-free basis. Is $40m the amount Lupin receives?",
+   "a": "Not necessarily. Net debt and working capital at closing change the amount, and part of it is paid over two years.",
+   "source": [
+    "Ventura",
+    "https://www.venturasecurities.com/news/stocks/fundamental-stock-analysis/lupin-to-sell-brazilian-subsidiary-medquimica-for-40-million-shares-in-focus/"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "eicher-bounce",
+   "buyer": "Eicher Motors",
+   "target": "Bounce (up to 4.8%)",
+   "usd": 0.0046,
+   "value": "Up to ₹43 crore",
+   "date": "2026-12-23",
+   "region": "India",
+   "sector": "Auto",
+   "status": "Agreed",
+   "terms": "Part of an equity round of about ₹250 crore ($27m) led by Sofina, with Razor Capital, Accel and B Capital. The terms imply a value of roughly ₹900 crore for Bounce (calculated here).",
+   "why": "Eicher will work with Bounce on manufacturing and supply chains. Bounce plans to grow from 15,000 to 100,000 rental scooters in 24 months.",
+   "learn": "A strategic investor buys a small stake for access and learning. A financial investor buys for the return.",
+   "q": "Eicher pays up to ₹43 crore for up to 4.8% of Bounce. What value does that imply?",
+   "a": "About ₹900 crore: ₹43 crore divided by 4.8%. It is a rough figure because both numbers are upper limits.",
+   "source": [
+    "Deccan Herald",
+    "https://www.deccanherald.com/business/startups/bounce-raises-rs-250-crore-eicher-motors-to-acquire-48-stake-4265411"
+   ],
+   "advisers": ""
+  },
   {
    "id": "smfg-yes-bank",
    "buyer": "SMFG",
@@ -2499,6 +2854,102 @@
  ],
  "signals": [
   {
+   "id": "olectra-bmtc-order",
+   "date": "2026-12-26",
+   "company": "Olectra Greentech",
+   "region": "India",
+   "sector": "Auto",
+   "type": "Large order",
+   "title": "Olectra’s ₹800 crore bus order comes through its own subsidiary",
+   "fact": "Evey Trans, a subsidiary, won a 12-year contract to supply, run and maintain 700 electric buses in Bengaluru. It will buy the buses from Olectra over 20 months for about ₹800 crore.",
+   "move": "None yet. It was announced on a Saturday, when markets were closed.",
+   "shares": "The order is about ₹1.14 crore a bus (calculated here). It may support sales for almost two years, but sales to a subsidiary cancel out in group accounts.",
+   "deal": "Evey must pay for the buses before 12 years of fees come in, so it may need loans or an outside investor.",
+   "tilt": "Mixed",
+   "check": [
+    "How Evey will fund the 700 buses.",
+    "Whether deliveries keep to the 20-month plan.",
+    "How the group reports sales made to its own subsidiary."
+   ],
+   "sources": [
+    [
+     "Tesla Newswire",
+     "https://teslanewswire.com/articles/olectra-greentech-supply-700-electric-buses-bmtc-evey-trans-800-crore-dec-2026"
+    ],
+    [
+     "Sahi",
+     "https://www.sahi.com/news/olectra-greentech-awarded-800-crore-contract-for-700-electric-buses-by-bmtc"
+    ]
+   ],
+   "q": "A company sells buses to its own subsidiary. How does that show in the group’s consolidated revenue?",
+   "a": "It is removed on consolidation. The group earns its revenue from the outside customer, here the city bus operator.",
+   "outcome": null
+  },
+  {
+   "id": "bom-cyber-controls",
+   "date": "2026-12-21",
+   "company": "Bank of Maharashtra",
+   "region": "India",
+   "sector": "Banks",
+   "type": "Cyber fraud",
+   "title": "A cyber fraud raised questions about controls at Bank of Maharashtra",
+   "fact": "The bank reported 1,113 unauthorised transfers worth ₹92.55 crore between 14 and 17 December. By 20 December, ₹90.06 crore was back in the accounts of the Maharashtra government and the cricket board BCCI.",
+   "move": "Down 5.69% to ₹88.65 at 1:50 PM on 21 December.",
+   "shares": "The bank expects no material effect. The fall may reflect worry about its controls more than the amount.",
+   "deal": "None directly. A buyer of any bank would now look harder at its technology and controls before pricing it.",
+   "tilt": "Cautious",
+   "check": [
+    "Who bears the cost of the money returned to customers.",
+    "The findings of the police inquiry.",
+    "Any penalty or order from the RBI."
+   ],
+   "sources": [
+    [
+     "Angel One",
+     "https://www.angelone.in/news/stocks/bank-of-maharashtra-share-price-falls-over-5-after-reporting-cyber-fraud-worth-92-55-crore"
+    ],
+    [
+     "IANS, via Telangana Today",
+     "https://telanganatoday.com/kvb-restores-mobile-banking-services"
+    ]
+   ],
+   "q": "A bank loses a small sum to fraud but its shares fall sharply. Why?",
+   "a": "Investors price the weakness it reveals: poor controls can bring more losses, penalties and lost customers.",
+   "outcome": null
+  },
+  {
+   "id": "sudarshan-open-buyback",
+   "date": "2026-12-24",
+   "company": "Sudarshan Chemical",
+   "region": "India",
+   "sector": "Chemicals",
+   "type": "Buyback",
+   "title": "Sudarshan’s shares fell even after it approved a buyback",
+   "fact": "It will spend up to ₹210 crore buying shares on the exchanges at no more than ₹1,250. It must use at least 75% of that amount.",
+   "move": "Fell as much as 3.34% to ₹1,128.90 on 24 December, from a close of ₹1,167.95.",
+   "shares": "The top price is 7% above the earlier close (calculated here), but it is a ceiling and not an offer. The buying may give some support over up to 66 working days.",
+   "deal": "Promoters will not sell, so their share of the company rises slightly as others leave.",
+   "tilt": "Mixed",
+   "check": [
+    "The start date and the pace of buying.",
+    "How much of the ₹210 crore is used.",
+    "Whether the terms change. Patanjali Foods halted its own buyback two days after approving it."
+   ],
+   "sources": [
+    [
+     "Business Today",
+     "https://www.businesstoday.in/markets/stocks/story/sudarshan-chemical-approves-rs210-crore-buyback-check-stock-reaction-575515-2026-12-24"
+    ],
+    [
+     "Angel One",
+     "https://www.angelone.in/news/stocks/patanjali-foods-limited-halts-rs-965-crore-share-buyback-to-revisit-terms"
+    ]
+   ],
+   "q": "How does an open-market buyback differ from a tender offer?",
+   "a": "In a tender offer holders can sell at one fixed price. In an open-market buyback the company buys gradually at market prices, up to a ceiling.",
+   "outcome": null
+  },
+  {
    "id": "yes-bank-smfg-stake",
    "date": "2026-12-25",
    "company": "Yes Bank",
@@ -2868,11 +3319,15 @@
     [
      "Business Standard",
      "https://www.business-standard.com/amp/companies/news/cholamandalam-investment-and-finance-launches-qip-to-raise-5-000-crore-126122101394_1.html"
+    ],
+    [
+     "Kalkine",
+     "https://www.kalkine.co.in/article/announcements/cholamandalam-investment-nsecholafin-how-was-its-rs-5000-crore-qip-structured"
     ]
    ],
    "q": "Why is raising equity less worrying for a growing lender than for many other companies?",
    "a": "A lender must hold capital against its loans, so new equity directly allows more lending.",
-   "outcome": null
+   "outcome": "26 December 2026: The first check is settled. Shares were sold at ₹1,730, 1.42% below the floor price, and the full ₹5,000 crore was raised. ICICI Prudential funds took 33.33% of the shares and SBI Funds 15.83%."
   },
   {
    "id": "maruti-fire",
@@ -3238,6 +3693,6 @@
    "https://www.bseindia.com/corporates/ann.html"
   ]
  ],
- "updated": "2026-12-26T07:14:13+05:30",
+ "updated": "2026-12-27T07:15:24+05:30",
  "archive": {}
 }

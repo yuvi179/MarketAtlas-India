@@ -1966,5 +1966,256 @@
   "srca": [],
   "srcb": [],
   "srcc": []
+ },
+ {
+  "q": "Cholamandalam",
+  "at": "2026-12-27T07:15:24+05:30",
+  "a": {
+   "found": true,
+   "name": "Cholamandalam Investment and Finance Company Limited",
+   "short": "Cholamandalam",
+   "ticker": "CHOLAFIN",
+   "exchange": "NSE",
+   "country": "India",
+   "sector": "Banks",
+   "about": "A lender in the Murugappa group, often called Chola. It lends mainly for vehicles, and against property and homes, and earns the gap between loan rates and its own borrowing cost.",
+   "currency": "₹",
+   "unit": "crore",
+   "quote": {
+    "price": "1,743",
+    "change": "+0.52%",
+    "date": "2026-12-24",
+    "url": "https://www.screener.in/company/CHOLAFIN/consolidated/"
+   },
+   "stats": [
+    {
+     "label": "Market value",
+     "value": "₹1.50 lakh crore",
+     "period": "24 Dec 2026",
+     "url": "https://www.screener.in/company/CHOLAFIN/consolidated/"
+    },
+    {
+     "label": "P/E",
+     "value": "24.0",
+     "period": "24 Dec 2026",
+     "url": "https://www.screener.in/company/CHOLAFIN/consolidated/"
+    },
+    {
+     "label": "Price to book",
+     "value": "4.3",
+     "period": "calculated from ₹403 book value",
+     "url": "https://www.screener.in/company/CHOLAFIN/consolidated/"
+    },
+    {
+     "label": "Return on equity",
+     "value": "19.4%",
+     "period": "FY26",
+     "url": "https://www.screener.in/company/CHOLAFIN/consolidated/"
+    },
+    {
+     "label": "Net interest margin",
+     "value": "7.9%",
+     "period": "Sep 2026 quarter",
+     "url": "https://bfsi.eletsonline.com/cholamandalam-q2-fy27-profit-41-percent-1630-crore-disbursements-47-percent-5000-crore-qip/"
+    },
+    {
+     "label": "Gross bad loans",
+     "value": "4.44%",
+     "period": "Sep 2026, RBI norms",
+     "url": "https://bfsi.eletsonline.com/cholamandalam-q2-fy27-profit-41-percent-1630-crore-disbursements-47-percent-5000-crore-qip/"
+    },
+    {
+     "label": "Capital adequacy",
+     "value": "20.62%",
+     "period": "Sep 2026, before the share sale",
+     "url": "https://bfsi.eletsonline.com/cholamandalam-q2-fy27-profit-41-percent-1630-crore-disbursements-47-percent-5000-crore-qip/"
+    },
+    {
+     "label": "52-week range",
+     "value": "₹1,299 to ₹1,952",
+     "period": "24 Dec 2026",
+     "url": "https://www.screener.in/company/CHOLAFIN/consolidated/"
+    }
+   ],
+   "years": [
+    {
+     "period": "FY22",
+     "revenue": 10148,
+     "profit": 2154,
+     "url": "https://www.screener.in/company/CHOLAFIN/consolidated/"
+    },
+    {
+     "period": "FY23",
+     "revenue": 12884,
+     "profit": 2665,
+     "url": "https://www.screener.in/company/CHOLAFIN/consolidated/"
+    },
+    {
+     "period": "FY24",
+     "revenue": 19163,
+     "profit": 3420,
+     "url": "https://www.screener.in/company/CHOLAFIN/consolidated/"
+    },
+    {
+     "period": "FY25",
+     "revenue": 25890,
+     "profit": 4263,
+     "url": "https://www.screener.in/company/CHOLAFIN/consolidated/"
+    },
+    {
+     "period": "FY26",
+     "revenue": 31120,
+     "profit": 5233,
+     "url": "https://www.screener.in/company/CHOLAFIN/consolidated/"
+    }
+   ],
+   "quarter": {
+    "period": "July to September 2026",
+    "revenue": "₹9,271 crore",
+    "revenueGrowth": "+23.8% from a year earlier",
+    "profit": "₹1,630 crore",
+    "profitGrowth": "+40.5% from a year earlier",
+    "url": "https://www.screener.in/company/CHOLAFIN/consolidated/"
+   },
+   "peers": []
+  },
+  "b": {
+   "name": "Cholamandalam Investment and Finance Company Limited",
+   "ticker": "CHOLAFIN",
+   "news": [
+    {
+     "date": "2026-12-26",
+     "title": "It raised ₹5,000 crore from institutions",
+     "text": "It sold ₹3,000 crore of shares at ₹1,730 each and ₹2,000 crore of convertible debentures paying 8.3%.",
+     "so": "New equity lets a lender make more loans, at the cost of about 2% more shares now and others when the debentures convert.",
+     "url": "https://www.kalkine.co.in/article/announcements/cholamandalam-investment-nsecholafin-how-was-its-rs-5000-crore-qip-structured"
+    },
+    {
+     "date": "2026-10-28",
+     "title": "Second-quarter profit rose 41% as lending jumped 47%",
+     "text": "It lent ₹35,872 crore in the quarter. Assets under management grew 25% to ₹2.68 lakh crore.",
+     "so": "Growth this fast uses up capital, which explains the share sale two months later.",
+     "url": "https://bfsi.eletsonline.com/cholamandalam-q2-fy27-profit-41-percent-1630-crore-disbursements-47-percent-5000-crore-qip/"
+    }
+   ],
+   "report": {
+    "year": "FY26",
+    "points": [
+     "Assets under management grew 21% to ₹2.43 lakh crore.",
+     "Vehicle loans were about 53% of business assets and loans against property 23% (calculated here).",
+     "Net profit for the company alone was ₹5,220 crore, up 23%."
+    ],
+    "watch": "Gross bad loans were 4.4% under RBI norms at the end of March 2026.",
+    "url": "https://files.cholamandalam.com/Annual_Report_FY_2025_26_6e549aa38c.pdf"
+   },
+   "deals": [],
+   "upcoming": [],
+   "risks": [
+    "Vehicle loans depend on transport demand and used-vehicle prices.",
+    "It borrows from markets and banks, so higher rates raise its costs.",
+    "Fast growth can hide bad loans until they age."
+   ],
+   "cards": [
+    {
+     "q": "Why did Cholamandalam raise ₹5,000 crore when its capital was already above the minimum?",
+     "a": "Its loans were growing about 25% a year. Extra capital keeps the ratio safe as the loan book grows."
+    },
+    {
+     "q": "What is the largest part of Cholamandalam’s lending?",
+     "a": "Vehicle finance, at about 53% of business assets in March 2026."
+    },
+    {
+     "q": "Why can Cholamandalam trade at 4.3 times book value?",
+     "a": "It earned a 19.4% return on equity in FY26 and is growing fast. Investors pay more than book value when returns exceed the cost of equity."
+    }
+   ]
+  },
+  "c": {
+   "name": "Cholamandalam Investment and Finance Company Limited",
+   "ticker": "CHOLAFIN",
+   "industry": "Indian non-bank lending",
+   "summary": "It is close in size to Tata Capital. Bajaj Finance is about 4.6 times larger by market value.",
+   "competitors": [
+    {
+     "name": "Bajaj Finance",
+     "listed": true,
+     "ticker": "BAJFINANCE",
+     "country": "India",
+     "overlap": "Consumer and small business loans",
+     "revenue": null,
+     "profit": null,
+     "value": "₹6.82 lakh crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/CHOLAFIN/consolidated/"
+    },
+    {
+     "name": "Shriram Finance",
+     "listed": true,
+     "ticker": "SHRIRAMFIN",
+     "country": "India",
+     "overlap": "Commercial vehicle loans",
+     "revenue": null,
+     "profit": null,
+     "value": "₹2.05 lakh crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/CHOLAFIN/consolidated/"
+    },
+    {
+     "name": "Tata Capital",
+     "listed": true,
+     "ticker": "TATACAP",
+     "country": "India",
+     "overlap": "Retail and business loans",
+     "revenue": null,
+     "profit": null,
+     "value": "₹1.43 lakh crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/CHOLAFIN/consolidated/"
+    },
+    {
+     "name": "Sundaram Finance",
+     "listed": true,
+     "ticker": "SUNDARMFIN",
+     "country": "India",
+     "overlap": "Vehicle loans",
+     "revenue": null,
+     "profit": null,
+     "value": "₹45,002 crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/CHOLAFIN/consolidated/"
+    },
+    {
+     "name": "HDB Financial Services",
+     "listed": true,
+     "ticker": "HDBFS",
+     "country": "India",
+     "overlap": "Retail and vehicle loans",
+     "revenue": null,
+     "profit": null,
+     "value": "₹41,182 crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/CHOLAFIN/consolidated/"
+    },
+    {
+     "name": "Mahindra Finance",
+     "listed": true,
+     "ticker": "M&MFIN",
+     "country": "India",
+     "overlap": "Rural and vehicle loans",
+     "revenue": null,
+     "profit": null,
+     "value": "₹35,492 crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/CHOLAFIN/consolidated/"
+    }
+   ],
+   "news": [],
+   "sectors": [
+    "Banks"
+   ]
+  },
+  "srca": [],
+  "srcb": [],
+  "srcc": []
  }
 ]

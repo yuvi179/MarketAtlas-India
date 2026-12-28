@@ -220,12 +220,12 @@
  ],
  "worldNote": "Closes for 24 December, when Germany was shut. On 25 December most markets were closed. Tokyo fell 0.6% and Shanghai 0.4%, AP reports.",
  "top": [
-  "gold-loans-dec",
-  "chola-qip-done",
-  "nifty-2026-loss",
-  "olectra-bmtc",
-  "ipo-week-dec28",
-  "g-hormuz-mines"
+  "amca-l1",
+  "yes-bank-board-dec30",
+  "axis-cyber",
+  "fpi-2026-outflow",
+  "ipo-2026-review",
+  "g-tanker-jubail"
  ],
  "calendar": [
   [
@@ -262,6 +262,15 @@
    [
     "Business Today",
     "https://www.businesstoday.in/markets/stocks/story/vedanta-aluminium-share-buyback-10-things-investors-should-know-575178-2026-12-23"
+   ]
+  ],
+  [
+   "2026-12-30",
+   "Yes Bank’s board considers raising equity",
+   "Look for the buyer, the issue price and any open offer.",
+   [
+    "Business Standard",
+    "https://www.business-standard.com/amp/companies/news/yes-bank-board-to-weigh-equity-fundraise-amid-reports-of-smbc-stake-hike-126122700650_1.html"
    ]
   ],
   [
@@ -374,6 +383,240 @@
   ]
  ],
  "news": [
+  {
+   "id": "amca-l1",
+   "date": "2026-12-25",
+   "region": "India",
+   "sector": "Defence",
+   "title": "Bharat Forge’s group was chosen to build India’s stealth fighter prototypes",
+   "text": "Its group with BEML and Data Patterns was the lowest bidder for the AMCA programme. The three will form a new company to receive the order, which has not been placed yet. Reports put the prototype programme at about ₹15,000 crore.",
+   "so": "It is the first time a private company leads an Indian fighter project. The selection covers prototypes only, and series production may go through a separate contest.",
+   "source": [
+    "NiftyTrader",
+    "https://www.niftytrader.in/markets/bharat-forge-amca-bid-beml-data-patterns/"
+   ]
+  },
+  {
+   "id": "yes-bank-board-dec30",
+   "date": "2026-12-27",
+   "region": "India",
+   "sector": "Banks",
+   "title": "Yes Bank’s board will consider raising equity on 30 December",
+   "text": "A Sunday filing says it may issue shares or equity-linked instruments. Reports say Japan’s SMBC wants to go from 24.99% to 51%, with a total investment of more than ¥1.3 trillion, or about $8bn.",
+   "so": "The filing confirms a fundraise is being considered, not who will buy. At $8bn it would be larger than Fairfax’s bid for IDBI Bank.",
+   "source": [
+    "Business Standard",
+    "https://www.business-standard.com/amp/companies/news/yes-bank-board-to-weigh-equity-fundraise-amid-reports-of-smbc-stake-hike-126122700650_1.html"
+   ]
+  },
+  {
+   "id": "axis-cyber",
+   "date": "2026-12-27",
+   "region": "India",
+   "sector": "Banks",
+   "title": "Axis Bank reported a cyber incident as attacks on lenders spread",
+   "text": "It said its first assessment found no impact on operations, and payments kept working. Saraswat Bank paused its digital services on 26 December as a precaution. Kotak Mahindra Bank and Punjab & Sind Bank also reported incidents this month.",
+   "so": "Several lenders hit in one month makes this a sector risk. Watch for RBI action and higher security spending.",
+   "source": [
+    "Business Standard",
+    "https://www.business-standard.com/companies/news/axis-bank-reports-cyber-incident-amid-spate-of-attacks-on-indian-lenders-126122700798_1.html"
+   ]
+  },
+  {
+   "id": "fpi-2026-outflow",
+   "date": "2026-12-27",
+   "region": "India",
+   "sector": "Markets",
+   "title": "Foreign investors have pulled ₹1.06 lakh crore from Indian shares in 2026",
+   "text": "The figure is net of a strong spell of buying late in the year. Analysts quoted in the report expect foreign investors to return in 2027.",
+   "so": "Steady foreign selling weighs on share prices and the rupee, and leaves the market relying more on domestic buyers.",
+   "source": [
+    "CNBC-TV18, via WellsTrack",
+    "https://wellstrack.com/news/article/190367/fpis-withdraw-1-06-lakh-crore-from-indian-stocks-in-2026-analysts-expect-return-"
+   ]
+  },
+  {
+   "id": "ipo-2026-review",
+   "date": "2026-12-28",
+   "region": "India",
+   "sector": "IPOs",
+   "title": "Main-board IPOs raised a record ₹1.85 lakh crore in 2026",
+   "text": "PRIME Database counts 128 companies to 21 December, against 103 and ₹1.76 lakh crore in 2025. Jio Platforms was the largest at about ₹30,200 crore. About one in three new listings traded below its issue price.",
+   "so": "A record total can hide weak results for buyers. Another 232 companies worth about ₹4.24 lakh crore were waiting to list in late November.",
+   "source": [
+    "The Siasat Daily",
+    "https://www.siasat.com/indias-ipo-in-2026-jio-nse-headline-acts-but-many-others-sink-3604665/"
+   ]
+  },
+  {
+   "id": "bsnl-land",
+   "date": "2026-12-27",
+   "region": "India",
+   "sector": "Telecom",
+   "title": "The government may sell a BSNL land parcel worth about ₹3,500 crore",
+   "text": "The plot is in Kolkata. An official said sales of BSNL assets could raise up to ₹5,000 crore this financial year, to help repay bonds backed by the government. More than ₹12,000 crore of them mature from 2030.",
+   "so": "Selling spare land lets the state cut debt without new taxes or borrowing. Large plots often take years to sell.",
+   "source": [
+    "Business Standard",
+    "https://www.business-standard.com/industry/news/govt-may-sell-3-500-crore-bsnl-land-parcel-eyes-wider-asset-monetisation-126122700605_1.html"
+   ]
+  },
+  {
+   "id": "cyient-dlm-cut",
+   "date": "2026-12-24",
+   "region": "India",
+   "sector": "Industrials",
+   "title": "Cyient DLM cut its growth and margin forecasts",
+   "text": "The electronics maker now expects revenue to grow 20–25% this financial year, not 25–30%, and an EBITDA margin of 7.5–8%, not 9–10%. It blames short supplies of raw materials.",
+   "so": "Fixed costs stay the same when volumes fall, so a small revenue miss cuts margins sharply. The news came after trading closed on 24 December.",
+   "source": [
+    "Upstox",
+    "https://upstox.com/news/market-news/stocks/cyient-dlm-cuts-fy-27-revenue-growth-guidance-to-20-25-lowers-ebitda-margin-estimate/article-205629/"
+   ]
+  },
+  {
+   "id": "cian-merger-power",
+   "date": "2026-12-25",
+   "region": "India",
+   "sector": "Energy",
+   "title": "CIAN Agro approved a six-company merger and a ₹3,842 crore power project",
+   "text": "Six group companies would merge into it. The board also cleared a 350 MW expansion of a thermal plant near Nagpur, with 75% of the cost funded by debt. Both need approvals.",
+   "so": "One of the six, Manas Agro, has almost four times CIAN’s assets. Mergers inside a group need a close look at the share swap ratio.",
+   "source": [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/cian-revives-six-unit-merger-announcement"
+   ]
+  },
+  {
+   "id": "stl-hyperscale",
+   "date": "2026-12-24",
+   "region": "India",
+   "sector": "Telecom",
+   "title": "Sterlite Technologies won $108m of orders from a large cloud company",
+   "text": "A subsidiary will supply optical connectivity products until June 2027. The customer was not named. The shares closed 2.83% higher at ₹575.90 on 24 December.",
+   "so": "Data centres need large amounts of fibre, so cable makers gain from spending on AI. Relying on a few big customers is the risk.",
+   "source": [
+    "Angel One",
+    "https://www.angelone.in/news/stocks/sterlite-technologies-subsidiary-receives-108-million-purchase-orders-from-hyperscale-partner"
+   ]
+  },
+  {
+   "id": "wework-amgen",
+   "date": "2026-12-26",
+   "region": "India",
+   "sector": "Real estate",
+   "title": "WeWork India signed a ₹464 crore office contract with Amgen",
+   "text": "The US drug maker takes 3.13 lakh sq ft in Hyderabad for 31 months. The first phase is due in February 2027.",
+   "so": "Global companies keep adding offices in India. The contract covers fit-out and management as well as space, so it is not a market rent.",
+   "source": [
+    "The Realty Today",
+    "https://therealtytoday.com/news/commercial/amgen-takes-313-lakh-sq-ft-from-wework-india-in-hyderabad-in-464-crore-deal"
+   ]
+  },
+  {
+   "id": "pg-compressors",
+   "date": "2026-12-26",
+   "region": "India",
+   "sector": "Industrials",
+   "title": "PG Electroplast began making compressors for fridges and air conditioners",
+   "text": "Its subsidiaries started production in Sri City, Andhra Pradesh, and Supa, Maharashtra. The company says this reduces dependence on imported compressors.",
+   "so": "The compressor is a key part of both appliances. Making it in-house can lift margins once the plants run near full capacity.",
+   "source": [
+    "Equity Bulls",
+    "https://equitybulls.com/news/381281/pg-electroplast-ltd-subsidiaries-commence-manufacturing"
+   ]
+  },
+  {
+   "id": "mundra-extension",
+   "date": "2026-12-25",
+   "region": "India",
+   "sector": "Energy",
+   "title": "Tata Power’s Mundra plant must keep running under a government order until May",
+   "text": "The power ministry extended its Section 11 directions from 31 December 2026 to 31 May 2027. The plant burns imported coal.",
+   "so": "The order keeps supply available into the summer peak. What Tata Power earns depends on the tariff allowed for costly imported coal.",
+   "source": [
+    "Angel One",
+    "https://www.angelone.in/news/stocks/tata-power-s-mundra-thermal-plant-gets-extension-of-section-11-directions-until-may-31-2027"
+   ]
+  },
+  {
+   "id": "auto-2026",
+   "date": "2026-12-25",
+   "region": "India",
+   "sector": "Auto",
+   "title": "India’s yearly vehicle sales are set to pass 3 crore for the first time",
+   "text": "Dealers’ body FADA expects 3.3 to 3.35 crore retail sales in 2026, up close to 15%. Electric car sales rose more than 87% in the first 11 months.",
+   "so": "Lower GST helped demand. Growth may slow in 2027, and Tata Motors’ car unit expects 6–8% for passenger vehicles.",
+   "source": [
+    "Millennium Post",
+    "https://www.millenniumpost.in/business/indian-auto-industry-set-to-end-2026-with-over-3-cr-retail-sales-688228"
+   ]
+  },
+  {
+   "id": "sebi-short-selling",
+   "date": "2026-12-23",
+   "region": "India",
+   "sector": "Markets",
+   "title": "SEBI’s chairman wants short selling to be easier and fully transparent",
+   "text": "SEBI is reviewing its rules on short selling and on lending shares. It is also working on market-making rules for corporate bonds.",
+   "so": "Short sellers add the view that a price is too high. Clearer rules can make prices more accurate, and falls faster.",
+   "source": [
+    "Business Standard",
+    "https://www.business-standard.com/amp/markets/news/short-selling-should-be-easier-and-fully-transparent-sebi-chief-pandey-126122300970_1.html"
+   ]
+  },
+  {
+   "id": "g-tanker-jubail",
+   "date": "2026-12-27",
+   "region": "Global",
+   "sector": "Energy",
+   "title": "A tanker was hit off Saudi Arabia, and Iran reported more mine strikes",
+   "text": "A UK maritime agency said a projectile struck the ship about 69 nautical miles from Jubail on 26 December and that the crew was safe. Iran said four tankers hit mines on 27 December, which was not independently confirmed.",
+   "so": "Brent settled at $90.80 on 24 December, before these reports. India imports most of its oil, so freight and insurance costs matter too.",
+   "source": [
+    "Global Oil Shock",
+    "https://globaloilshock.com/en/news/brent-crude-price-gulf-tanker-hit-jeddah-substation-27-december-2026/"
+   ]
+  },
+  {
+   "id": "g-ma-mergermarket",
+   "date": "2026-12-27",
+   "region": "Global",
+   "sector": "Deals",
+   "title": "A second count puts 2026 deal value at $5.61tn, up 9%",
+   "text": "Mergermarket data shows corporate deals at $4.07tn, while private equity buyouts fell 20% to $752bn. Technology led with a record $1.44tn.",
+   "so": "LSEG’s count was $5.1tn, up 16%. Data firms include different deals and dates, so always name the source of a deal total.",
+   "source": [
+    "Afreeque, citing Mergermarket",
+    "https://afreeque.com/en/news/global-mergers-and-acquisitions-climb-to-5-61-trillion"
+   ]
+  },
+  {
+   "id": "g-china-profits",
+   "date": "2026-12-27",
+   "region": "Global",
+   "sector": "Economy",
+   "title": "China’s industrial profit growth slowed to 4.9% in November",
+   "text": "Growth was 20.1% in October. Over 11 months profits rose 14.8%, led by a 103% jump in electronics on demand for AI. Carmakers’ profits fell 28.5%.",
+   "so": "Weak demand in China pushes its factories to sell more abroad, which can lower prices for Indian makers of steel, chemicals and electronics.",
+   "source": [
+    "Free Malaysia Today",
+    "https://www.freemalaysiatoday.com/category/business/2026/12/27/china-s-industrial-profit-growth-slows-to-3-month-low-in-november"
+   ]
+  },
+  {
+   "id": "g-huayou-andrada",
+   "date": "2026-12-24",
+   "region": "Global",
+   "sector": "Metals",
+   "title": "China’s Huayou may bid $322m for tin and lithium miner Andrada",
+   "text": "The possible cash offer is worth 9.28 pence a share, about 70% above the last price. Andrada is listed in London. Huayou must make a firm offer or walk away by 21 January 2027.",
+   "so": "Chinese battery groups keep buying mines to secure supply. Until a firm offer comes, the deal can still fall through.",
+   "source": [
+    "6ix, stock exchange statement",
+    "https://6ix.com/news/joint-statement-re-possible-offer"
+   ]
+  },
   {
    "id": "gold-loans-dec",
    "date": "2026-12-27",
@@ -1599,6 +1842,69 @@
  ],
  "deals": [
   {
+   "id": "kwality-gozero",
+   "buyer": "Kwality Wall’s (India)",
+   "target": "Go Zero (63.67%)",
+   "usd": 0.046,
+   "value": "₹429.75 crore",
+   "date": "2026-12-17",
+   "region": "India",
+   "sector": "FMCG",
+   "status": "Agreed",
+   "terms": "All cash, for a mix of new and existing shares, at ₹600 crore before the new money. It is expected to complete by March 2027. The other 36.33% is to be bought in April to June 2030, at a price not yet set.",
+   "why": "Go Zero sells healthier ice cream. Its revenue rose from ₹42 crore to ₹103 crore in 2025–26, and the founder will keep running it.",
+   "learn": "Two-stage purchase: the buyer takes control now and buys the rest later, so the founder still gains if the business grows.",
+   "q": "Kwality Wall’s values Go Zero at ₹600 crore before new money. What multiple of 2025–26 revenue is that?",
+   "a": "About 5.8 times, which is ₹600 crore divided by ₹103 crore. On the ₹200–220 crore expected for 2026–27 it is about 3 times.",
+   "source": [
+    "YourStory",
+    "https://yourstory.com/2026/12/kwality-walls-to-acquire-637-stake-in-go-zero-for-rs-430-cr-eyes-full-buyout"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "cian-group-merger",
+   "buyer": "CIAN Agro",
+   "target": "Six group companies, including Manas Agro",
+   "usd": null,
+   "value": "Share swap",
+   "date": "2026-12-25",
+   "region": "India",
+   "sector": "Energy",
+   "status": "Awaiting approvals",
+   "terms": "Manas Agro’s holders get 30 CIAN shares for every 100. Four of the six are already wholly owned, so no shares are issued for them. The stock exchanges and the company tribunal must approve.",
+   "why": "Brings the group’s businesses into one listed company. The promoters’ holding barely changes, from 67.25% to 67.04%.",
+   "learn": "Amalgamation: companies combine into one under a court-approved scheme, usually paid for in shares.",
+   "q": "Why does CIAN issue no shares for four of the six companies it absorbs?",
+   "a": "It already owns all of them. Issuing shares would mean issuing shares to itself.",
+   "source": [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/cian-revives-six-unit-merger-announcement"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "huayou-andrada",
+   "buyer": "Zhejiang Huayou Cobalt",
+   "target": "Andrada Mining",
+   "usd": 0.322,
+   "value": "$322m",
+   "date": "2026-12-24",
+   "region": "Europe",
+   "sector": "Metals",
+   "status": "Proposed",
+   "terms": "$0.1183 a share in cash, or about 9.28 pence. That is a 70.3% premium to the price on 23 December. A firm offer is due by 5 pm London time on 21 January 2027.",
+   "why": "Andrada mines tin and lithium, and Huayou makes battery materials.",
+   "learn": "Possible offer: under the UK Takeover Code a bidder can state its price before committing, but then has a deadline to commit or walk away.",
+   "q": "Huayou’s price is 9.28 pence and Andrada last traded at 5.45 pence. What is the premium?",
+   "a": "About 70%, which is 9.28 divided by 5.45, minus 1.",
+   "source": [
+    "6ix, stock exchange statement",
+    "https://6ix.com/news/joint-statement-re-possible-offer"
+   ],
+   "advisers": "Huayou: Peel Hunt. Andrada: Zeus Capital."
+  },
+  {
    "id": "lupin-medquimica",
    "buyer": "Biolab",
    "target": "MedQuímica (sold by Lupin)",
@@ -1650,14 +1956,14 @@
    "region": "India",
    "sector": "Banks",
    "status": "Reported",
-   "terms": "SMFG holds 24.99% and reportedly wants more than 51%. An open offer for 26% would cost about ₹16,079 crore at the current price. Nothing has been announced.",
+   "terms": "SMFG holds 24.99% and reportedly wants 51%, with a total investment of about $8bn including an open offer for 26%. Yes Bank’s board meets on 30 December to consider raising equity. No buyer has been confirmed.",
    "why": "SMFG plans to turn its Indian branches into a local subsidiary by March 2027 and then merge its Indian business with Yes Bank.",
    "learn": "In India, a buyer that crosses 25% of a listed company must offer to buy at least another 26% from the public.",
    "q": "SMFG already holds almost 25% of Yes Bank. Why does buying more trigger an open offer?",
    "a": "Crossing 25% of a listed Indian company requires an offer for at least another 26%, so small holders can also sell.",
    "source": [
-    "Business Today",
-    "https://www.businesstoday.in/latest/corporate/story/japans-smfg-wants-to-double-stake-in-yes-bank-to-over-51-percent-infuse-up-to-rs-40000-crore-report-575648-2026-12-25"
+    "Business Standard",
+    "https://www.business-standard.com/amp/companies/news/yes-bank-board-to-weigh-equity-fundraise-amid-reports-of-smbc-stake-hike-126122700650_1.html"
    ],
    "advisers": ""
   },
@@ -2854,6 +3160,70 @@
  ],
  "signals": [
   {
+   "id": "amca-bharat-forge",
+   "date": "2026-12-25",
+   "company": "Bharat Forge, BEML and Data Patterns",
+   "region": "India",
+   "sector": "Defence",
+   "type": "Large order",
+   "title": "The stealth fighter win is large, but the order is not signed",
+   "fact": "The Aeronautical Development Agency chose their group as lowest bidder for the AMCA prototypes. BEML’s chairman has given the ownership as 50% Bharat Forge, 30% BEML and 20% Data Patterns. Reports put the programme at about ₹15,000 crore over roughly seven years.",
+   "move": "None yet. The filing came on 25 December, when markets were closed. On 24 December Bharat Forge closed 2.78% lower at ₹1,840.90. Data Patterns had jumped up to 14% on 8 December on early reports.",
+   "shares": "Part of the news may already be in the prices. Data Patterns is the smallest of the three, so a 20% part may matter most to it. Spread over seven years, the effect on yearly profit may be modest.",
+   "deal": "The three must set up a joint company within about three months. It may need capital from each partner, and it could seek outside investors later.",
+   "tilt": "Supportive",
+   "check": [
+    "The signed purchase order, which reports expect by 31 March 2027.",
+    "How the work and profit are split between the partners.",
+    "Whether production goes to this group or to a new contest."
+   ],
+   "sources": [
+    [
+     "NiftyTrader",
+     "https://www.niftytrader.in/markets/bharat-forge-amca-bid-beml-data-patterns/"
+    ],
+    [
+     "The Defense Post",
+     "https://thedefensepost.com/2026/12/25/india-picks-bharat-forge-led-group-to-build-stealth-fighter-prototypes/"
+    ]
+   ],
+   "q": "A company is named L1 bidder. Is the order in its order book?",
+   "a": "No. L1 means lowest bidder. The order counts only once the contract or purchase order is signed.",
+   "outcome": null
+  },
+  {
+   "id": "cyient-dlm-guidance",
+   "date": "2026-12-24",
+   "company": "Cyient DLM",
+   "region": "India",
+   "sector": "Industrials",
+   "type": "Supply disruption",
+   "title": "Cyient DLM cut its forecasts after trading closed",
+   "fact": "It lowered its 2026–27 revenue growth forecast to 20–25% from 25–30%, and its EBITDA margin to 7.5–8% from 9–10%. It expects a recovery in January to March 2027. Its order book was about ₹2,813 crore.",
+   "move": "None yet. The filing came at 5:04 pm on 24 December. The shares had closed 3.28% lower at ₹931.20 that day, and were up 124% for the year.",
+   "shares": "A lower margin on slower growth may cut profit estimates by more than revenue estimates. After such a large rise, the price may leave little room for bad news.",
+   "deal": "No direct deal angle. A long shortage may push electronics makers to buy or partner with parts suppliers.",
+   "tilt": "Cautious",
+   "check": [
+    "The market’s reaction on 28 December.",
+    "October to December results, and whether the forecast holds.",
+    "Whether other electronics makers report the same shortage."
+   ],
+   "sources": [
+    [
+     "StockWatch",
+     "https://www.stockwatch.live/in/reports/cyient-dlm-cuts-fy27-guidance-growth-to-2025-margin-to-758-and-stakes-the-story-on-a-q4-recovery-fca5ca3f-5d3c-425e-9385-907c4fcfd27a"
+    ],
+    [
+     "Upstox",
+     "https://upstox.com/news/market-news/stocks/cyient-dlm-cuts-fy-27-revenue-growth-guidance-to-20-25-lowers-ebitda-margin-estimate/article-205629/"
+    ]
+   ],
+   "q": "Why can a small cut in revenue growth cause a large cut in margin?",
+   "a": "Fixed costs such as staff and plants do not fall with sales. They are spread over less revenue, so the margin drops. This is operating leverage.",
+   "outcome": null
+  },
+  {
    "id": "olectra-bmtc-order",
    "date": "2026-12-26",
    "company": "Olectra Greentech",
@@ -3693,6 +4063,6 @@
    "https://www.bseindia.com/corporates/ann.html"
   ]
  ],
- "updated": "2026-12-27T07:15:24+05:30",
+ "updated": "2026-12-28T07:15:22+05:30",
  "archive": {}
 }

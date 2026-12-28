@@ -2217,5 +2217,233 @@
   "srca": [],
   "srcb": [],
   "srcc": []
+ },
+ {
+  "q": "Bharat Forge",
+  "at": "2026-12-28T07:15:22+05:30",
+  "a": {
+   "found": true,
+   "name": "Bharat Forge Limited",
+   "short": "Bharat Forge",
+   "ticker": "BHARATFORG",
+   "exchange": "NSE",
+   "country": "India",
+   "sector": "Auto",
+   "about": "The main company of the Pune-based Kalyani group. It shapes hot metal into parts for trucks, cars, oil equipment and aircraft, and has a growing defence business that includes artillery guns.",
+   "currency": "₹",
+   "unit": "crore",
+   "quote": {
+    "price": "1,841",
+    "change": "−2.78%",
+    "date": "2026-12-24",
+    "url": "https://www.screener.in/company/BHARATFORG/consolidated/"
+   },
+   "stats": [
+    {
+     "label": "Market value",
+     "value": "₹89,959 crore",
+     "period": "24 Dec 2026",
+     "url": "https://www.screener.in/company/BHARATFORG/consolidated/"
+    },
+    {
+     "label": "P/E",
+     "value": "89.8",
+     "period": "24 Dec 2026",
+     "url": "https://www.screener.in/company/BHARATFORG/consolidated/"
+    },
+    {
+     "label": "Price to book",
+     "value": "7.8",
+     "period": "24 Dec 2026",
+     "url": "https://www.screener.in/company/BHARATFORG/consolidated/"
+    },
+    {
+     "label": "Return on equity",
+     "value": "12.0%",
+     "period": "FY26",
+     "url": "https://www.screener.in/company/BHARATFORG/consolidated/"
+    },
+    {
+     "label": "Consolidated EBITDA margin",
+     "value": "About 16%",
+     "period": "Sep 2026 quarter",
+     "url": "https://www.gurufocus.com/news/9177944/bharat-forge-ltd-bom500493-q2-2027-earnings-call-highlights-record-revenue-strong-defense-order-book-and-margin-expansion-plans"
+    },
+    {
+     "label": "Defence order book",
+     "value": "₹10,950 crore",
+     "period": "Sep 2026",
+     "url": "https://www.gurufocus.com/news/9177944/bharat-forge-ltd-bom500493-q2-2027-earnings-call-highlights-record-revenue-strong-defense-order-book-and-margin-expansion-plans"
+    },
+    {
+     "label": "Net debt to equity",
+     "value": "0.45",
+     "period": "Sep 2026",
+     "url": "https://www.gurufocus.com/news/9177944/bharat-forge-ltd-bom500493-q2-2027-earnings-call-highlights-record-revenue-strong-defense-order-book-and-margin-expansion-plans"
+    },
+    {
+     "label": "52-week range",
+     "value": "₹1,324 to ₹2,295",
+     "period": "24 Dec 2026",
+     "url": "https://www.screener.in/company/BHARATFORG/consolidated/"
+    }
+   ],
+   "years": [
+    {
+     "period": "FY22",
+     "revenue": 10461,
+     "profit": 1077,
+     "url": "https://www.screener.in/company/BHARATFORG/consolidated/"
+    },
+    {
+     "period": "FY23",
+     "revenue": 12910,
+     "profit": 508,
+     "url": "https://www.screener.in/company/BHARATFORG/consolidated/"
+    },
+    {
+     "period": "FY24",
+     "revenue": 15682,
+     "profit": 910,
+     "url": "https://www.screener.in/company/BHARATFORG/consolidated/"
+    },
+    {
+     "period": "FY25",
+     "revenue": 15123,
+     "profit": 913,
+     "url": "https://www.screener.in/company/BHARATFORG/consolidated/"
+    },
+    {
+     "period": "FY26",
+     "revenue": 16812,
+     "profit": 1089,
+     "url": "https://www.screener.in/company/BHARATFORG/consolidated/"
+    }
+   ],
+   "quarter": {
+    "period": "July to September 2026",
+    "revenue": "₹4,870 crore",
+    "revenueGrowth": "+20.8% from a year earlier",
+    "profit": "₹279 crore",
+    "profitGrowth": "−6.9% from a year earlier",
+    "url": "https://www.niftytrader.in/markets/bharat-forge-amca-bid-beml-data-patterns/"
+   },
+   "peers": []
+  },
+  "b": {
+   "name": "Bharat Forge Limited",
+   "ticker": "BHARATFORG",
+   "news": [
+    {
+     "date": "2026-12-25",
+     "title": "Its group was chosen to build stealth fighter prototypes",
+     "text": "Bharat Forge, BEML and Data Patterns were the lowest bidders for the AMCA programme. The purchase order is still awaited.",
+     "so": "It moves the company from making parts towards building whole aircraft, which is a much harder task.",
+     "url": "https://www.niftytrader.in/markets/bharat-forge-amca-bid-beml-data-patterns/"
+    },
+    {
+     "date": "2026-11-05",
+     "title": "Second-quarter sales rose 21% but profit fell",
+     "text": "Its Indian business grew about 30%. Europe earned a margin of about 3% and the US business made a small operating loss.",
+     "so": "The overseas plants hold back the group’s profit. A repair or sale of them would lift returns.",
+     "url": "https://www.gurufocus.com/news/9177944/bharat-forge-ltd-bom500493-q2-2027-earnings-call-highlights-record-revenue-strong-defense-order-book-and-margin-expansion-plans"
+    }
+   ],
+   "report": {
+    "year": "FY26",
+    "points": [
+     "Consolidated revenue grew 11% to ₹16,812 crore.",
+     "Truck part exports fell 34% to ₹1,324 crore as North American demand dropped.",
+     "New orders were ₹4,814 crore, and the defence order book ended the year at ₹10,961 crore."
+    ],
+    "watch": "The restructuring of its German steel business is due to finish by the end of 2027.",
+    "url": "https://www.bharatforge.com/assets/pdf/investors/Integrated-Annual-Report-2025-26.pdf"
+   },
+   "deals": [],
+   "upcoming": [],
+   "risks": [
+    "Truck demand in North America moves in sharp cycles.",
+    "Defence orders can slip. Revenue from its main artillery gun order has moved to April to June 2027.",
+    "The shares trade at about 90 times earnings, which leaves little room for delays."
+   ],
+   "cards": [
+    {
+     "q": "Why did Bharat Forge’s profit fall while its sales rose 21% in the September 2026 quarter?",
+     "a": "Growth came from India, but Europe earned only about 3% and the US business lost money at the operating level."
+    },
+    {
+     "q": "How large is Bharat Forge’s defence order book compared with yearly sales?",
+     "a": "₹10,950 crore against FY26 sales of ₹16,812 crore, so about 65% of a year’s sales."
+    },
+    {
+     "q": "What does Bharat Forge’s AMCA win still need?",
+     "a": "A new joint company with BEML and Data Patterns, and a signed purchase order."
+    }
+   ]
+  },
+  "c": {
+   "name": "Bharat Forge Limited",
+   "ticker": "BHARATFORG",
+   "industry": "Indian forging and defence manufacturing",
+   "summary": "It is the largest listed forging company in India by market value, about 2.7 times Sansera Engineering.",
+   "competitors": [
+    {
+     "name": "Sansera Engineering",
+     "listed": true,
+     "ticker": "SANSERA",
+     "country": "India",
+     "overlap": "Engine and aircraft parts",
+     "revenue": null,
+     "profit": null,
+     "value": "₹33,679 crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/BHARATFORG/consolidated/"
+    },
+    {
+     "name": "Happy Forgings",
+     "listed": true,
+     "ticker": "HAPPYFORGE",
+     "country": "India",
+     "overlap": "Forged truck and tractor parts",
+     "revenue": null,
+     "profit": null,
+     "value": "₹16,898 crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/BHARATFORG/consolidated/"
+    },
+    {
+     "name": "Ramkrishna Forgings",
+     "listed": true,
+     "ticker": "RKFORGE",
+     "country": "India",
+     "overlap": "Forged truck and rail parts",
+     "revenue": null,
+     "profit": null,
+     "value": "₹16,301 crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/BHARATFORG/consolidated/"
+    },
+    {
+     "name": "CIE Automotive India",
+     "listed": true,
+     "ticker": "CIEINDIA",
+     "country": "India",
+     "overlap": "Forged and cast car parts",
+     "revenue": null,
+     "profit": null,
+     "value": "₹14,552 crore",
+     "valueNote": "market value, 24 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/BHARATFORG/consolidated/"
+    }
+   ],
+   "news": [],
+   "sectors": [
+    "Auto",
+    "Defence"
+   ]
+  },
+  "srca": [],
+  "srcb": [],
+  "srcc": []
  }
 ]

@@ -14,10 +14,10 @@
    "currency": "₹",
    "unit": "crore",
    "quote": {
-    "price": "1,235",
-    "change": null,
-    "date": "2026-12-23",
-    "url": "https://www.screener.in/company/RELIANCE/consolidated/"
+    "price": "1,230",
+    "change": "+0.13%",
+    "date": "2026-12-28",
+    "url": "https://univest.in/blogs/stock-market-prediction-for-tomorrow-29-december-2026"
    },
    "stats": [
     {
@@ -235,10 +235,10 @@
    "currency": "₹",
    "unit": "crore",
    "quote": {
-    "price": "2,500",
-    "change": "−1.3%",
-    "date": "2026-12-23",
-    "url": "https://www.screener.in/company/TCS/consolidated/"
+    "price": "2,492",
+    "change": "+0.71%",
+    "date": "2026-12-28",
+    "url": "https://univest.in/blogs/stock-market-prediction-for-tomorrow-29-december-2026"
    },
    "stats": [
     {
@@ -480,10 +480,10 @@
    "currency": "₹",
    "unit": "crore",
    "quote": {
-    "price": "865",
-    "change": "−0.43%",
-    "date": "2026-12-22",
-    "url": "https://www.screener.in/company/HDFCBANK/consolidated/"
+    "price": "858",
+    "change": "−0.26%",
+    "date": "2026-12-28",
+    "url": "https://univest.in/blogs/stock-market-prediction-for-tomorrow-29-december-2026"
    },
    "stats": [
     {
@@ -724,10 +724,10 @@
    "currency": "₹",
    "unit": "crore",
    "quote": {
-    "price": "13,625",
-    "change": "−0.1%",
-    "date": "2026-12-22",
-    "url": "https://www.screener.in/company/MARUTI/consolidated"
+    "price": "13,150",
+    "change": "−0.61%",
+    "date": "2026-12-28",
+    "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-gains-110-points-sensex-rises-340-points-it-realty-and-banking-stocks-lead-rally-61245"
    },
    "stats": [
     {
@@ -930,10 +930,10 @@
    "currency": "₹",
    "unit": "crore",
    "quote": {
-    "price": "2,154",
-    "change": "+0.19%",
-    "date": "2026-12-23",
-    "url": "https://screener.in/company/SUNPHARMA/consolidated"
+    "price": "2,149",
+    "change": "+0.87%",
+    "date": "2026-12-28",
+    "url": "https://univest.in/blogs/stock-market-prediction-for-tomorrow-29-december-2026"
    },
    "stats": [
     {
@@ -1181,10 +1181,10 @@
    "currency": "₹",
    "unit": "crore",
    "quote": {
-    "price": "19.7",
-    "change": "+6.61%",
-    "date": "2026-12-24",
-    "url": "https://www.screener.in/company/YESBANK/consolidated/"
+    "price": "21.2",
+    "change": "+7.67%",
+    "date": "2026-12-28",
+    "url": "https://ticker.finology.in/discover/market-update/stock-market-today-28-december-2026"
    },
    "stats": [
     {
@@ -1725,10 +1725,10 @@
    "currency": "₹",
    "unit": "crore",
    "quote": {
-    "price": "1,330",
-    "change": "−1.15%",
-    "date": "2026-12-24",
-    "url": "https://www.screener.in/company/DRREDDY/consolidated/"
+    "price": "1,359",
+    "change": "+2.18%",
+    "date": "2026-12-28",
+    "url": "https://www.marketcalls.in/futures-and-options/post-market-report-28-december-2026.html"
    },
    "stats": [
     {
@@ -2439,6 +2439,252 @@
    "news": [],
    "sectors": [
     "Auto",
+    "Defence"
+   ]
+  },
+  "srca": [],
+  "srcb": [],
+  "srcc": []
+ },
+ {
+  "q": "Larsen & Toubro",
+  "at": "2026-12-29T07:16:30+05:30",
+  "a": {
+   "found": true,
+   "name": "Larsen & Toubro Limited",
+   "short": "L&T",
+   "ticker": "LT",
+   "exchange": "NSE",
+   "country": "India",
+   "sector": "Infrastructure",
+   "about": "India’s largest engineering and construction group. It builds roads, metros, power plants, and oil and gas facilities in India and the Middle East, makes defence equipment, and controls listed IT and finance companies.",
+   "currency": "₹",
+   "unit": "crore",
+   "quote": {
+    "price": "4,229",
+    "change": "+0.32% at midday",
+    "date": "2026-12-28",
+    "url": "https://www.screener.in/company/LT/consolidated/"
+   },
+   "stats": [
+    {
+     "label": "Market value",
+     "value": "₹5,81,820 crore",
+     "period": "28 Dec 2026",
+     "url": "https://www.screener.in/company/LT/consolidated/"
+    },
+    {
+     "label": "P/E",
+     "value": "30.8",
+     "period": "28 Dec 2026",
+     "url": "https://www.screener.in/company/LT/consolidated/"
+    },
+    {
+     "label": "Price to book",
+     "value": "5.1",
+     "period": "28 Dec 2026",
+     "url": "https://www.screener.in/company/LT/consolidated/"
+    },
+    {
+     "label": "Return on equity",
+     "value": "15.9%",
+     "period": "FY26",
+     "url": "https://www.screener.in/company/LT/consolidated/"
+    },
+    {
+     "label": "EBITDA margin",
+     "value": "8.6%",
+     "period": "Sep 2026 quarter",
+     "url": "https://upstox.com/news/market-news/earnings/l-and-t-q2-fy-27-results-net-profit-surges-33-to-5-202-crore-yo-y-order-intake-increases-28/article-202484/"
+    },
+    {
+     "label": "Order book",
+     "value": "₹8,53,514 crore",
+     "period": "Sep 2026",
+     "url": "https://upstox.com/news/market-news/earnings/l-and-t-q2-fy-27-results-net-profit-surges-33-to-5-202-crore-yo-y-order-intake-increases-28/article-202484/"
+    },
+    {
+     "label": "Orders from abroad",
+     "value": "54% of the order book",
+     "period": "Sep 2026",
+     "url": "https://upstox.com/news/market-news/earnings/l-and-t-q2-fy-27-results-net-profit-surges-33-to-5-202-crore-yo-y-order-intake-increases-28/article-202484/"
+    },
+    {
+     "label": "52-week range",
+     "value": "₹3,288 to ₹4,440",
+     "period": "28 Dec 2026",
+     "url": "https://www.screener.in/company/LT/consolidated/"
+    }
+   ],
+   "years": [
+    {
+     "period": "FY22",
+     "revenue": 156521,
+     "profit": 10419,
+     "url": "https://www.screener.in/company/LT/consolidated/"
+    },
+    {
+     "period": "FY23",
+     "revenue": 183341,
+     "profit": 12531,
+     "url": "https://www.screener.in/company/LT/consolidated/"
+    },
+    {
+     "period": "FY24",
+     "revenue": 221113,
+     "profit": 15547,
+     "url": "https://www.screener.in/company/LT/consolidated/"
+    },
+    {
+     "period": "FY25",
+     "revenue": 255734,
+     "profit": 17673,
+     "url": "https://www.screener.in/company/LT/consolidated/"
+    },
+    {
+     "period": "FY26",
+     "revenue": 285874,
+     "profit": 18954,
+     "url": "https://www.screener.in/company/LT/consolidated/"
+    }
+   ],
+   "quarter": {
+    "period": "July to September 2026",
+    "revenue": "₹78,750 crore",
+    "revenueGrowth": "+16% from a year earlier",
+    "profit": "₹5,202 crore, after the share of minority holders",
+    "profitGrowth": "+33% from a year earlier",
+    "url": "https://upstox.com/news/market-news/earnings/l-and-t-q2-fy-27-results-net-profit-surges-33-to-5-202-crore-yo-y-order-intake-increases-28/article-202484/"
+   },
+   "peers": []
+  },
+  "b": {
+   "name": "Larsen & Toubro Limited",
+   "ticker": "LT",
+   "news": [
+    {
+     "date": "2026-12-28",
+     "title": "It launched LTN Compute, an AI computing business",
+     "text": "Nvidia is a founding investor. A Chennai site with more than 10,000 Nvidia chips is due to start in January 2027.",
+     "so": "It moves L&T from building data centres to owning and renting out computing power, which needs more capital.",
+     "url": "https://www.theweek.in/news/biz-tech/2026/12/28/nvidia-larsen-toubro-gigawatt-ai-factory-india.html"
+    },
+    {
+     "date": "2026-12-22",
+     "title": "It plans to buy out its Mitsubishi power partners",
+     "text": "It would pay ₹662 crore for the 49% it does not own in two power equipment ventures, by 31 March 2027.",
+     "so": "L&T already includes their sales in its accounts. It would keep all of the profit instead of 51%.",
+     "url": "https://equitymaster.com/indian-share-markets/12/23/2026/Sensex-Today-Trades-Lower--Nifty-Below-25450--Tech-Mahindra--Asian-Paints-Top-Losers"
+    },
+    {
+     "date": "2026-10-27",
+     "title": "Second-quarter profit rose 33% on record orders",
+     "text": "It won ₹1,47,665 crore of orders, up 28%. EBITDA rose only 1%, and the margin fell to 8.6% from 10%.",
+     "so": "Profit grew mainly because finance costs fell. The core business earned less on each rupee of sales.",
+     "url": "https://www.kotakneo.com/news/stocks/lt-q2-fy-27-results-share-price-in-focus/"
+    }
+   ],
+   "report": {
+    "year": "FY26",
+    "points": [
+     "Orders won rose 22% to a record ₹4,35,590 crore, with 58% from abroad.",
+     "The order book grew 28% to ₹7,40,327 crore, about 2.6 years of revenue.",
+     "Revenue rose 12% to ₹2,85,874 crore. Profit after the share of minority holders rose 7% to ₹16,084 crore, held back by a one-time charge from the new labour codes.",
+     "It agreed in April 2026 to sell its whole stake in the Hyderabad metro to a Telangana state company."
+    ],
+    "watch": "Whether margins recover as large hydrocarbon orders move past their early stages.",
+    "url": "https://investors.larsentoubro.com/pdf/2026/Overall%20Financial%20Review%202025-26.pdf"
+   },
+   "deals": [],
+   "upcoming": [],
+   "risks": [
+    "More than half of the order book is outside India, and conflict in the Middle East can delay work or raise costs.",
+    "Large fixed-price contracts lose money if material or labour costs rise.",
+    "AI computing needs heavy spending on chips that lose value quickly."
+   ],
+   "cards": [
+    {
+     "q": "L&T’s order book was ₹7,40,327 crore against FY26 revenue of ₹2,85,874 crore. What is the cover?",
+     "a": "About 2.6 years of revenue. Some of that revenue comes from IT and finance, which have no such order book, so it is a rough guide."
+    },
+    {
+     "q": "L&T’s September 2026 quarter profit rose 33% while EBITDA rose 1%. How?",
+     "a": "Finance costs fell 38%, so more of the operating profit reached shareholders."
+    },
+    {
+     "q": "Why do two profit figures appear for L&T?",
+     "a": "It owns only part of some subsidiaries, such as its IT and finance companies. Total profit includes the part that belongs to their other holders."
+    }
+   ]
+  },
+  "c": {
+   "name": "Larsen & Toubro Limited",
+   "ticker": "LT",
+   "industry": "Indian engineering and construction",
+   "summary": "No listed Indian rival is close in size. Its market value is more than 20 times that of the next builder in this list.",
+   "competitors": [
+    {
+     "name": "Kalpataru Projects International",
+     "listed": true,
+     "ticker": "KPIL",
+     "country": "India",
+     "overlap": "Power lines, buildings and water projects",
+     "revenue": null,
+     "profit": null,
+     "value": "₹22,225 crore",
+     "valueNote": "market value, 28 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/LT/consolidated/"
+    },
+    {
+     "name": "KEC International",
+     "listed": true,
+     "ticker": "KEC",
+     "country": "India",
+     "overlap": "Power lines and rail",
+     "revenue": null,
+     "profit": null,
+     "value": "₹8,341 crore",
+     "valueNote": "market value, 28 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/LT/consolidated/"
+    },
+    {
+     "name": "NCC",
+     "listed": true,
+     "ticker": "NCC",
+     "country": "India",
+     "overlap": "Buildings, roads and water",
+     "revenue": null,
+     "profit": null,
+     "value": "₹7,126 crore",
+     "valueNote": "market value, 28 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/LT/consolidated/"
+    },
+    {
+     "name": "Afcons Infrastructure",
+     "listed": true,
+     "ticker": "AFCONS",
+     "country": "India",
+     "overlap": "Marine works, tunnels and bridges",
+     "revenue": null,
+     "profit": null,
+     "value": "₹6,769 crore",
+     "valueNote": "market value, 28 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/LT/consolidated/"
+    },
+    {
+     "name": "Tata Projects",
+     "listed": false,
+     "ticker": null,
+     "country": "India",
+     "overlap": "Industrial plants, metros and power projects",
+     "revenue": null,
+     "profit": null,
+     "value": null
+    }
+   ],
+   "news": [],
+   "sectors": [
+    "Infrastructure",
     "Defence"
    ]
   },

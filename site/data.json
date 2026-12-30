@@ -1,42 +1,42 @@
 {
- "edition": "2026-12-28",
- "headline": "Indian shares rose 0.4%, but the rupee had its worst day since July",
+ "edition": "2026-12-29",
+ "headline": "The Nifty fell 0.5% to a one-month low, even as foreign investors bought",
  "figures": [
   {
    "name": "Nifty 50",
-   "value": "25,390.65",
-   "move": "+0.44%",
+   "value": "25,274.85",
+   "move": "−0.46%",
    "source": [
-    "DSIJ",
-    "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-gains-110-points-sensex-rises-340-points-it-realty-and-banking-stocks-lead-rally-61245"
+    "HDFC Sky",
+    "https://hdfcsky.com/news/market-close-report-today-december-29-2026-sensex-nifty-end-lower-as-oil-expiry-day-weigh"
    ]
   },
   {
    "name": "Sensex",
-   "value": "82,519.08",
-   "move": "+0.41%",
+   "value": "82,181.98",
+   "move": "−0.41%",
    "source": [
-    "Finology",
-    "https://ticker.finology.in/discover/market-update/stock-market-today-28-december-2026"
+    "HDFC Sky",
+    "https://hdfcsky.com/news/market-close-report-today-december-29-2026-sensex-nifty-end-lower-as-oil-expiry-day-weigh"
    ]
   },
   {
    "name": "Rupees per dollar",
-   "value": "93.495",
-   "move": "from 92.93",
+   "value": "93.57",
+   "move": "from 93.50",
    "source": [
-    "Finology",
-    "https://ticker.finology.in/discover/market-update/stock-market-today-28-december-2026"
+    "HDFC Sky",
+    "https://hdfcsky.com/news/market-close-report-today-december-29-2026-sensex-nifty-end-lower-as-oil-expiry-day-weigh"
    ]
   },
   {
    "name": "Brent crude",
-   "value": "$90.15",
-   "move": "−0.7%",
-   "note": "28 December settlement",
+   "value": "$89.37",
+   "move": "−0.87%",
+   "note": "29 December settlement",
    "source": [
-    "Rigzone",
-    "https://www.rigzone.com/news/wire/crude_falls_as_stronger_dollar_limits_gains-28-dec-2026-185416-article/"
+    "The Circuitry",
+    "https://thecircuitry.to/article/brent-settles-at-8937-and-wti-at-7893-as-hormuz-attacks-fail-to-lift-oil-my983o9t"
    ]
   },
   {
@@ -62,191 +62,192 @@
   "title": "One-day move by Nifty sector index",
   "rows": [
    [
-    "IT",
-    0.92
-   ],
-   [
-    "Realty",
-    0.91
-   ],
-   [
-    "Bank",
-    0.66
-   ],
-   [
-    "Energy",
-    0.42
-   ],
-   [
-    "Financial Services",
-    0.4
-   ],
-   [
-    "PSU Bank",
-    0.37
-   ],
-   [
-    "FMCG",
-    0.29
+    "Pharma",
+    0.54
    ],
    [
     "Auto",
-    0.22
+    -0.1
    ],
    [
-    "Pharma",
-    0.17
+    "FMCG",
+    -0.35
+   ],
+   [
+    "IT",
+    -0.37
+   ],
+   [
+    "Financial Services",
+    -0.41
+   ],
+   [
+    "Energy",
+    -0.41
    ],
    [
     "Metal",
-    -0.22
+    -0.63
+   ],
+   [
+    "Realty",
+    -0.86
+   ],
+   [
+    "Bank",
+    -0.86
    ],
    [
     "Media",
-    -1.37
+    -1.12
+   ],
+   [
+    "PSU Bank",
+    -1.49
    ]
   ],
   "source": [
-   "Finology",
-   "https://ticker.finology.in/discover/market-update/stock-market-today-28-december-2026"
+   "Marketcalls",
+   "https://www.marketcalls.in/futures-and-options/post-market-report-29-december-2026.html"
   ]
  },
- "flows": "On Monday, foreign investors bought ₹1,298 crore of Indian shares after heavy selling last week. Domestic institutions sold ₹442 crore (provisional).",
+ "flows": "On Tuesday, foreign investors bought ₹4,731 crore of Indian shares, their second day of buying in a row. Domestic institutions sold ₹2,094 crore (provisional).",
  "flowsSource": [
-  "Wellstrack",
-  "https://wellstrack.com/news/article/191069/after-13-805-crore-of-selling-last-week-fiis-net-buy-1-298-crore"
+  "CNBC-TV18, via TradingView",
+  "https://www.tradingview.com/news/cnbctv:10149c420094b:0/"
  ],
  "world": [
   [
-   "DAX",
-   "Germany",
-   0.52,
-   "26,442.09",
+   "Kospi",
+   "South Korea",
+   1.93,
+   "5,238.44",
    [
-    "El Fondo",
-    "https://www.el-fondo.com/en/news/european-stock-indexes-finish-higher-in-light-trading"
-   ]
-  ],
-  [
-   "Nifty 50",
-   "India",
-   0.44,
-   "25,390.65",
-   [
-    "DSIJ",
-    "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-gains-110-points-sensex-rises-340-points-it-realty-and-banking-stocks-lead-rally-61245"
-   ]
-  ],
-  [
-   "Sensex",
-   "India",
-   0.41,
-   "82,519.08",
-   [
-    "Finology",
-    "https://ticker.finology.in/discover/market-update/stock-market-today-28-december-2026"
-   ]
-  ],
-  [
-   "CAC 40",
-   "France",
-   0.23,
-   "8,401.16",
-   [
-    "El Fondo",
-    "https://www.el-fondo.com/en/news/european-stock-indexes-finish-higher-in-light-trading"
-   ]
-  ],
-  [
-   "Dow",
-   "US",
-   -0.11,
-   "50,481.92",
-   [
-    "AP, via Yahoo Finance",
-    "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
-   ]
-  ],
-  [
-   "Shanghai",
-   "China",
-   -0.11,
-   "3,553.67",
-   [
-    "The Edge",
-    "https://edgeconsultancykw.com/asia-market-wrap-28-december-2026/"
-   ]
-  ],
-  [
-   "S&P 500",
-   "US",
-   -0.16,
-   "7,418.97",
-   [
-    "AP, via Yahoo Finance",
-    "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
-   ]
-  ],
-  [
-   "Nasdaq",
-   "US",
-   -0.38,
-   "25,090.63",
-   [
-    "AP, via Yahoo Finance",
-    "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
+    "VuFine",
+    "https://vufine.com/stock-market-today-december-29-2026/"
    ]
   ],
   [
    "Nikkei 225",
    "Japan",
-   -0.49,
-   "59,947.27",
+   1.35,
+   "60,755.81",
    [
-    "The Edge",
-    "https://edgeconsultancykw.com/asia-market-wrap-28-december-2026/"
+    "Armenpress",
+    "https://armenpress.am/en/article/1269563"
    ]
   ],
   [
    "Hang Seng",
    "Hong Kong",
-   -1.38,
-   "22,383.55",
+   0.5,
+   "22,496.09",
    [
-    "The Edge",
-    "https://edgeconsultancykw.com/asia-market-wrap-28-december-2026/"
+    "Armenpress",
+    "https://armenpress.am/en/article/1269563"
    ]
   ],
   [
-   "Kospi",
-   "South Korea",
-   -2.05,
-   "5,139.09",
+   "Shanghai",
+   "China",
+   0.25,
+   "3,562.50",
    [
-    "The Edge",
-    "https://edgeconsultancykw.com/asia-market-wrap-28-december-2026/"
+    "Armenpress",
+    "https://armenpress.am/en/article/1269563"
+   ]
+  ],
+  [
+   "DAX",
+   "Germany",
+   0.15,
+   "26,493",
+   [
+    "Yahoo Finance",
+    "https://finance.yahoo.com/markets/world-indices/articles/european-shares-finish-mixed-little-190337359.html"
+   ]
+  ],
+  [
+   "FTSE 100",
+   "UK",
+   0.07,
+   "10,945.47",
+   [
+    "Yahoo Finance",
+    "https://finance.yahoo.com/markets/world-indices/articles/european-shares-finish-mixed-little-190337359.html"
+   ]
+  ],
+  [
+   "Dow",
+   "US",
+   -0.05,
+   "50,455.94",
+   [
+    "AP, via Yahoo Finance",
+    "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+   ]
+  ],
+  [
+   "CAC 40",
+   "France",
+   -0.06,
+   "8,396.09",
+   [
+    "Yahoo Finance",
+    "https://finance.yahoo.com/markets/world-indices/articles/european-shares-finish-mixed-little-190337359.html"
+   ]
+  ],
+  [
+   "S&P 500",
+   "US",
+   -0.34,
+   "7,393.40",
+   [
+    "AP, via Yahoo Finance",
+    "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+   ]
+  ],
+  [
+   "Sensex",
+   "India",
+   -0.41,
+   "82,181.98",
+   [
+    "HDFC Sky",
+    "https://hdfcsky.com/news/market-close-report-today-december-29-2026-sensex-nifty-end-lower-as-oil-expiry-day-weigh"
+   ]
+  ],
+  [
+   "Nifty 50",
+   "India",
+   -0.46,
+   "25,274.85",
+   [
+    "HDFC Sky",
+    "https://hdfcsky.com/news/market-close-report-today-december-29-2026-sensex-nifty-end-lower-as-oil-expiry-day-weigh"
+   ]
+  ],
+  [
+   "Nasdaq",
+   "US",
+   -0.61,
+   "24,936.33",
+   [
+    "AP, via Yahoo Finance",
+    "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
    ]
   ]
  ],
- "worldNote": "Closes for 28 December. The German and French figures are preliminary. London was closed for a holiday.",
+ "worldNote": "Closes for 29 December.",
  "top": [
   "smfg-confirms",
-  "rupee-dec28",
-  "iip-nov",
-  "lt-ltn-nvidia",
-  "bank-liquidity",
-  "g-cuba-strike"
+  "fii-dec29",
+  "rbi-trend-2026",
+  "solar-export-order",
+  "cyber-384",
+  "g-brent-dec29"
  ],
  "calendar": [
-  [
-   "2026-12-29",
-   "Record date for the Vedanta Aluminium buyback",
-   "Only holders on this date can tender shares at ₹425.",
-   [
-    "Business Today",
-    "https://www.businesstoday.in/markets/stocks/story/vedanta-aluminium-share-buyback-10-things-investors-should-know-575178-2026-12-23"
-   ]
-  ],
   [
    "2026-12-30",
    "Yes Bank’s board considers raising equity",
@@ -268,10 +269,10 @@
   [
    "2026-12-30",
    "Three main-board IPOs close",
-   "Oswal Cables, Transline Technologies and Shriram Food Industry. Institutions often bid on the last day.",
+   "Oswal Cables, Transline Technologies and Shriram Food Industry. All three were fully subscribed by the second day.",
    [
-    "Finology",
-    "https://ticker.finology.in/discover/market-update/stock-market-today-28-december-2026"
+    "HDFC Sky",
+    "https://hdfcsky.com/news/oswal-cables-ipo-subscription-status-day-2-issue-subscribed-1-40-times"
    ]
   ],
   [
@@ -293,15 +294,6 @@
    ]
   ],
   [
-   "2026-12-31",
-   "SpiceJet’s flight suspension is due to end",
-   "Watch for new investment or a longer suspension.",
-   [
-    "Business Today",
-    "https://www.businesstoday.in/latest/corporate/story/cash-strapped-spicejet-loses-airport-offices-while-flight-suspension-runs-till-december-31-575652-2026-12-25"
-   ]
-  ],
-  [
    "2027-01-01",
    "Record date for IRCTC’s interim dividend",
    "₹6 a share.",
@@ -312,11 +304,11 @@
   ],
   [
    "2027-01-04",
-   "Oswal Cables and Shriram Food Industry expected to list",
-   "The dates may change.",
+   "Three main-board IPOs expected to list",
+   "Oswal Cables, Shriram Food Industry and Transline Technologies. The dates may change.",
    [
-    "ETV Bharat",
-    "https://www.etvbharat.com/en/business/ipo-alert-oswal-cables-shriram-food-industry-ipo-transline-technologies-ipo-open-for-subscription-all-details-enn26122803785"
+    "HDFC Sky",
+    "https://hdfcsky.com/news/transline-technologies-ipo-subscription-status-day-2-issue-subscribed-3-30-times"
    ]
   ],
   [
@@ -326,6 +318,15 @@
    [
     "Business Today",
     "https://www.businesstoday.in/latest/corporate/story/bombay-hc-to-hear-tata-trusts-pleas-on-jan-11-in-chandrasekaran-reappointment-row-575671-2026-12-25"
+   ]
+  ],
+  [
+   "2027-01-12",
+   "TCS third-quarter results",
+   "Its board meets to approve the October to December numbers.",
+   [
+    "Marketcalls",
+    "https://www.marketcalls.in/futures-and-options/post-market-report-29-december-2026.html"
    ]
   ],
   [
@@ -365,6 +366,15 @@
    ]
   ],
   [
+   "2027-01-21",
+   "SpiceJet’s longer flight suspension is due to end",
+   "Watch for a signed investment before then.",
+   [
+    "Oneindia",
+    "https://www.oneindia.com/india/spicejet-extends-scheduled-flight-suspension-till-january-21-2027-amid-financial-crisis-8303581.html"
+   ]
+  ],
+  [
    "2027-01-22",
    "Intesa’s offer for Monte dei Paschi closes",
    "Watch whether acceptances approach 90%.",
@@ -392,6 +402,15 @@
    ]
   ],
   [
+   "2027-01-29",
+   "JSW Steel’s third-quarter results",
+   "Its board meets to approve them.",
+   [
+    "Marketcalls",
+    "https://www.marketcalls.in/futures-and-options/post-market-report-29-december-2026.html"
+   ]
+  ],
+  [
    "2027-02-05",
    "Reserve Bank of India decision",
    "The meeting starts on 3 February. The repo rate is 6% after December’s rise.",
@@ -402,6 +421,357 @@
   ]
  ],
  "news": [
+  {
+   "id": "fii-dec29",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "Markets",
+   "title": "Foreign investors bought ₹4,731 crore of shares on a day the market fell",
+   "text": "It was their second day of net buying, after selling ₹13,804.80 crore in the shorter week before. Domestic institutions sold ₹2,094 crore. The figures are provisional.",
+   "so": "Two days of buying do not make a trend, and the day was also the monthly expiry of futures and options, which can swell trading.",
+   "source": [
+    "CNBC-TV18, via TradingView",
+    "https://www.tradingview.com/news/cnbctv:10149c420094b:0/"
+   ]
+  },
+  {
+   "id": "rbi-trend-2026",
+   "date": "2026-12-28",
+   "region": "India",
+   "sector": "Banks",
+   "title": "Bad loans at Indian banks fell to 1.5%, the lowest in decades",
+   "text": "The RBI’s yearly banking report puts gross bad loans at 1.5% of lending in September 2026, down from 1.7% in March. Bank profit grew 7.8% to ₹4.32 lakh crore in 2025–26, about half the pace of the year before.",
+   "so": "Banks look sound, but profit growth is slowing. The ratio is also helped by write-offs of about ₹1.44 lakh crore in the year.",
+   "source": [
+    "The Indian Wire",
+    "https://www.theindianwire.com/business/rbi-trend-progress-report-2025-26-bank-gross-npa-1-5-percent-357193/"
+   ]
+  },
+  {
+   "id": "cyber-384",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "Banks",
+   "title": "Cyber losses at lenders reached ₹419 crore in 2026, and Bandhan Bank reported an incident",
+   "text": "The government told Parliament of 384 incidents at RBI-regulated firms up to 21 December, against 181 in all of 2025. Bandhan Bank said its services were running normally and that a full check was under way.",
+   "so": "Losses are more than five times last year’s ₹76 crore. Lenders may have to spend more on security, and regulators may tighten the rules.",
+   "source": [
+    "Business Standard",
+    "https://www.business-standard.com/companies/news/bandhan-bank-latest-to-report-cyber-incident-as-attacks-on-lenders-mount-126122900919_1.html"
+   ]
+  },
+  {
+   "id": "solar-export-order",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "Defence",
+   "title": "Solar Industries won ₹3,400 crore of defence export orders",
+   "text": "The orders cover five years. The company did not name the customers, countries or products. The shares closed 1.02% higher at ₹19,880.",
+   "so": "Spread evenly, it is about ₹680 crore a year, or 7% of 2025–26 revenue. It adds to an order book of ₹20,178 crore at the end of September.",
+   "source": [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/solar-industries-defence-export-orders"
+   ]
+  },
+  {
+   "id": "mkt-dec29",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "Markets",
+   "title": "Banks and defence shares pulled the Sensex down 337 points",
+   "text": "It closed at 82,181.98 after falling nearly 700 points during the day. State-run banks fell 1.49% and defence shares 1.95%. Pharma rose 0.54%.",
+   "so": "New attacks on ships near the Strait of Hormuz revived worries about India’s oil bill. The Nifty is down about 3.3% in 2026.",
+   "source": [
+    "HDFC Sky",
+    "https://hdfcsky.com/news/market-close-report-today-december-29-2026-sensex-nifty-end-lower-as-oil-expiry-day-weigh"
+   ]
+  },
+  {
+   "id": "waaree-glass",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "Energy",
+   "title": "Waaree dropped a ₹3,900 crore solar glass plant for a small stake in a joint venture",
+   "text": "It will own 26% of a smaller plant built with Vishakha Renewables, and may put in up to ₹155 crore. The deal gives it access to glass for about 8 GW of panels a year.",
+   "so": "It secures a key material with far less capital, but gives up control. The change came nine months after the board approved the larger plant.",
+   "source": [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/waaree-energies-solar-glass-jv-announcement"
+   ]
+  },
+  {
+   "id": "pw-smartschool",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "Startups",
+   "title": "PhysicsWallah will buy up to 65.85% of classroom technology firm SmartSchool",
+   "text": "It pays up to ₹43.72 crore for the first 25.85%. The other 40% follows in five yearly steps to 2031–32, priced at 10 to 14 times profit.",
+   "so": "It is the company’s third education purchase announced in December. Paying in steps ties the price to how well the business does.",
+   "source": [
+    "Inc42",
+    "https://inc42.com/buzz/physicswallah-to-acquire-majority-stake-in-smartschool/"
+   ]
+  },
+  {
+   "id": "jio-allianz-licence",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "Banks",
+   "title": "Jio Financial and Allianz got a licence to sell general insurance",
+   "text": "The regulator registered their equally owned company on 29 December. India now has 30 general insurers.",
+   "so": "Jio can offer cover to its large customer base. Insurance takes years to turn a profit, so the early effect on earnings may be small.",
+   "source": [
+    "Sahi",
+    "https://www.sahi.com/news/jio-financial-jv-receives-irdai-registration-for-general-insurance-business"
+   ]
+  },
+  {
+   "id": "spicejet-jan21",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "Travel",
+   "title": "SpiceJet extended its flight suspension to 21 January",
+   "text": "Scheduled flights stopped on 5 December. The airline lost ₹1,843 crore in 2025–26. Its chairman said talks with investors continue and that he would step aside if that were needed to save it.",
+   "so": "Each extension makes it harder to keep staff, aircraft and customers, which lowers what an investor may pay.",
+   "source": [
+    "Oneindia",
+    "https://www.oneindia.com/india/spicejet-extends-scheduled-flight-suspension-till-january-21-2027-amid-financial-crisis-8303581.html"
+   ]
+  },
+  {
+   "id": "services-oct",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "Economy",
+   "title": "Services output grew 9.9% in October, faster than September’s 8.6%",
+   "text": "This is a new trial index from the statistics ministry. Twenty of 22 sub-sectors grew, and 14 of them by more than 10%.",
+   "so": "Services make up over half of the economy, and until this index there was no monthly official measure. It covers about 78% of the sector so far.",
+   "source": [
+    "The Hans India",
+    "https://www.thehansindia.com/business/services-sector-growth-quickens-to-99-in-oct-1157443"
+   ]
+  },
+  {
+   "id": "magnet-loi",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "Industrials",
+   "title": "Five firms were chosen to make rare earth magnets in India",
+   "text": "They received letters of intent for 5,400 tonnes a year under a ₹7,280 crore scheme. The report does not name them. They have two years to build the plants.",
+   "so": "These magnets go into electric cars, wind turbines and weapons. Local supply would reduce reliance on imports.",
+   "source": [
+    "Free Press Journal",
+    "https://www.freepressjournal.in/business/india-eyes-reduced-rare-earth-magnet-import-dependence-with-5400-mt-annual-domestic-manufacturing-capacity-under-7280-crore-scheme"
+   ]
+  },
+  {
+   "id": "crypto-panel",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "Economy",
+   "title": "A parliamentary panel said India is not ready for full crypto rules",
+   "text": "It backed the finance ministry’s cautious approach. It also asked the tax department to study how the 30% tax and 1% deduction affect trading. Indians hold about ₹20,437 crore of crypto.",
+   "so": "A legal framework looks unlikely soon, so crypto firms will keep working under tax and anti-money-laundering rules alone.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/personal-finance/tax/story/virtual-digital-assets-parliamentary-panel-says-india-not-adequately-prepared-to-introduce-a-regulatory-framework-576281-2026-12-29"
+   ]
+  },
+  {
+   "id": "hdfc-lead-plaintiff",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "Banks",
+   "title": "A US court named a Dutch fund to lead the case against HDFC Bank",
+   "text": "The suit covers investors who bought the bank’s securities from July 2023 to May 2026. It concerns about ₹45 crore paid to a Maharashtra state body. The bank says the case has no merit.",
+   "so": "This step only decides who leads the case. The claims are not proven, and such suits often take years.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/markets/stocks/story/hdfc-bank-us-court-appoints-dutch-fund-as-lead-plaintiff-in-securities-case-576224-2026-12-29"
+   ]
+  },
+  {
+   "id": "hubtown-notice",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "Real estate",
+   "title": "Hubtown shares have halved in five days after an investigation notice",
+   "text": "The developer confirmed a notice linked to an investigation under the Companies Act. It says the notice names no violation, and it denied rumours of raids. The shares fell 10% to ₹129.18.",
+   "so": "When a small company faces open questions, buyers can vanish and the price can hit its daily limit again and again.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/markets/stocks/story/hubtown-shares-continue-to-dwindle-crack-53-in-five-sessions-whats-next-for-this-small-cap-realty-stock-576091-2026-12-29"
+   ]
+  },
+  {
+   "id": "ashoka-jaipur-loa",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "Infrastructure",
+   "title": "Ashoka Buildcon’s venture was awarded ₹2,758 crore of Jaipur metro work",
+   "text": "It covers two raised sections and 23 stations, to be built in 36 months. The company did not give its own share of the venture with SAM India.",
+   "so": "The award was expected, since the venture was the lowest bidder in November. The company made a loss in the September quarter, so margins matter more than size.",
+   "source": [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/ashoka-buildcon-jaipur-metro-loas"
+   ]
+  },
+  {
+   "id": "bondada-split",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "Telecom",
+   "title": "About 62% of Bondada’s ₹5,601 crore broadband order is upkeep over ten years",
+   "text": "Its filing splits the order into ₹2,108 crore of building work over about 2.5 years and ₹3,493 crore of running and maintenance. The totals include GST.",
+   "so": "The headline number arrives slowly. Upkeep income is steady, but it adds much less to the next two years than the total suggests.",
+   "source": [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/bondada-gujarat-bharatnet-work-order-announcement"
+   ]
+  },
+  {
+   "id": "zydus-us-settlement",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "Pharma",
+   "title": "Zydus’s US unit settled a drug pricing case",
+   "text": "It was part of a large lawsuit in Pennsylvania over the prices of generic drugs. The amount is confidential. The company admitted no wrongdoing.",
+   "so": "It removes one legal risk in the US. The cost will only be visible if it is large enough to show in the results.",
+   "source": [
+    "Angel One",
+    "https://www.angelone.in/news/stocks/zydus-lifesciences-share-price-in-focus-as-us-subsidiary-signs-settlement-agreement-in-generic-drug-pricing-litigation"
+   ]
+  },
+  {
+   "id": "gst-refunds",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "Economy",
+   "title": "₹32,053 crore of GST refunds were waiting at the end of November",
+   "text": "There were 57,923 pending claims. Maharashtra had the most by value, at ₹6,259 crore. Punjab was the slowest, at 72 days on average against a legal limit of 60.",
+   "so": "Refunds are working capital for exporters and small firms, so delays push them to borrow more.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/latest/economy/story/over-rs-32000-crore-stuck-in-57923-pending-gst-refund-claims-punjab-maharashtra-worst-performers-576269-2026-12-29"
+   ]
+  },
+  {
+   "id": "ipo-day2-dec29",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "IPOs",
+   "title": "All three main-board IPOs were fully subscribed by day two",
+   "text": "By about 5 PM, Shriram Food Industry had bids for 5.72 times the shares, Transline Technologies 3.30 times and Oswal Cables 1.40 times. Large institutions had bid for only 46% of their share in Oswal.",
+   "so": "Institutions often bid on the last day, 30 December. Weak demand from them would be a warning sign.",
+   "source": [
+    "HDFC Sky",
+    "https://hdfcsky.com/news/oswal-cables-ipo-subscription-status-day-2-issue-subscribed-1-40-times"
+   ]
+  },
+  {
+   "id": "sme-listings-dec29",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "IPOs",
+   "title": "Two small companies had weak market debuts",
+   "text": "Eco Fuel Systems opened at ₹90, 16.67% below its issue price of ₹108. Neptune Holidays opened flat at ₹72.",
+   "so": "Small company IPOs carry more risk. Neptune’s issue was only just fully subscribed, at 1.12 times.",
+   "source": [
+    "Finology",
+    "https://ticker.finology.in/discover/market-update/stock-market-today-29-december-2026"
+   ]
+  },
+  {
+   "id": "vedanta-cfos",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "Metals",
+   "title": "Finance chiefs of two Vedanta companies resigned",
+   "text": "Vedanta Aluminium Metal named its deputy, Rahul Arora, as interim finance chief from 29 December. The finance chief of Vedanta Oil and Gas is also leaving.",
+   "so": "Both companies listed separately only in June. Early changes in the finance team are worth following, though no problem has been reported.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/markets/stocks/story/vedanta-group-cfos-of-two-demerged-companies-step-down-what-we-know-576088-2026-12-29"
+   ]
+  },
+  {
+   "id": "pcj-qip",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "FMCG",
+   "title": "PC Jeweller opened a share sale to institutions",
+   "text": "The floor price is ₹13.41, with a discount of up to 5% allowed. The shares had closed at ₹12.94, below the floor. Reports put the size at up to ₹480 crore.",
+   "so": "Institutions can buy more cheaply in the market, so the final price and the list of buyers will show how strong demand is.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/markets/stocks/story/pc-jeweller-shares-gain-2-after-qip-issue-opens-at-rs13-41-floor-price-key-details-576089-2026-12-29"
+   ]
+  },
+  {
+   "id": "g-brent-dec29",
+   "date": "2026-12-29",
+   "region": "Global",
+   "sector": "Energy",
+   "title": "Oil fell below $90 even after new attacks near the Strait of Hormuz",
+   "text": "Brent settled at $89.37, down 0.87%, after rising more than 1% earlier in the day. Crude from the Middle East kept flowing.",
+   "so": "Cheaper oil helps India’s import bill and inflation. Prices could still jump if supply is actually cut.",
+   "source": [
+    "The Circuitry",
+    "https://thecircuitry.to/article/brent-settles-at-8937-and-wti-at-7893-as-hormuz-attacks-fail-to-lift-oil-my983o9t"
+   ]
+  },
+  {
+   "id": "g-wall-dec29",
+   "date": "2026-12-29",
+   "region": "Global",
+   "sector": "Markets",
+   "title": "US shares slipped again as large technology companies fell",
+   "text": "The S&P 500 lost 0.3% and the Nasdaq 0.6%. Treasury yields rose. The S&P 500 is still up 8% in 2026.",
+   "so": "Higher US yields can pull money away from markets such as India.",
+   "source": [
+    "AP, via Yahoo Finance",
+    "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+   ]
+  },
+  {
+   "id": "g-kabanga",
+   "date": "2026-12-29",
+   "region": "Global",
+   "sector": "Metals",
+   "title": "China’s Lygend may buy control of a large Tanzanian nickel project for $831m",
+   "text": "Lifezone Metals signed an exclusive agreement to sell its 84% interest in Kabanga. Tanzania’s government owns the other 16%.",
+   "so": "It would add to China’s hold on battery metals. The deal is not final.",
+   "source": [
+    "Kitco",
+    "https://www.kitco.com/news/off-the-wire/2026-12-29/lifezone-exit-tanzania-nickel-project-831-million-sale-chinas-lygend"
+   ]
+  },
+  {
+   "id": "g-wyre",
+   "date": "2026-12-29",
+   "region": "Global",
+   "sector": "Telecom",
+   "title": "Ardian will buy control of Belgian broadband network Wyre",
+   "text": "Liberty Global and its Telenet unit are selling 56.8% for €711m and will use the money to repay debt. The deal should close in mid-2027.",
+   "so": "Investment funds like networks because income is steady. The Financial Times reports a value of about €4bn including debt.",
+   "source": [
+    "The Next Web",
+    "https://thenextweb.com/news/liberty-global-wyre-stake-ardian-711m-belgium-broadband"
+   ]
+  },
+  {
+   "id": "g-tesla-doors",
+   "date": "2026-12-29",
+   "region": "Global",
+   "sector": "Auto",
+   "title": "US regulators widened a Tesla door handle probe to 3.7 million cars",
+   "text": "It now covers all five main models, up from 174,000 Model Y cars. There were 34 complaints, and 29 of them said people were trapped.",
+   "so": "A recall could follow. Some fixes may be possible through software, which would limit the cost.",
+   "source": [
+    "Al Jazeera",
+    "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country"
+   ]
+  },
   {
    "id": "smfg-confirms",
    "date": "2026-12-28",
@@ -2160,6 +2530,111 @@
  ],
  "deals": [
   {
+   "id": "pw-smartschool-deal",
+   "buyer": "PhysicsWallah",
+   "target": "SmartSchool (up to 65.85%)",
+   "usd": 0.0047,
+   "value": "Up to ₹43.72 crore for the first 25.85%",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "Startups",
+   "status": "Agreed",
+   "terms": "First step within three months of signing. The other 40% comes in five yearly steps to 2031–32, at 10 to 14 times profit.",
+   "why": "It gives an online tutoring company a way into more than 14,570 schools.",
+   "learn": "Staged purchase: the price of later steps follows profit, so the buyer pays more only if the business grows.",
+   "q": "PhysicsWallah pays up to ₹43.72 crore for 25.85% of SmartSchool, which earned ₹15.82 crore. What multiple of profit is that?",
+   "a": "About 10.7 times. The price implies ₹169 crore for all of the equity, divided by ₹15.82 crore of profit.",
+   "source": [
+    "Inc42",
+    "https://inc42.com/buzz/physicswallah-to-acquire-majority-stake-in-smartschool/"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "waaree-vishakha-jv",
+   "buyer": "Waaree Energies",
+   "target": "Solar glass venture with Vishakha Renewables (26%)",
+   "usd": 0.0166,
+   "value": "Up to ₹155 crore",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "Energy",
+   "status": "Agreed",
+   "terms": "Waaree starts with ₹6.5 lakh for 26% and may add up to ₹155 crore. Vishakha holds 74% and three of the four board seats. Closing conditions apply.",
+   "why": "Waaree gets access to glass for about 8 GW of panels a year without spending ₹3,900 crore on its own plant.",
+   "learn": "Joint venture instead of building: less capital and risk, but less control and a smaller share of the profit.",
+   "q": "Why might a company take 26% of a supplier instead of a plain supply contract?",
+   "a": "In India, more than 25% of the votes can block special resolutions. It also brings a board seat and a share of the profit.",
+   "source": [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/waaree-energies-solar-glass-jv-announcement"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "kcp-dutt",
+   "buyer": "V.L. Indira Dutt and nominees",
+   "target": "KCP (3.34%)",
+   "usd": 0.0088,
+   "value": "About ₹81.9 crore",
+   "date": "2026-12-28",
+   "region": "India",
+   "sector": "Industrials",
+   "status": "Agreed",
+   "terms": "₹185 a share for 44.27 lakh shares from another promoter group firm, in steps by 28 February 2027. The first step is ₹10 crore.",
+   "why": "The chairperson of KCP gathers more of the family’s holding. The company says the effect on control is negligible.",
+   "learn": "Transfer inside a promoter group: shares change hands, but the company gets no new money and control stays put.",
+   "q": "KCP’s chairperson buys existing shares from a family firm. How much cash does KCP receive?",
+   "a": "None. The money goes to the seller. A company receives cash only when it issues new shares.",
+   "source": [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/the-kcp-limited-chairperson-stake-announcement"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "ardian-wyre",
+   "buyer": "Ardian",
+   "target": "Wyre (56.8%)",
+   "usd": 0.76,
+   "value": "€711m",
+   "date": "2026-12-29",
+   "region": "Europe",
+   "sector": "Telecom",
+   "status": "Agreed",
+   "terms": "Cash for the 56.8% held by Liberty Global and Telenet. Fluvius keeps 33.2% and Liberty Global about 10%. Closing is expected in mid-2027.",
+   "why": "The sellers cut debt. Ardian gains control of a broadband network in Flanders.",
+   "learn": "Equity value is not enterprise value: €711m for 56.8% implies about €1.25bn of equity, while the reported value with debt is about €4bn.",
+   "q": "Wyre’s equity is worth about €1.25bn and the reported value with debt is about €4bn. What does the gap show?",
+   "a": "Roughly €2.75bn of net debt. Networks can carry high debt because customers pay every month.",
+   "source": [
+    "The Next Web",
+    "https://thenextweb.com/news/liberty-global-wyre-stake-ardian-711m-belgium-broadband"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "lygend-kabanga",
+   "buyer": "Lygend Resources",
+   "target": "Tembo Nickel (84%)",
+   "usd": 0.831,
+   "value": "$831m",
+   "date": "2026-12-29",
+   "region": "Africa",
+   "sector": "Metals",
+   "status": "In talks",
+   "terms": "Lifezone Metals agreed to negotiate only with Lygend. The government of Tanzania keeps the other 16%.",
+   "why": "Tembo holds the licence for the Kabanga nickel project. Nickel is used in batteries and stainless steel.",
+   "learn": "Exclusivity: the seller agrees not to talk to other buyers for a time. It is a step before a binding deal, not the deal itself.",
+   "q": "A seller signs an exclusive agreement to negotiate. Is the sale certain?",
+   "a": "No. The buyer still has to finish its checks and sign a binding contract, and approvals may be needed.",
+   "source": [
+    "Kitco",
+    "https://www.kitco.com/news/off-the-wire/2026-12-29/lifezone-exit-tanzania-nickel-project-831-million-sale-chinas-lygend"
+   ],
+   "advisers": ""
+  },
+  {
    "id": "nvidia-ltn",
    "buyer": "Nvidia",
    "target": "LTN Compute (14.04%)",
@@ -2358,14 +2833,14 @@
    "region": "India",
    "sector": "Banks",
    "status": "Reported",
-   "terms": "SMFG holds 24.99%. On 28 December it confirmed that it is considering more shares, without giving a size. Reports speak of 51%, new capital and an open offer for 26%. Yes Bank’s board meets on 30 December to consider raising equity.",
+   "terms": "SMFG holds 24.99%. On 28 December it confirmed that it is considering more shares, without giving a size. Reports speak of a stake of 51% to about 60%, new capital and an open offer for 26%. Yes Bank’s board meets on 30 December to consider raising equity.",
    "why": "SMFG plans to turn its Indian branches into a local subsidiary by March 2027 and then merge its Indian business with Yes Bank.",
    "learn": "In India, a buyer that crosses 25% of a listed company must offer to buy at least another 26% from the public.",
    "q": "SMFG already holds almost 25% of Yes Bank. Why does buying more trigger an open offer?",
    "a": "Crossing 25% of a listed Indian company requires an offer for at least another 26%, so small holders can also sell.",
    "source": [
-    "The Indian Wire",
-    "https://www.theindianwire.com/business/yes-bank-shares-smfg-stake-board-meeting-december-30-fundraise-357190/"
+    "Business Today",
+    "https://www.businesstoday.in/markets/stocks/story/yes-bank-shares-up-15-in-a-week-board-meeting-date-agenda-why-stock-is-buzzing-576095-2026-12-29"
    ],
    "advisers": ""
   },
@@ -2922,7 +3397,7 @@
    "id": "pharma",
    "name": "Pharma and hospitals",
    "index": "Nifty Pharma",
-   "day": 0.17,
+   "day": 0.54,
    "month": 11.3,
    "year": 38.3,
    "tags": [
@@ -2937,7 +3412,7 @@
    "id": "psu",
    "name": "State-run banks",
    "index": "Nifty PSU Bank",
-   "day": 0.37,
+   "day": -1.49,
    "month": -3.5,
    "year": 11.1,
    "tags": [
@@ -2952,7 +3427,7 @@
    "id": "bank",
    "name": "Banks and NBFCs",
    "index": "Nifty Bank",
-   "day": 0.66,
+   "day": -0.86,
    "month": 0.6,
    "year": 6.4,
    "tags": [
@@ -2967,7 +3442,7 @@
    "id": "metal",
    "name": "Metals and mining",
    "index": "Nifty Metal",
-   "day": -0.22,
+   "day": -0.63,
    "month": -3.5,
    "year": 6.2,
    "tags": [
@@ -2982,7 +3457,7 @@
    "id": "realty",
    "name": "Real estate and cement",
    "index": "Nifty Realty",
-   "day": 0.91,
+   "day": -0.86,
    "month": -2.8,
    "year": 3.5,
    "tags": [
@@ -2997,7 +3472,7 @@
    "id": "energy",
    "name": "Energy and power",
    "index": "Nifty Energy",
-   "day": 0.42,
+   "day": -0.41,
    "month": -1.6,
    "year": 2.7,
    "tags": [
@@ -3012,7 +3487,7 @@
    "id": "auto",
    "name": "Auto",
    "index": "Nifty Auto",
-   "day": 0.22,
+   "day": -0.1,
    "month": -2.0,
    "year": 0.1,
    "tags": [
@@ -3027,7 +3502,7 @@
    "id": "fmcg",
    "name": "FMCG and consumer",
    "index": "Nifty FMCG",
-   "day": 0.29,
+   "day": -0.35,
    "month": -1.5,
    "year": -13.7,
    "tags": [
@@ -3042,7 +3517,7 @@
    "id": "it",
    "name": "IT services",
    "index": "Nifty IT",
-   "day": 0.92,
+   "day": -0.37,
    "month": -0.8,
    "year": -19.0,
    "tags": [
@@ -3054,86 +3529,86 @@
    "a": "Revenue is mostly in foreign currency and many costs are in rupees, so margins tend to improve."
   }
  ],
- "sectorsNote": "One-day moves are for 28 December. One-month and one-year moves run to 24 December 2026.",
+ "sectorsNote": "One-day moves are for 29 December. One-month and one-year moves run to 24 December 2026.",
  "sectorsSources": [
   [
    "SectorAlpha",
    "https://www.sectoralpha.in/sector-performance-india"
   ],
   [
-   "Finology",
-   "https://ticker.finology.in/discover/market-update/stock-market-today-28-december-2026"
+   "Marketcalls",
+   "https://www.marketcalls.in/futures-and-options/post-market-report-29-december-2026.html"
   ]
  ],
  "us": [
   [
    "Energy",
-   0.88,
-   3.4,
-   42.5
+   0.35,
+   3.0,
+   45.2
   ],
   [
    "Health care",
-   0.96,
-   -1.4,
-   19.2
+   -0.07,
+   -1.0,
+   18.5
   ],
   [
    "Consumer staples",
-   0.72,
-   -2.1,
-   18.0
+   0.31,
+   -2.7,
+   17.4
   ],
   [
    "Technology",
-   0.45,
-   6.8,
-   17.0
+   -0.13,
+   4.0,
+   14.6
   ],
   [
    "Real estate",
-   1.19,
-   4.9,
-   15.8
+   0.02,
+   2.6,
+   14.2
   ],
   [
    "Materials",
-   0.85,
-   -0.1,
-   12.0
+   0.28,
+   -3.4,
+   11.6
   ],
   [
    "Industrials",
-   0.65,
-   5.3,
-   10.6
+   0.0,
+   2.5,
+   9.0
   ],
   [
    "Utilities",
-   0.78,
-   1.5,
-   5.3
+   -0.14,
+   0.5,
+   4.7
   ],
   [
    "Financials",
-   1.04,
-   0.4,
-   4.1
+   -0.21,
+   -1.7,
+   2.8
   ],
   [
    "Communication services",
-   1.21,
-   13.4,
-   1.5
+   -0.87,
+   8.3,
+   -0.4
   ],
   [
    "Consumer discretionary",
-   0.52,
-   1.3,
-   0.5
+   -0.42,
+   -1.1,
+   -1.2
   ]
  ],
- "usNote": "Sector ETFs to the 24 December close.",
+ "usNote": "Sector ETFs to the 28 December close.",
  "usSource": [
   "ChartRow",
   "https://chartrow.com/sp500/sector-performance"
@@ -3562,6 +4037,106 @@
  ],
  "signals": [
   {
+   "id": "solar-export-orders",
+   "date": "2026-12-29",
+   "company": "Solar Industries",
+   "region": "India",
+   "sector": "Defence",
+   "type": "Large order",
+   "title": "Solar’s ₹3,400 crore export order is large, but spread over five years",
+   "fact": "The company and a subsidiary won international defence orders worth ₹3,400 crore, to be delivered over five years. It did not name the customers, countries or products. The order book was ₹20,178 crore at the end of September.",
+   "move": "Closed 1.02% higher at ₹19,880 on 29 December, at about 80 times earnings.",
+   "shares": "Spread evenly, it is about ₹680 crore a year, or 7% of 2025–26 revenue. The small price move suggests that investors may have expected orders like this.",
+   "deal": "Management has spoken of growing abroad through acquisitions as well as new plants. A steady order book may help to fund that.",
+   "tilt": "Supportive",
+   "check": [
+    "Export approvals and the names of the customers.",
+    "The Guided Pinaka order of about ₹3,000 crore, which was in final talks in November.",
+    "Whether the EBITDA margin holds near 28%."
+   ],
+   "sources": [
+    [
+     "Multibagg",
+     "https://www.multibagg.ai/market-pulse/articles/solar-industries-defence-export-orders"
+    ],
+    [
+     "Upstox",
+     "https://upstox.com/news/market-news/stocks/solar-industries-shares-close-at-day-s-high-as-company-bags-3-400-crore-order-check-details/article-205770/"
+    ],
+    [
+     "Screener",
+     "https://www.screener.in/company/SOLARINDS/consolidated/"
+    ]
+   ],
+   "q": "A company with ₹9,838 crore of revenue wins a ₹3,400 crore order over five years. How big is it really?",
+   "a": "About ₹680 crore a year if spread evenly, or 7% of revenue. Always divide an order by its delivery time first.",
+   "outcome": null
+  },
+  {
+   "id": "waaree-glass-switch",
+   "date": "2026-12-29",
+   "company": "Waaree Energies",
+   "region": "India",
+   "sector": "Energy",
+   "type": "Change of plan",
+   "title": "Waaree chose a minority stake over a ₹3,900 crore glass plant",
+   "fact": "It dropped a plant of 2,500 tonnes a day that its board approved in March 2026. It will hold 26% of a 900-tonne plant with Vishakha Renewables and may invest up to ₹155 crore. It also approved up to ₹400 crore more for data centres.",
+   "move": "Not checked yet. The board meeting ended at 5:30 PM on 29 December, after the market closed.",
+   "shares": "Lower spending may help cash flow. Dropping an approved project so soon may also raise questions about planning, or about returns in solar glass.",
+   "deal": "With 26% and one board seat, Waaree may later buy more of the venture if supply becomes critical.",
+   "tilt": "Mixed",
+   "check": [
+    "The share price reaction on 30 December.",
+    "The start date of the 900-tonne plant, which was not given.",
+    "What the company does with the capital it no longer needs for glass."
+   ],
+   "sources": [
+    [
+     "Multibagg",
+     "https://www.multibagg.ai/market-pulse/articles/waaree-energies-solar-glass-jv-announcement"
+    ],
+    [
+     "Business Upturn",
+     "https://businessupturn.com/business/waaree-energies-announces-capital-expenditure-joint-venture-and-sale-of-equity-stake/"
+    ]
+   ],
+   "q": "A company cancels a large plant and buys 26% of a smaller one. Name one gain and one cost.",
+   "a": "Gain: it frees capital for other uses. Cost: it depends on a partner for supply and earns only 26% of the profit.",
+   "outcome": null
+  },
+  {
+   "id": "hubtown-investigation",
+   "date": "2026-12-29",
+   "company": "Hubtown",
+   "region": "India",
+   "sector": "Real estate",
+   "type": "Regulator’s notice",
+   "title": "Hubtown lost more than half its value in five days after a notice",
+   "fact": "It received a notice by email on 24 December, linked to an investigation under Section 212 of the Companies Act. It says the notice names no violation. It called rumours of raids false. The exchanges have put the shares under extra surveillance.",
+   "move": "Fell 10% to ₹129.18 on 29 December, and 53% over five sessions.",
+   "shares": "The fall may continue while the subject of the inquiry is unknown. Repeated daily limits can leave holders unable to sell.",
+   "deal": "Raising money or finding a partner may be hard until the inquiry is clearer.",
+   "tilt": "Cautious",
+   "check": [
+    "Any filing that says what the investigation covers.",
+    "Changes in the promoter holding, which fell from 33.17% to 27.82% in the September quarter.",
+    "Whether lenders or project partners react."
+   ],
+   "sources": [
+    [
+     "Business Today",
+     "https://www.businesstoday.in/markets/stocks/story/hubtown-shares-continue-to-dwindle-crack-53-in-five-sessions-whats-next-for-this-small-cap-realty-stock-576091-2026-12-29"
+    ],
+    [
+     "NDTV Profit, via TheReader",
+     "https://thereader.ai/news/market/stock-market-today-all-you-need-to-know-going-into-trade-on-dec-30-6b345942f296fb12e3f036eb"
+    ]
+   ],
+   "q": "A company says a notice has “no quantifiable financial impact”. Does that mean there is no impact?",
+   "a": "No. It means the effect cannot be measured yet. The outcome of the inquiry could still matter.",
+   "outcome": null
+  },
+  {
    "id": "sudeep-battery-hoa",
    "date": "2026-12-28",
    "company": "Sudeep Pharma",
@@ -3605,7 +4180,7 @@
    "type": "Large order",
    "title": "Premier Explosives won orders close to a full year of sales",
    "fact": "The defence ministry placed orders worth ₹374.84 crore, including GST, for countermeasures. They must be completed within 12 months. Revenue was ₹388 crore in 2025–26.",
-   "move": "Not checked yet. The last price seen was ₹554 on 24 December. The news was reported late on 28 December, so 29 December may show the reaction.",
+   "move": "Closed 6.68% higher at ₹574.45 on 29 December, after rising about 13% during the day.",
    "shares": "Sales may rise sharply if delivery is on time. The figure includes GST, which is not revenue, so the true gain is smaller than the headline.",
    "deal": "No direct deal angle. A fast ramp-up may need working capital.",
    "tilt": "Supportive",
@@ -3626,11 +4201,15 @@
     [
      "Screener",
      "https://www.screener.in/company/PREMEXPLN/consolidated/"
+    ],
+    [
+     "Finology",
+     "https://ticker.finology.in/discover/market-update/stock-market-today-29-december-2026"
     ]
    ],
    "q": "An order is announced “including GST”. What should you do before comparing it with revenue?",
    "a": "Take the tax out. GST is collected for the government and is not part of the company’s revenue.",
-   "outcome": null,
+   "outcome": "29 December 2026: The first check is settled. The shares closed 6.68% higher at ₹574.45, about half of the day’s highest gain.",
    "region": "India"
   },
   {
@@ -4581,6 +5160,6 @@
    "https://www.bseindia.com/corporates/ann.html"
   ]
  ],
- "updated": "2026-12-29T07:16:30+05:30",
+ "updated": "2026-12-30T07:16:52+05:30",
  "archive": {}
 }

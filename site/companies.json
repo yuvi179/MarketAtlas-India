@@ -2691,5 +2691,251 @@
   "srca": [],
   "srcb": [],
   "srcc": []
+ },
+ {
+  "q": "Solar Industries",
+  "at": "2026-12-30T07:16:52+05:30",
+  "a": {
+   "found": true,
+   "name": "Solar Industries India Limited",
+   "short": "Solar Industries",
+   "ticker": "SOLARINDS",
+   "exchange": "NSE",
+   "country": "India",
+   "sector": "Defence",
+   "about": "One of India’s largest makers of explosives and detonators for mining, infrastructure and construction. It also makes explosives and delivery systems for defence, now more than a quarter of its sales.",
+   "currency": "₹",
+   "unit": "crore",
+   "quote": {
+    "price": "19,880",
+    "change": "+1.02%",
+    "date": "2026-12-29",
+    "url": "https://www.screener.in/company/SOLARINDS/consolidated/"
+   },
+   "stats": [
+    {
+     "label": "Market value",
+     "value": "₹1,79,894 crore",
+     "period": "29 Dec 2026",
+     "url": "https://www.screener.in/company/SOLARINDS/consolidated/"
+    },
+    {
+     "label": "P/E",
+     "value": "79.5",
+     "period": "29 Dec 2026",
+     "url": "https://www.screener.in/company/SOLARINDS/consolidated/"
+    },
+    {
+     "label": "Price to book",
+     "value": "23.4",
+     "period": "29 Dec 2026",
+     "url": "https://www.screener.in/company/SOLARINDS/consolidated/"
+    },
+    {
+     "label": "Return on equity",
+     "value": "32.6%",
+     "period": "FY26",
+     "url": "https://www.screener.in/company/SOLARINDS/consolidated/"
+    },
+    {
+     "label": "EBITDA margin",
+     "value": "28.5%",
+     "period": "Sep 2026 quarter",
+     "url": "https://upstox.com/news/market-news/earnings/solar-industries-q2-results-net-profit-grows-79-yo-y-firm-expects-to-surpass-annual-guidance-for-fy-27/article-202897/"
+    },
+    {
+     "label": "Order book",
+     "value": "₹20,178 crore",
+     "period": "Sep 2026",
+     "url": "https://upstox.com/news/market-news/earnings/solar-industries-q2-results-net-profit-grows-79-yo-y-firm-expects-to-surpass-annual-guidance-for-fy-27/article-202897/"
+    },
+    {
+     "label": "Defence share of sales",
+     "value": "29%",
+     "period": "Sep 2026 quarter",
+     "url": "https://www.multibagg.ai/market-pulse/articles/solar-industries-defence-mix-q2-concall-cmw4wqvvn004vxk2rz2hbq5yr"
+    },
+    {
+     "label": "52-week range",
+     "value": "₹11,824 to ₹22,700",
+     "period": "29 Dec 2026",
+     "url": "https://upstox.com/news/market-news/stocks/solar-industries-shares-close-at-day-s-high-as-company-bags-3-400-crore-order-check-details/article-205770/"
+    }
+   ],
+   "years": [
+    {
+     "period": "FY22",
+     "revenue": 3948,
+     "profit": 455,
+     "url": "https://www.screener.in/company/SOLARINDS/consolidated/"
+    },
+    {
+     "period": "FY23",
+     "revenue": 6918,
+     "profit": 811,
+     "url": "https://www.screener.in/company/SOLARINDS/consolidated/"
+    },
+    {
+     "period": "FY24",
+     "revenue": 6070,
+     "profit": 875,
+     "url": "https://www.screener.in/company/SOLARINDS/consolidated/"
+    },
+    {
+     "period": "FY25",
+     "revenue": 7540,
+     "profit": 1288,
+     "url": "https://www.screener.in/company/SOLARINDS/consolidated/"
+    },
+    {
+     "period": "FY26",
+     "revenue": 9838,
+     "profit": 1737,
+     "url": "https://www.screener.in/company/SOLARINDS/consolidated/"
+    }
+   ],
+   "quarter": {
+    "period": "July to September 2026",
+    "revenue": "₹3,519 crore",
+    "revenueGrowth": "+69% from a year earlier",
+    "profit": "₹617 crore, after the share of minority holders",
+    "profitGrowth": "+79% from a year earlier",
+    "url": "https://upstox.com/news/market-news/earnings/solar-industries-q2-results-net-profit-grows-79-yo-y-firm-expects-to-surpass-annual-guidance-for-fy-27/article-202897/"
+   },
+   "peers": []
+  },
+  "b": {
+   "name": "Solar Industries India Limited",
+   "ticker": "SOLARINDS",
+   "news": [
+    {
+     "date": "2026-12-29",
+     "title": "It won ₹3,400 crore of defence export orders",
+     "text": "Delivery runs over five years. The customers were not named.",
+     "so": "It adds about ₹680 crore a year if spread evenly, or 7% of FY26 revenue.",
+     "url": "https://www.multibagg.ai/market-pulse/articles/solar-industries-defence-export-orders"
+    },
+    {
+     "date": "2026-11-04",
+     "title": "It expects to beat its yearly targets",
+     "text": "Defence sales reached ₹1,002 crore in the September quarter, 29% of the total. A Guided Pinaka rocket order of about ₹3,000 crore was in final talks.",
+     "so": "Defence is growing faster than mining explosives, and it is the main reason for the high valuation.",
+     "url": "https://www.multibagg.ai/market-pulse/articles/solar-industries-defence-mix-q2-concall-cmw4wqvvn004vxk2rz2hbq5yr"
+    },
+    {
+     "date": "2026-11-03",
+     "title": "Second-quarter profit rose 79%",
+     "text": "Revenue rose 69% to ₹3,519 crore and the EBITDA margin widened to 28.5% from 26.5%.",
+     "so": "Growth and a better margin came together, which is rare at this pace.",
+     "url": "https://upstox.com/news/market-news/earnings/solar-industries-q2-results-net-profit-grows-79-yo-y-firm-expects-to-surpass-annual-guidance-for-fy-27/article-202897/"
+    }
+   ],
+   "report": {
+    "year": "FY26",
+    "points": [
+     "Revenue rose 30% to ₹9,838 crore, and EBITDA rose 35% to ₹2,750 crore.",
+     "Defence revenue rose 94% to ₹2,634 crore.",
+     "Capital spending was ₹1,556 crore.",
+     "It has more than 40 plants and sells in over 90 countries."
+    ],
+    "watch": "It planned ₹2,050 crore of capital spending and ₹14,000 crore of revenue for FY27.",
+    "url": "https://nsearchives.nseindia.com/corporate/SOLARINDS_20072026212105_Integrated_AR_SIIL_2025-26_sd.pdf"
+   },
+   "deals": [],
+   "upcoming": [],
+   "risks": [
+    "At about 80 times earnings, a small miss could hurt the share price.",
+    "Making explosives is dangerous, so an accident can stop a plant and cost lives.",
+    "Defence exports need government approval, and orders can be delayed by politics."
+   ],
+   "cards": [
+    {
+     "q": "Solar’s order book is ₹20,178 crore and FY26 revenue was ₹9,838 crore. What is the cover?",
+     "a": "About 2.1 years of revenue. Some orders run for five years or more, so they will not all arrive in that time."
+    },
+    {
+     "q": "Why does Solar trade at a much higher multiple than a typical chemicals company?",
+     "a": "Investors pay for fast growth in defence. Profit rose 35% in FY26 and 79% in the September 2026 quarter."
+    },
+    {
+     "q": "Solar’s September quarter shows profit of ₹650 crore in one place and ₹617 crore in another. Why?",
+     "a": "The higher figure is total profit. The lower one leaves out the part that belongs to minority holders of its subsidiaries."
+    }
+   ]
+  },
+  "c": {
+   "name": "Solar Industries India Limited",
+   "ticker": "SOLARINDS",
+   "industry": "Indian explosives and defence products",
+   "summary": "It is far larger than the other listed explosives makers. In defence it also competes with missile and electronics companies, and with a state-owned ammunition maker.",
+   "competitors": [
+    {
+     "name": "Bharat Dynamics",
+     "listed": true,
+     "ticker": "BDL",
+     "country": "India",
+     "overlap": "Missiles and other guided weapons",
+     "revenue": null,
+     "profit": null,
+     "value": "₹39,361 crore",
+     "valueNote": "market value, 29 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/SOLARINDS/consolidated/"
+    },
+    {
+     "name": "Apollo Micro Systems",
+     "listed": true,
+     "ticker": "APOLLO",
+     "country": "India",
+     "overlap": "Defence electronics and weapon systems",
+     "revenue": null,
+     "profit": null,
+     "value": "₹15,267 crore",
+     "valueNote": "market value, 29 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/SOLARINDS/consolidated/"
+    },
+    {
+     "name": "Premier Explosives",
+     "listed": true,
+     "ticker": "PREMEXPLN",
+     "country": "India",
+     "overlap": "Explosives, rocket propellants and countermeasures",
+     "revenue": null,
+     "profit": null,
+     "value": "₹3,089 crore",
+     "valueNote": "market value, 29 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/SOLARINDS/consolidated/"
+    },
+    {
+     "name": "Keltech Energies",
+     "listed": true,
+     "ticker": "KELENRG",
+     "country": "India",
+     "overlap": "Industrial explosives",
+     "revenue": null,
+     "profit": null,
+     "value": "₹1,748 crore",
+     "valueNote": "market value, 29 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/SOLARINDS/consolidated/"
+    },
+    {
+     "name": "Munitions India",
+     "listed": false,
+     "ticker": null,
+     "country": "India",
+     "overlap": "State-owned maker of ammunition and rockets",
+     "revenue": null,
+     "profit": null,
+     "value": null
+    }
+   ],
+   "news": [],
+   "sectors": [
+    "Defence",
+    "Chemicals"
+   ]
+  },
+  "srca": [],
+  "srcb": [],
+  "srcc": []
  }
 ]

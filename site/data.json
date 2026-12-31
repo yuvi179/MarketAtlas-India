@@ -1,42 +1,42 @@
 {
- "edition": "2026-12-29",
- "headline": "The Nifty fell 0.5% to a one-month low, even as foreign investors bought",
+ "edition": "2026-12-30",
+ "headline": "Japan’s SMBC will take control of Yes Bank as the Nifty falls to 25,079",
  "figures": [
   {
    "name": "Nifty 50",
-   "value": "25,274.85",
-   "move": "−0.46%",
+   "value": "25,078.65",
+   "move": "−0.78%",
    "source": [
     "HDFC Sky",
-    "https://hdfcsky.com/news/market-close-report-today-december-29-2026-sensex-nifty-end-lower-as-oil-expiry-day-weigh"
+    "https://hdfcsky.com/news/market-close-report-today-december-30-2026-sensex-nifty-plunge-as-oil-fails-to-inspire-initial-gains"
    ]
   },
   {
    "name": "Sensex",
-   "value": "82,181.98",
-   "move": "−0.41%",
+   "value": "81,546.42",
+   "move": "−0.77%",
    "source": [
     "HDFC Sky",
-    "https://hdfcsky.com/news/market-close-report-today-december-29-2026-sensex-nifty-end-lower-as-oil-expiry-day-weigh"
+    "https://hdfcsky.com/news/market-close-report-today-december-30-2026-sensex-nifty-plunge-as-oil-fails-to-inspire-initial-gains"
    ]
   },
   {
    "name": "Rupees per dollar",
-   "value": "93.57",
-   "move": "from 93.50",
+   "value": "93.67",
+   "move": "from 93.57",
    "source": [
     "HDFC Sky",
-    "https://hdfcsky.com/news/market-close-report-today-december-29-2026-sensex-nifty-end-lower-as-oil-expiry-day-weigh"
+    "https://hdfcsky.com/news/market-close-report-today-december-30-2026-sensex-nifty-plunge-as-oil-fails-to-inspire-initial-gains"
    ]
   },
   {
    "name": "Brent crude",
-   "value": "$89.37",
-   "move": "−0.87%",
-   "note": "29 December settlement",
+   "value": "$87.03",
+   "move": "−2.62%",
+   "note": "30 December settlement",
    "source": [
     "The Circuitry",
-    "https://thecircuitry.to/article/brent-settles-at-8937-and-wti-at-7893-as-hormuz-attacks-fail-to-lift-oil-my983o9t"
+    "https://thecircuitry.to/article/brent-settles-at-8703-and-wti-at-7636-as-a-us-stock-build-hits-oil-myanhmu1"
    ]
   },
   {
@@ -62,219 +62,196 @@
   "title": "One-day move by Nifty sector index",
   "rows": [
    [
-    "Pharma",
-    0.54
-   ],
-   [
-    "Auto",
-    -0.1
-   ],
-   [
-    "FMCG",
-    -0.35
-   ],
-   [
-    "IT",
-    -0.37
-   ],
-   [
-    "Financial Services",
-    -0.41
-   ],
-   [
-    "Energy",
-    -0.41
-   ],
-   [
-    "Metal",
-    -0.63
+    "Oil & Gas",
+    0.26
    ],
    [
     "Realty",
-    -0.86
+    0.04
    ],
    [
-    "Bank",
-    -0.86
-   ],
-   [
-    "Media",
-    -1.12
+    "IT",
+    -0.01
    ],
    [
     "PSU Bank",
-    -1.49
+    -0.07
+   ],
+   [
+    "Pharma",
+    -0.25
+   ],
+   [
+    "Media",
+    -0.69
+   ],
+   [
+    "Auto",
+    -0.83
+   ],
+   [
+    "Private Bank",
+    -0.87
+   ],
+   [
+    "Energy",
+    -1.15
+   ],
+   [
+    "Financial Services",
+    -1.46
+   ],
+   [
+    "FMCG",
+    -1.81
+   ],
+   [
+    "Metal",
+    -2.24
    ]
   ],
   "source": [
    "Marketcalls",
-   "https://www.marketcalls.in/futures-and-options/post-market-report-29-december-2026.html"
+   "https://www.marketcalls.in/futures-and-options/post-market-report-30-december-2026.html"
   ]
  },
- "flows": "On Tuesday, foreign investors bought ₹4,731 crore of Indian shares, their second day of buying in a row. Domestic institutions sold ₹2,094 crore (provisional).",
+ "flows": "On Wednesday, foreign investors sold ₹369 crore of Indian shares, ending two days of buying. Domestic institutions bought ₹2,479 crore (provisional).",
  "flowsSource": [
-  "CNBC-TV18, via TradingView",
-  "https://www.tradingview.com/news/cnbctv:10149c420094b:0/"
+  "airnews.in",
+  "https://www.airnews.in/articles/2c0b8256e1-fiis-sell-369-08-crore-on-dec-30-diis-buy-2-479-38-crore"
  ],
  "world": [
   [
-   "Kospi",
-   "South Korea",
-   1.93,
-   "5,238.44",
-   [
-    "VuFine",
-    "https://vufine.com/stock-market-today-december-29-2026/"
-   ]
-  ],
-  [
-   "Nikkei 225",
-   "Japan",
-   1.35,
-   "60,755.81",
-   [
-    "Armenpress",
-    "https://armenpress.am/en/article/1269563"
-   ]
-  ],
-  [
    "Hang Seng",
    "Hong Kong",
-   0.5,
-   "22,496.09",
+   1.01,
+   "22,723.81",
    [
-    "Armenpress",
-    "https://armenpress.am/en/article/1269563"
+    "Marketcalls",
+    "https://www.marketcalls.in/futures-and-options/post-market-report-30-december-2026.html"
    ]
   ],
   [
    "Shanghai",
    "China",
-   0.25,
-   "3,562.50",
+   0.59,
+   "3,583.57",
    [
-    "Armenpress",
-    "https://armenpress.am/en/article/1269563"
+    "Marketcalls",
+    "https://www.marketcalls.in/futures-and-options/post-market-report-30-december-2026.html"
+   ]
+  ],
+  [
+   "Nikkei 225",
+   "Japan",
+   0.5,
+   "61,060.46",
+   [
+    "BigGo Finance",
+    "https://finance.biggo.com/news/a9922dbf-93d1-436a-9837-a526ce8834a0"
    ]
   ],
   [
    "DAX",
    "Germany",
-   0.15,
-   "26,493",
+   0.35,
+   "26,585.06",
    [
-    "Yahoo Finance",
-    "https://finance.yahoo.com/markets/world-indices/articles/european-shares-finish-mixed-little-190337359.html"
-   ]
-  ],
-  [
-   "FTSE 100",
-   "UK",
-   0.07,
-   "10,945.47",
-   [
-    "Yahoo Finance",
-    "https://finance.yahoo.com/markets/world-indices/articles/european-shares-finish-mixed-little-190337359.html"
-   ]
-  ],
-  [
-   "Dow",
-   "US",
-   -0.05,
-   "50,455.94",
-   [
-    "AP, via Yahoo Finance",
-    "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+    "MLQ",
+    "https://mlq.ai/news/stoxx-600-edges-up-into-year-end-as-rs-group-sinks-77-on-cyberattack/"
    ]
   ],
   [
    "CAC 40",
    "France",
-   -0.06,
-   "8,396.09",
+   0.11,
+   "8,405.01",
    [
-    "Yahoo Finance",
-    "https://finance.yahoo.com/markets/world-indices/articles/european-shares-finish-mixed-little-190337359.html"
+    "MLQ",
+    "https://mlq.ai/news/stoxx-600-edges-up-into-year-end-as-rs-group-sinks-77-on-cyberattack/"
    ]
   ],
   [
-   "S&P 500",
-   "US",
-   -0.34,
-   "7,393.40",
+   "FTSE 100",
+   "UK",
+   0.03,
+   "10,948.63",
    [
-    "AP, via Yahoo Finance",
-    "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+    "MLQ",
+    "https://mlq.ai/news/stoxx-600-edges-up-into-year-end-as-rs-group-sinks-77-on-cyberattack/"
    ]
   ],
   [
    "Sensex",
    "India",
-   -0.41,
-   "82,181.98",
+   -0.77,
+   "81,546.42",
    [
     "HDFC Sky",
-    "https://hdfcsky.com/news/market-close-report-today-december-29-2026-sensex-nifty-end-lower-as-oil-expiry-day-weigh"
+    "https://hdfcsky.com/news/market-close-report-today-december-30-2026-sensex-nifty-plunge-as-oil-fails-to-inspire-initial-gains"
    ]
   ],
   [
    "Nifty 50",
    "India",
-   -0.46,
-   "25,274.85",
+   -0.78,
+   "25,078.65",
    [
     "HDFC Sky",
-    "https://hdfcsky.com/news/market-close-report-today-december-29-2026-sensex-nifty-end-lower-as-oil-expiry-day-weigh"
+    "https://hdfcsky.com/news/market-close-report-today-december-30-2026-sensex-nifty-plunge-as-oil-fails-to-inspire-initial-gains"
    ]
   ],
   [
    "Nasdaq",
    "US",
-   -0.61,
-   "24,936.33",
+   -0.83,
+   "24,729.82",
    [
-    "AP, via Yahoo Finance",
-    "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+    "The Company Chronicle",
+    "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+   ]
+  ],
+  [
+   "S&P 500",
+   "US",
+   -0.84,
+   "7,331.44",
+   [
+    "The Company Chronicle",
+    "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+   ]
+  ],
+  [
+   "Dow",
+   "US",
+   -0.98,
+   "49,962.51",
+   [
+    "The Company Chronicle",
+    "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+   ]
+  ],
+  [
+   "Kospi",
+   "South Korea",
+   -1.16,
+   "5,177.80",
+   [
+    "Seoul Economic Daily",
+    "https://en.sedaily.com/market/2026/12/30/kospi-ends-2026-at-517780-after-topping-9000"
    ]
   ]
  ],
- "worldNote": "Closes for 29 December.",
+ "worldNote": "Closes for 30 December.",
  "top": [
-  "smfg-confirms",
-  "fii-dec29",
-  "rbi-trend-2026",
-  "solar-export-order",
-  "cyber-384",
-  "g-brent-dec29"
+  "yes-bank-smbc-62",
+  "mkt-dec30",
+  "rbi-fsr-dec2026",
+  "dixon-hkc-off",
+  "patanjali-crash",
+  "g-fed-minutes-dec30"
  ],
  "calendar": [
-  [
-   "2026-12-30",
-   "Yes Bank’s board considers raising equity",
-   "Look for the buyer, the issue price and any open offer.",
-   [
-    "Business Standard",
-    "https://www.business-standard.com/amp/companies/news/yes-bank-board-to-weigh-equity-fundraise-amid-reports-of-smbc-stake-hike-126122700650_1.html"
-   ]
-  ],
-  [
-   "2026-12-30",
-   "Sagar Defence Engineering expected to list",
-   "The IPO was subscribed 1.74 times. The date may change.",
-   [
-    "Groww",
-    "https://groww.in/blog/sagar-defence-engineering-ipo-day-3-subscription-status-timeline-and-key-issue-details"
-   ]
-  ],
-  [
-   "2026-12-30",
-   "Three main-board IPOs close",
-   "Oswal Cables, Transline Technologies and Shriram Food Industry. All three were fully subscribed by the second day.",
-   [
-    "HDFC Sky",
-    "https://hdfcsky.com/news/oswal-cables-ipo-subscription-status-day-2-issue-subscribed-1-40-times"
-   ]
-  ],
   [
    "2026-12-31",
    "Comments close on the RBI’s NBFC takeover rules",
@@ -282,15 +259,6 @@
    [
     "FF News",
     "https://ffnews.com/news/rbi-proposes-stricter-fit-and-proper-rules-for-nbfc-acquisitions-de951392"
-   ]
-  ],
-  [
-   "2026-12-31",
-   "Minutes of the last US Federal Reserve meeting",
-   "Look for how many members want another rate rise.",
-   [
-    "Business Today",
-    "https://www.businesstoday.in/markets/stocks/story/markets-next-week-budget-expectations-global-cues-and-fii-flows-among-key-triggers-for-d-street-575646-2026-12-24"
    ]
   ],
   [
@@ -309,6 +277,24 @@
    [
     "HDFC Sky",
     "https://hdfcsky.com/news/transline-technologies-ipo-subscription-status-day-2-issue-subscribed-3-30-times"
+   ]
+  ],
+  [
+   "2027-01-04",
+   "Patanjali Foods’ board meets on its buyback",
+   "Look for a new price ceiling, or a cancellation.",
+   [
+    "Business Today",
+    "https://www.businesstoday.in/markets/stocks/story/patanjali-foods-shares-plunge-26-as-buyback-uncertainty-weighs-on-investor-sentiment-576409-2026-12-30"
+   ]
+  ],
+  [
+   "2027-01-06",
+   "Deadline for the Melrose bid",
+   "5 pm London time. Advent and Bain make a firm offer, walk away or get more time.",
+   [
+    "Admiral Markets",
+    "https://admiralmarkets.com/analytics/traders-blog/melrose-takeover-bid-advent-bain-deadline"
    ]
   ],
   [
@@ -348,6 +334,15 @@
    ]
   ],
   [
+   "2027-01-15",
+   "Deadline for two Tata trusts to settle their differences",
+   "Look for new trustees at Sir Ratan Tata Trust.",
+   [
+    "PTI, via Deccan Herald",
+    "https://www.deccanherald.com/business/charity-commissioner-allows-srtt-meeting-for-limited-purposes-clears-appointment-of-3-more-trustees-4271528"
+   ]
+  ],
+  [
    "2027-01-21",
    "Next Bombay High Court hearing on Tata Sons",
    "The outcome affects whether and when it can list.",
@@ -381,6 +376,15 @@
    [
     "The Italy Desk",
     "https://theitalydesk.substack.com/p/intesa-makes-its-final-offer-for"
+   ]
+  ],
+  [
+   "2027-01-23",
+   "Yes Bank shareholders vote on the SMBC deal",
+   "Approval by regulators comes after the vote.",
+   [
+    "Business Standard",
+    "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html"
    ]
   ],
   [
@@ -421,6 +425,370 @@
   ]
  ],
  "news": [
+  {
+   "id": "yes-bank-smbc-62",
+   "date": "2026-12-30",
+   "region": "India",
+   "sector": "Banks",
+   "title": "Japan’s SMBC will take about 62% of Yes Bank in a deal worth up to ₹69,928 crore",
+   "text": "Yes Bank’s board approved up to ₹53,180 crore of new cash and a merger with SMBC’s four Indian branches, valued at ₹16,748 crore. All new shares and an open offer for up to 26% are priced at ₹22.10. The shares closed 3.82% higher at ₹22.02.",
+   "so": "It would be the largest foreign investment in India’s financial sector. Shareholders vote on 23 January, and the RBI and other regulators must still approve.",
+   "source": [
+    "Business Standard",
+    "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html"
+   ]
+  },
+  {
+   "id": "mkt-dec30",
+   "date": "2026-12-30",
+   "region": "India",
+   "sector": "Markets",
+   "title": "The Sensex lost 636 points and the Nifty heads for its first yearly fall in 11 years",
+   "text": "Metal shares fell more than 2%, and the Nifty Smallcap 100 lost nearly 2%. With one session left, the Sensex is down about 4.3% for 2026 and the Nifty about 4%.",
+   "so": "An early gain of about 0.9% faded even though oil fell, which shows weak demand for shares at the year end.",
+   "source": [
+    "HDFC Sky",
+    "https://hdfcsky.com/news/market-close-report-today-december-30-2026-sensex-nifty-plunge-as-oil-fails-to-inspire-initial-gains"
+   ]
+  },
+  {
+   "id": "rbi-fsr-dec2026",
+   "date": "2026-12-30",
+   "region": "India",
+   "sector": "Banks",
+   "title": "The RBI says banks are sound but flags unsecured and gold loans",
+   "text": "Its half-yearly stability report expects gross bad loans of about 1.6% in March 2028. The core capital ratio of 46 banks may ease from 15.6% to 14.1%. It also lists cyber attacks, high public debt and AI-linked risks.",
+   "so": "The RBI says stress in unsecured and gold loans is not a threat to the system now, but lenders with large books there need watching.",
+   "source": [
+    "Business Upturn",
+    "https://businessupturn.com/finance/rbi-sees-indias-financial-system-resilient-but-warns-of-ai-linked-risks-cyber-threats-and-global-debt/"
+   ]
+  },
+  {
+   "id": "patanjali-crash",
+   "date": "2026-12-30",
+   "region": "India",
+   "sector": "FMCG",
+   "title": "Patanjali Foods fell as much as 26% in a day as doubts grew over its buyback",
+   "text": "The steepest one-day fall in its history took the shares as low as ₹222.75. A ₹965 crore buyback at up to ₹400 a share was approved on 16 December and then put on hold. The board meets on 4 January to consider new terms.",
+   "so": "The company has promised no new price. A buyback ceiling is a limit, not an offer to buy at that price.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/markets/stocks/story/patanjali-foods-shares-plunge-26-as-buyback-uncertainty-weighs-on-investor-sentiment-576409-2026-12-30"
+   ]
+  },
+  {
+   "id": "dixon-hkc-off",
+   "date": "2026-12-30",
+   "region": "India",
+   "sector": "Industrials",
+   "title": "Dixon called off its display venture with China’s HKC",
+   "text": "The two agreed to end the pact because Chinese approvals were unlikely by the 31 December deadline. HKC was to hold 26%. Dixon will now carry all the capital cost. The shares fell about 12% during the day and closed 5.9% lower at ₹11,400.",
+   "so": "India had cleared the investment, but China’s side did not come through. Electronics makers that rely on Chinese partners face the same risk.",
+   "source": [
+    "YourStory",
+    "https://yourstory.com/2026/12/dixon-technologies-share-price-declines-following-jv-termination-with-chinese-firm"
+   ]
+  },
+  {
+   "id": "jio-payments-cyber",
+   "date": "2026-12-30",
+   "region": "India",
+   "sector": "Banks",
+   "title": "Jio Financial hit a record low after a cyber fraud at its payments bank",
+   "text": "A report said ₹3.63 crore was taken in 17 minutes on 19 December. The company says a supplier’s system was shut within 32 minutes and that there is no material impact. The shares closed 2.11% lower.",
+   "so": "The sum is small, but it adds to a run of attacks on Indian lenders through outside suppliers.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/markets/stocks/story/jio-financial-shares-hit-52-week-low-company-clarifies-on-jpbl-cyber-fraud-576375-2026-12-30"
+   ]
+  },
+  {
+   "id": "jsw-kpcl-godhna",
+   "date": "2026-12-30",
+   "region": "India",
+   "sector": "Energy",
+   "title": "JSW Energy and Karnataka signed up for a ₹19,200 crore coal power plant",
+   "text": "JSW Energy will own 74% and state-owned KPCL 26% of a 1,600 MW plant at Godhna in Chhattisgarh. It is due in 2030–31, with 70% of the cost funded by debt. Environmental clearance is still needed.",
+   "so": "States are still adding coal power to cover demand. With 30% equity, JSW Energy’s share works out at roughly ₹4,260 crore over the build.",
+   "source": [
+    "The Bengaluru Live",
+    "https://thebengalurulive.com/kpcl-jsw-energy-joint-venture-agreement-1600-mw-godhna-chhattisgarh-thermal-plant-19200-crore-shivakumar/"
+   ]
+  },
+  {
+   "id": "bhel-opgcl",
+   "date": "2026-12-30",
+   "region": "India",
+   "sector": "Industrials",
+   "title": "BHEL got a first go-ahead on an Odisha power plant order worth up to ₹10,000 crore",
+   "text": "The limited notice from OPGCL covers early work of ₹100–150 crore on two 660 MW units. The full package, put at ₹8,000–10,000 crore, will be awarded after this phase.",
+   "so": "Only the small first step is firm today. The large figure should not be counted in the order book yet.",
+   "source": [
+    "PSU Watch",
+    "https://psuwatch.com/newsupdates/bhel-secures-lntp-from-opgcl-for-1320-mw-ib-thermal-power-project"
+   ]
+  },
+  {
+   "id": "zydus-formycon",
+   "date": "2026-12-30",
+   "region": "India",
+   "sector": "Pharma",
+   "title": "Zydus won European rights to a copy of the cancer drug Keytruda",
+   "text": "The licence from Germany’s Formycon covers 21 markets, where Keytruda sells about $10.6bn a year. European filings are planned from the first quarter of 2027. Payments were not disclosed.",
+   "so": "Zydus already holds the US and Canada rights. Sales can start only after approval and once patents expire or are settled.",
+   "source": [
+    "PR Newswire",
+    "https://www.prnewswire.com/news-releases/zydus-and-formycon-sign-exclusive-licensing-agreement-for-pembrolizumab-biosimilar-fyb206-for-european-market-302976464.html"
+   ]
+  },
+  {
+   "id": "srtt-trustees",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "Deals",
+   "title": "A regulator let a key Tata trust meet and add three trustees",
+   "text": "Maharashtra’s Charity Commissioner partly eased a May order that had stopped Sir Ratan Tata Trust from meeting. It and Sir Dorabji Tata Trust have until 15 January to settle their differences. Together they own over 51% of Tata Sons.",
+   "so": "The dispute is holding up the Tata Sons annual meeting, and with it the question of a listing.",
+   "source": [
+    "PTI, via Deccan Herald",
+    "https://www.deccanherald.com/business/charity-commissioner-allows-srtt-meeting-for-limited-purposes-clears-appointment-of-3-more-trustees-4271528"
+   ]
+  },
+  {
+   "id": "startup-funding-2026",
+   "date": "2026-12-30",
+   "region": "India",
+   "sector": "Startups",
+   "title": "Indian startups raised $11.1bn in 2026, the most in four years",
+   "text": "Inc42 counts an 8% rise from 2025. Fintech led with $2.24bn and AI followed with $2.19bn, nearly four times its 2025 level. Buyouts and mergers rose to 106 from 81.",
+   "so": "The average round got smaller, so money is spread over more companies. More mergers mean more advisory work.",
+   "source": [
+    "Inc42",
+    "https://inc42.com/buzz/indian-startup-funding-climbs-to-four-year-high-of-11-1-bn-in-2026/"
+   ]
+  },
+  {
+   "id": "ipo-final-dec30",
+   "date": "2026-12-30",
+   "region": "India",
+   "sector": "IPOs",
+   "title": "Three main-board IPOs closed with bids of 6 to 12.5 times",
+   "text": "Shriram Food Industry drew 12.53 times, Transline Technologies 12.19 times and Oswal Cables 6.08 times. Large institutions bid only 1.64 times for Transline and 1.46 times for Oswal. All three are expected to list on 4 January.",
+   "so": "Demand in two of them came mostly from wealthy and retail investors, who may sell sooner than institutions.",
+   "source": [
+    "HDFC Sky",
+    "https://hdfcsky.com/news/shriram-food-industry-ipo-subscription-status-day-3-issue-subscribed-12-53-times"
+   ]
+  },
+  {
+   "id": "listings-dec30",
+   "date": "2026-12-30",
+   "region": "India",
+   "sector": "IPOs",
+   "title": "Sagar Defence ended its first day below its issue price",
+   "text": "It opened 7% higher at ₹105 but closed at ₹97.11, or 0.9% under the ₹98 issue price. Supreet Chemicals opened about 8% higher on the NSE and Krishna Buildspace about 2% higher.",
+   "so": "Sagar’s ₹3,409.50 crore issue was subscribed only 1.74 times, and thin demand showed on day one.",
+   "source": [
+    "Business Standard",
+    "https://www.business-standard.com/amp/markets/ipo/sagar-defence-stock-wipes-out-listing-gains-ends-nearly-1-lower-126123000859_1.html"
+   ]
+  },
+  {
+   "id": "moveinsync-drhp",
+   "date": "2026-12-30",
+   "region": "India",
+   "sector": "IPOs",
+   "title": "Office transport firm MoveInSync filed for an IPO",
+   "text": "It plans up to ₹320 crore of new shares, and holders will sell up to 2.86 crore shares. The Bengaluru company has 459 business customers in 33 countries.",
+   "so": "More software companies are lining up for 2027, even though the market is weak.",
+   "source": [
+    "airnews.in",
+    "https://www.airnews.in/articles/97a1ababf9-moveinsync-files-drhp-for-ipo-with-rs-320-cr-fresh-issue"
+   ]
+  },
+  {
+   "id": "ather-auric",
+   "date": "2026-12-30",
+   "region": "India",
+   "sector": "Auto",
+   "title": "Ather Energy began trial production at its second plant",
+   "text": "The factory in Maharashtra is designed for 5 lakh scooters a year at first. With an expansion due by the September 2027 quarter, Ather’s total capacity would reach about 11.4 lakh.",
+   "so": "New plants add fixed costs first. Profit depends on how fast sales fill them.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/markets/stocks/story/ather-energy-begins-trial-runs-at-maharashtra-plant-first-konarc-scooter-rolls-off-new-factory-576473-2026-12-30"
+   ]
+  },
+  {
+   "id": "irfc-ntpc-loans",
+   "date": "2026-12-30",
+   "region": "India",
+   "sector": "Infrastructure",
+   "title": "IRFC will lend ₹8,000 crore to two companies linked to NTPC",
+   "text": "Sinnar Thermal Power gets ₹5,000 crore and NTPC Mining ₹3,000 crore. IRFC had paid out ₹6,430 crore of it by 30 December.",
+   "so": "The railway lender is moving into power and mining, which widens its business beyond Indian Railways.",
+   "source": [
+    "PSU Watch",
+    "https://psuwatch.com/newsupdates/irfc-signs-rs-8000-crore-loan-agreements-with-ntpc-mining-sinnar-thermal-power"
+   ]
+  },
+  {
+   "id": "kaynes-low",
+   "date": "2026-12-30",
+   "region": "India",
+   "sector": "Industrials",
+   "title": "Kaynes Technology fell about 10% to a three-year low",
+   "text": "It touched ₹2,340 during the day on four times its normal volume. September quarter profit fell 62%, and two rating agencies withdrew their ratings after reaffirming them. Its cash cycle has stretched to 281 days.",
+   "so": "The order book is up 31%, but orders do not help much while cash is stuck with customers and in stock.",
+   "source": [
+    "Business Standard",
+    "https://www.business-standard.com/markets/news/volume-shocker-kaynes-tanks-10-on-trades-of-4-mn-shares-hits-3-year-low-126123000524_1.html"
+   ]
+  },
+  {
+   "id": "laurus-asm",
+   "date": "2026-12-30",
+   "region": "India",
+   "sector": "Pharma",
+   "title": "Laurus Labs fell about 8% after exchanges tightened trading rules on it",
+   "text": "The shares were placed under long-term surveillance, so buyers must pay the full amount up front. The stock is still up about 138% this year.",
+   "so": "Surveillance responds to sharp price moves. It is not a finding of wrongdoing.",
+   "source": [
+    "NewsBytes",
+    "https://www.newsbytesapp.com/news/business/laurus-labs-shares-fall-8-after-stage-i-asm-inclusion/tldr"
+   ]
+  },
+  {
+   "id": "tejas-77m",
+   "date": "2026-12-30",
+   "region": "India",
+   "sector": "Telecom",
+   "title": "Tejas Networks won a $77m order for 4G equipment abroad",
+   "text": "The customer was not named. Supply runs over three financial years starting in 2027–28.",
+   "so": "It is worth about ₹720 crore at the current exchange rate, but none of it will show in this year’s sales.",
+   "source": [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/tejas-networks-international-4g-order"
+   ]
+  },
+  {
+   "id": "adani-ports-10bn",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "Infrastructure",
+   "title": "Adani Ports plans to spend $10bn by 2030 on ports and acquisitions",
+   "text": "It wants to handle 1 billion tonnes of cargo a year by 2030, against about 600 million tonnes now. The plan was reported by the Financial Express from a group presentation.",
+   "so": "Purchases are part of the plan. It has already agreed to buy European storage firm Evos for €2.56bn including debt.",
+   "source": [
+    "Financial Express report, via ad-hoc-news",
+    "https://www.ad-hoc-news.de/boerse/news/corporate-news/adani-ports-stock-sets-usd-10-billion-expansion-plan-through-2030/70709367"
+   ]
+  },
+  {
+   "id": "solar-dec30",
+   "date": "2026-12-30",
+   "region": "India",
+   "sector": "Energy",
+   "title": "Three clean energy companies announced new plants and contracts",
+   "text": "Fujiyama Power opened a 2 GWh battery plant in Madhya Pradesh. Saatvik Green began making solar cells in Odisha. Juniper Green signed a 25-year contract with SJVN for a 300 MW project, worth about ₹265 crore a year.",
+   "so": "More of the solar supply chain is moving to India, while a long contract gives Juniper steady income.",
+   "source": [
+    "CNBC-TV18, via TradingView",
+    "https://www.tradingview.com/news/cnbctv:8f2e53cfa094b:0/"
+   ]
+  },
+  {
+   "id": "g-fed-minutes-dec30",
+   "date": "2026-12-30",
+   "region": "Global",
+   "sector": "Economy",
+   "title": "Almost all US Fed officials expect more rate rises",
+   "text": "Minutes of the 8–9 December meeting show a unanimous vote for a quarter-point rise to 4.00–4.25%. A couple of officials saw merit in half a point. Most said progress on inflation had stalled.",
+   "so": "Higher US rates can pull money out of India and weaken the rupee. The next decision is on 27 January.",
+   "source": [
+    "StockAnalysis",
+    "https://stockanalysis.com/news/fed-minutes-december-2026/"
+   ]
+  },
+  {
+   "id": "g-wall-dec30",
+   "date": "2026-12-30",
+   "region": "Global",
+   "sector": "Markets",
+   "title": "US shares fell about 1% and the Dow closed below 50,000",
+   "text": "The Dow lost 493 points to 49,962.51 and the S&P 500 fell 0.84%. Nvidia dropped 2.5%. Shares were already lower before the Fed minutes came out.",
+   "so": "Technology led the fall again. Indian IT and export shares often follow US moods.",
+   "source": [
+    "The Company Chronicle",
+    "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+   ]
+  },
+  {
+   "id": "g-brent-dec30",
+   "date": "2026-12-30",
+   "region": "Global",
+   "sector": "Energy",
+   "title": "Oil fell 2.6% after a surprise rise in US stocks",
+   "text": "Brent settled at $87.03. US crude stocks rose by almost 5 million barrels, the most since early August. New attacks on ships near Hormuz did not lift prices.",
+   "so": "Cheaper oil helps India’s import bill, but Brent is still up about 43% this year.",
+   "source": [
+    "The Circuitry",
+    "https://thecircuitry.to/article/brent-settles-at-8703-and-wti-at-7636-as-a-us-stock-build-hits-oil-myanhmu1"
+   ]
+  },
+  {
+   "id": "g-gemini-theft",
+   "date": "2026-12-30",
+   "region": "Global",
+   "sector": "IT",
+   "title": "Google told regulators that a hacker copied code from two Gemini 4 models",
+   "text": "The attacker used a weakness tied to an employee’s login on 24 and 25 December. Google says it saw no access to customer data. The filing does not say if the trained models were taken.",
+   "so": "Alphabet reported it as a material cyber incident, so AI code is now treated as an asset that can move a share price.",
+   "source": [
+    "The Company Chronicle",
+    "https://thecompanychronicle.com/story/google-gemini-4-code-stolen-8-k-item-1-05-alphabet-shares-december-30-2026"
+   ]
+  },
+  {
+   "id": "g-oracle-broadcom",
+   "date": "2026-12-30",
+   "region": "Global",
+   "sector": "IT",
+   "title": "Oracle will borrow nearly $16bn from Broadcom to buy chips for OpenAI",
+   "text": "The Information reports that Oracle may own the custom chips and lease them to OpenAI. A supplier lending to its own customer is unusual at this size.",
+   "so": "Risk is building up between a few AI companies. If OpenAI’s spending slows, both Oracle and Broadcom are exposed.",
+   "source": [
+    "The Information report, via Yahoo Finance",
+    "https://finance.yahoo.com/news/oracle-secures-16bn-broadcom-loan-105844653.html"
+   ]
+  },
+  {
+   "id": "g-rs-cyber",
+   "date": "2026-12-30",
+   "region": "Global",
+   "sector": "Industrials",
+   "title": "A cyber attack may cost RS Group up to £100m of sales",
+   "text": "The British industrial supplier’s shares fell 7.7%. It says the attack is contained and its websites are back, but profit this year will be hurt.",
+   "so": "Lost sales can cost more than the attack itself. Buyers now check cyber risk before a deal.",
+   "source": [
+    "MLQ",
+    "https://mlq.ai/news/stoxx-600-edges-up-into-year-end-as-rs-group-sinks-77-on-cyberattack/"
+   ]
+  },
+  {
+   "id": "g-kospi-2026",
+   "date": "2026-12-30",
+   "region": "Global",
+   "sector": "Markets",
+   "title": "South Korea’s Kospi ended 2026 up 22.9%, far below its June peak",
+   "text": "It fell 1.16% on the last day to 5,177.80 as chip makers dropped. It is 43.2% under its June record of 9,114.55.",
+   "so": "It shows how fast an AI-led rally can turn. The year still beat India, where the Nifty is down about 4%.",
+   "source": [
+    "Seoul Economic Daily",
+    "https://en.sedaily.com/market/2026/12/30/kospi-ends-2026-at-517780-after-topping-9000"
+   ]
+  },
   {
    "id": "fii-dec29",
    "date": "2026-12-29",
@@ -2530,6 +2898,152 @@
  ],
  "deals": [
   {
+   "id": "smfg-yes-bank",
+   "buyer": "SMBC (part of SMFG)",
+   "target": "Yes Bank (to about 62%)",
+   "usd": 7.5,
+   "value": "Up to ₹69,928 crore",
+   "date": "2026-12-30",
+   "region": "India",
+   "sector": "Banks",
+   "status": "Awaiting approvals",
+   "terms": "Up to ₹53,180 crore of cash for new shares (at least ₹16,000 crore) and 757.84 crore shares for SMBC’s four Indian branches, all at ₹22.10. A mandatory open offer for up to 26% is at the same price. Shareholders vote on 23 January 2027. It then needs the RBI, the government, the competition regulator and Japan’s regulator, within 15 months.",
+   "why": "SMBC gets control of a nationwide Indian bank instead of growing from four branches. Yes Bank’s net worth would more than double to about ₹1.2 lakh crore.",
+   "learn": "A primary deal pays the company, not the sellers. Here the cash goes into the bank, and only the open offer pays existing holders.",
+   "q": "SMBC pays ₹22.10 a share and Yes Bank’s book value is ₹17.0. What price to book is that?",
+   "a": "1.30 times. Divide ₹22.10 by ₹17.0. Its own branches are valued lower, at 1.18 times their net worth.",
+   "source": [
+    "Business Standard",
+    "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html"
+   ],
+   "advisers": "BofA Securities (Yes Bank); AZB & Partners, legal (Yes Bank)"
+  },
+  {
+   "id": "jsw-kpcl-jv",
+   "buyer": "JSW Energy",
+   "target": "Godhna power venture with KPCL (74%)",
+   "usd": 2.05,
+   "value": "₹19,200 crore project cost",
+   "date": "2026-12-30",
+   "region": "India",
+   "sector": "Energy",
+   "status": "Agreed",
+   "terms": "JSW Energy holds 74% and Karnataka’s state power company 26%. Debt funds 70% of the cost. JSW starts with ₹74 lakh. The company is not yet formed, and environmental clearance is pending.",
+   "why": "JSW gets land, water and coal links that the state already arranged. Karnataka gets a partner to fund and build.",
+   "learn": "Project finance: the plant’s own cash flow repays the debt, so lenders look at the power contract and fuel supply first.",
+   "q": "A ₹19,200 crore plant is funded 70% by debt. How much equity must a 74% owner put in?",
+   "a": "About ₹4,262 crore. Equity is 30%, or ₹5,760 crore, and 74% of that is JSW Energy’s share.",
+   "source": [
+    "The Bengaluru Live",
+    "https://thebengalurulive.com/kpcl-jsw-energy-joint-venture-agreement-1600-mw-godhna-chhattisgarh-thermal-plant-19200-crore-shivakumar/"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "dixon-hkc",
+   "buyer": "HKC Overseas",
+   "target": "Dixon Display Technologies (26%)",
+   "value": "Not disclosed",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "Industrials",
+   "status": "Called off",
+   "terms": "Signed in August 2025. HKC was to take 26% and Dixon keep 74%. Both agreed to end it because the remaining conditions were unlikely to be met by 31 December 2026.",
+   "why": "HKC would have shared the cost of making screens in India. Dixon says it will still get HKC’s support and will start alone.",
+   "learn": "Conditions precedent: a signed deal closes only when each condition is met. A long-stop date lets both sides walk away.",
+   "q": "A deal was signed and India approved it. Why did it still fail?",
+   "a": "It also needed Chinese approval. Every regulator with a say must clear a deal before the final date.",
+   "source": [
+    "YourStory",
+    "https://yourstory.com/2026/12/dixon-technologies-share-price-declines-following-jv-termination-with-chinese-firm"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "talbros-marelli",
+   "buyer": "Talbros Automotive",
+   "target": "Marelli Talbros Chassis Systems (50%)",
+   "usd": 0.016,
+   "value": "€15.22m (about ₹150 crore)",
+   "date": "2026-12-22",
+   "region": "India",
+   "sector": "Auto",
+   "status": "Proposed",
+   "terms": "A first agreement was approved on 22 December. Talbros would go from 50% to 100%. A share purchase agreement still has to be signed. No new Talbros shares will be issued.",
+   "why": "The venture supplies Maruti Suzuki and Tata, and its sales rose 49% in the last half year.",
+   "learn": "Buying out a partner: the buyer already knows the business, so there is less risk than in a new purchase.",
+   "q": "Talbros pays ₹150 crore for half of a company that earned ₹35.13 crore. What multiple of profit is that?",
+   "a": "About 8.5 times. ₹150 crore for 50% implies ₹300 crore for all of it, divided by ₹35.13 crore.",
+   "source": [
+    "DSIJ",
+    "https://insights.dsij.in/dsijarticledetail/talbros-approves-rs-150-crore-plan-to-buy-marellis-chassis-jv-stake-shares-rise-nearly-14-per-cent"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "aurobindo-lightning",
+   "buyer": "Aurobindo Pharma",
+   "target": "Lightning Intermediate I (70%)",
+   "usd": 0.1225,
+   "value": "Up to $122.5m",
+   "date": "2026-12-18",
+   "region": "India",
+   "sector": "Pharma",
+   "status": "Completed",
+   "terms": "$115.5m plus a $7m milestone payment, from Aurobindo’s own cash. The whole business is valued at $165m. The seller, Gauge Capital, keeps 30% and can sell it to Aurobindo later at a fixed 6% yearly return.",
+   "why": "It brings a US vitamins and supplements business with an EBITDA margin of about 34%.",
+   "learn": "Put option: the seller has the right to sell the rest later, so the buyer should treat it as a likely future payment.",
+   "q": "Lightning is valued at $165m, has revenue of $83.4m and an EBITDA margin of about 34%. What is EV/EBITDA?",
+   "a": "About 5.8 times. EBITDA is roughly $28.4m, and $165m divided by that is 5.8.",
+   "source": [
+    "Choice",
+    "https://choiceindia.com/news/aurobindo-pharma-lightning-intermediate-acquisition"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "melrose-advent-bain",
+   "buyer": "Advent and Bain Capital",
+   "target": "Melrose Industries",
+   "usd": 11,
+   "value": "Up to 705.4p a share (about £8.8bn)",
+   "date": "2026-12-09",
+   "region": "Global",
+   "sector": "Industrials",
+   "status": "Proposed",
+   "terms": "700p in cash and a dividend of up to 5.4p. The board would be minded to back a firm offer. The two must bid or walk away by 5 pm London time on 6 January. Germany’s MTU is also weighing an offer, with a deadline of 15 January.",
+   "why": "Melrose owns GKN Aerospace, which supplies aircraft and engine makers during a period of strong demand.",
+   "learn": "Under UK rules a named bidder gets 28 days to make a firm offer or leave, unless the target asks for more time.",
+   "q": "Melrose traded at 691.8p against an offer of up to 705.4p. What does the small gap suggest?",
+   "a": "The market expects a deal and sees a chance of a higher bid. A wide gap would show doubt.",
+   "source": [
+    "Admiral Markets",
+    "https://admiralmarkets.com/analytics/traders-blog/melrose-takeover-bid-advent-bain-deadline"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "adani-ports-evos",
+   "buyer": "Adani Ports",
+   "target": "Evos",
+   "usd": 2.86,
+   "value": "€2.56bn including debt",
+   "date": "2026-11-05",
+   "region": "India",
+   "sector": "Infrastructure",
+   "status": "Awaiting approvals",
+   "terms": "All cash for 100%, bought from Igneo Infrastructure Partners. The equity is worth €1.18bn. MUFG has committed up to €2.8bn of debt. It needs regulatory approval and a works council consultation.",
+   "why": "It adds eight liquid storage terminals in Europe and moves Adani Ports towards its target of 1 billion tonnes of cargo.",
+   "learn": "Enterprise value counts the target’s debt. Equity value is what the shareholders receive.",
+   "q": "Evos has an enterprise value of €2.56bn and an equity value of €1.18bn. What explains the gap?",
+   "a": "Net debt and similar claims of about €1.38bn, which the buyer takes on or repays.",
+   "source": [
+    "Baird Maritime",
+    "https://www.bairdmaritime.com/shipping/ports/adani-ports-agrees-evos-acquisition"
+   ],
+   "advisers": ""
+  },
+  {
    "id": "pw-smartschool-deal",
    "buyer": "PhysicsWallah",
    "target": "SmartSchool (up to 65.85%)",
@@ -2820,27 +3334,6 @@
    "source": [
     "Deccan Herald",
     "https://www.deccanherald.com/business/startups/bounce-raises-rs-250-crore-eicher-motors-to-acquire-48-stake-4265411"
-   ],
-   "advisers": ""
-  },
-  {
-   "id": "smfg-yes-bank",
-   "buyer": "SMFG",
-   "target": "Yes Bank",
-   "usd": 4.3,
-   "value": "Up to ₹40,000 crore of new capital",
-   "date": "2026-12-25",
-   "region": "India",
-   "sector": "Banks",
-   "status": "Reported",
-   "terms": "SMFG holds 24.99%. On 28 December it confirmed that it is considering more shares, without giving a size. Reports speak of a stake of 51% to about 60%, new capital and an open offer for 26%. Yes Bank’s board meets on 30 December to consider raising equity.",
-   "why": "SMFG plans to turn its Indian branches into a local subsidiary by March 2027 and then merge its Indian business with Yes Bank.",
-   "learn": "In India, a buyer that crosses 25% of a listed company must offer to buy at least another 26% from the public.",
-   "q": "SMFG already holds almost 25% of Yes Bank. Why does buying more trigger an open offer?",
-   "a": "Crossing 25% of a listed Indian company requires an offer for at least another 26%, so small holders can also sell.",
-   "source": [
-    "Business Today",
-    "https://www.businesstoday.in/markets/stocks/story/yes-bank-shares-up-15-in-a-week-board-meeting-date-agenda-why-stock-is-buzzing-576095-2026-12-29"
    ],
    "advisers": ""
   },
@@ -3397,9 +3890,9 @@
    "id": "pharma",
    "name": "Pharma and hospitals",
    "index": "Nifty Pharma",
-   "day": 0.54,
-   "month": 11.3,
-   "year": 38.3,
+   "day": -0.25,
+   "month": 8.8,
+   "year": 39.0,
    "tags": [
     "Pharma"
    ],
@@ -3412,9 +3905,9 @@
    "id": "psu",
    "name": "State-run banks",
    "index": "Nifty PSU Bank",
-   "day": -1.49,
-   "month": -3.5,
-   "year": 11.1,
+   "day": -0.07,
+   "month": -2.4,
+   "year": 11.8,
    "tags": [
     "Banks"
    ],
@@ -3427,9 +3920,9 @@
    "id": "bank",
    "name": "Banks and NBFCs",
    "index": "Nifty Bank",
-   "day": -0.86,
+   "day": -0.31,
    "month": 0.6,
-   "year": 6.4,
+   "year": 7.4,
    "tags": [
     "Banks"
    ],
@@ -3442,9 +3935,9 @@
    "id": "metal",
    "name": "Metals and mining",
    "index": "Nifty Metal",
-   "day": -0.63,
-   "month": -3.5,
-   "year": 6.2,
+   "day": -2.24,
+   "month": -4.1,
+   "year": 5.4,
    "tags": [
     "Metals"
    ],
@@ -3457,9 +3950,9 @@
    "id": "realty",
    "name": "Real estate and cement",
    "index": "Nifty Realty",
-   "day": -0.86,
-   "month": -2.8,
-   "year": 3.5,
+   "day": 0.04,
+   "month": -3.6,
+   "year": 4.6,
    "tags": [
     "Real estate"
    ],
@@ -3472,9 +3965,9 @@
    "id": "energy",
    "name": "Energy and power",
    "index": "Nifty Energy",
-   "day": -0.41,
-   "month": -1.6,
-   "year": 2.7,
+   "day": -1.15,
+   "month": -2.0,
+   "year": 3.3,
    "tags": [
     "Energy"
    ],
@@ -3487,9 +3980,9 @@
    "id": "auto",
    "name": "Auto",
    "index": "Nifty Auto",
-   "day": -0.1,
-   "month": -2.0,
-   "year": 0.1,
+   "day": -0.83,
+   "month": -0.8,
+   "year": 0.9,
    "tags": [
     "Auto"
    ],
@@ -3502,9 +3995,9 @@
    "id": "fmcg",
    "name": "FMCG and consumer",
    "index": "Nifty FMCG",
-   "day": -0.35,
-   "month": -1.5,
-   "year": -13.7,
+   "day": -1.81,
+   "month": -3.0,
+   "year": -13.5,
    "tags": [
     "FMCG"
    ],
@@ -3517,9 +4010,9 @@
    "id": "it",
    "name": "IT services",
    "index": "Nifty IT",
-   "day": -0.37,
-   "month": -0.8,
-   "year": -19.0,
+   "day": -0.01,
+   "month": -2.7,
+   "year": -17.4,
    "tags": [
     "IT"
    ],
@@ -3529,7 +4022,7 @@
    "a": "Revenue is mostly in foreign currency and many costs are in rupees, so margins tend to improve."
   }
  ],
- "sectorsNote": "One-day moves are for 29 December. One-month and one-year moves run to 24 December 2026.",
+ "sectorsNote": "One-day moves are for 30 December. One-month and one-year moves run to 28 December 2026.",
  "sectorsSources": [
   [
    "SectorAlpha",
@@ -3537,78 +4030,82 @@
   ],
   [
    "Marketcalls",
-   "https://www.marketcalls.in/futures-and-options/post-market-report-29-december-2026.html"
+   "https://www.marketcalls.in/futures-and-options/post-market-report-30-december-2026.html"
+  ],
+  [
+   "Univest, for Nifty Bank",
+   "https://univest.in/blogs/stock-market-closing-today-sensex-falls-636-points-81546-nifty-ends-25079-metals-pharma-smallcaps-drag-closing-bell-30-december-2026"
   ]
  ],
  "us": [
   [
    "Energy",
-   0.35,
+   1.3,
    3.0,
    45.2
   ],
   [
    "Health care",
-   -0.07,
+   0.2,
    -1.0,
    18.5
   ],
   [
    "Consumer staples",
-   0.31,
+   -0.06,
    -2.7,
    17.4
   ],
   [
    "Technology",
-   -0.13,
+   -0.62,
    4.0,
    14.6
   ],
   [
    "Real estate",
-   0.02,
+   -0.69,
    2.6,
    14.2
   ],
   [
    "Materials",
-   0.28,
+   0.22,
    -3.4,
    11.6
   ],
   [
    "Industrials",
-   0.0,
+   -0.31,
    2.5,
    9.0
   ],
   [
    "Utilities",
-   -0.14,
+   -0.09,
    0.5,
    4.7
   ],
   [
    "Financials",
-   -0.21,
+   -0.02,
    -1.7,
    2.8
   ],
   [
    "Communication services",
-   -0.87,
+   -0.84,
    8.3,
    -0.4
   ],
   [
    "Consumer discretionary",
-   -0.42,
+   -0.08,
    -1.1,
    -1.2
   ]
  ],
- "usNote": "Sector ETFs to the 28 December close.",
+ "usNote": "Sector ETFs to the 29 December close.",
  "usSource": [
   "ChartRow",
   "https://chartrow.com/sp500/sector-performance"
@@ -4037,6 +4534,110 @@
  ],
  "signals": [
   {
+   "id": "yes-bank-smbc-terms",
+   "date": "2026-12-30",
+   "company": "Yes Bank",
+   "region": "India",
+   "sector": "Banks",
+   "type": "Takeover",
+   "title": "SMBC’s price of ₹22.10 may now act as an anchor for Yes Bank’s shares",
+   "fact": "SMBC will pay ₹22.10 for up to 2,406.33 crore new shares and receive 757.84 crore more for its Indian branches. An open offer for up to 26% is at the same price. SMBC’s stake may not exceed 74%.",
+   "move": "Closed 3.82% higher at ₹22.02 on 30 December, just under the offer price.",
+   "shares": "The number of shares may roughly double, so profit per share may fall until the new money is lent out. The open offer may support the price near ₹22.10, but it opens only if the deal moves ahead.",
+   "deal": "SBI holds 10.78% and Advent 8.49%. They may use the open offer to leave. SMBC can walk away if it cannot reach the minimum stake.",
+   "tilt": "Mixed",
+   "check": [
+    "The shareholder vote on 23 January 2027.",
+    "RBI approval, and any condition on voting rights, which are capped at 26% in Indian banks.",
+    "The Supreme Court review on ₹8,415 crore of AT1 bonds, which could cut core capital by about 2.5 percentage points."
+   ],
+   "sources": [
+    [
+     "Business Standard",
+     "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html"
+    ],
+    [
+     "Kotak Neo",
+     "https://www.kotakneo.com/news/stocks/yes-bank-share-price-rises-1-6-percent-as-board-approves-53180-crore-smbc-investment-open-offer-at-22-10/"
+    ],
+    [
+     "Business Standard, on the bonds",
+     "https://www.business-standard.com/companies/news/yes-bank-seeks-sc-review-of-ruling-on-8-415-crore-at-1-bond-write-down-126111301764_1.html"
+    ]
+   ],
+   "q": "A bank nearly doubles its share count at 1.3 times book value. What happens to book value per share?",
+   "a": "It rises, because the new shares are sold above book. Return on equity usually falls first, as the new capital takes time to earn.",
+   "outcome": null
+  },
+  {
+   "id": "patanjali-buyback-hold",
+   "date": "2026-12-30",
+   "company": "Patanjali Foods",
+   "region": "India",
+   "sector": "FMCG",
+   "type": "Buyback",
+   "title": "Patanjali Foods lost about a quarter of its value while its buyback is on hold",
+   "fact": "The board approved a buyback of up to ₹965 crore at no more than ₹400 a share on 16 December, then put it on hold because of sharp price moves. It meets on 4 January to consider new terms.",
+   "move": "Closed 23.92% lower at ₹229 on 30 December. It fell as much as 26% during the day, its steepest one-day fall.",
+   "shares": "The new terms may set a lower price ceiling, and the shares may stay volatile until then. No company news explained the size of the fall.",
+   "deal": "A lower price makes a buyback cheaper for the company, but a cancelled one may hurt trust in the board.",
+   "tilt": "Cautious",
+   "check": [
+    "The new terms on 4 January 2027.",
+    "Any filing that explains the fall, such as a large sale or pledged shares.",
+    "Whether the promoters buy or sell."
+   ],
+   "sources": [
+    [
+     "Business Today",
+     "https://www.businesstoday.in/markets/stocks/story/patanjali-foods-shares-plunge-26-as-buyback-uncertainty-weighs-on-investor-sentiment-576409-2026-12-30"
+    ],
+    [
+     "Multibagg",
+     "https://www.multibagg.ai/market-pulse/articles/top-losers-india-today-2026-12-30"
+    ]
+   ],
+   "q": "A company sets a buyback ceiling of ₹400 while its shares trade at ₹229. Does a holder get ₹400?",
+   "a": "No. In an open-market buyback the company buys at the market price. The ceiling is only the most it may pay.",
+   "outcome": null
+  },
+  {
+   "id": "dixon-hkc-end",
+   "date": "2026-12-30",
+   "company": "Dixon Technologies",
+   "region": "India",
+   "sector": "Industrials",
+   "type": "Change of plan",
+   "title": "Dixon will build its display business without its Chinese partner",
+   "fact": "Dixon and HKC ended a pact under which HKC would own 26% of the display unit. Dixon says its sales and margin plans are unchanged and that production is still due to start in March 2027.",
+   "move": "Fell about 12% during the day and closed 5.9% lower at ₹11,400 on the BSE on 30 December.",
+   "shares": "Dixon keeps all of the profit but also pays the whole capital cost. The recovery from the day’s low may mean the call with investors helped.",
+   "deal": "It may look for another technology partner. Chinese approval may now be seen as a risk in similar ventures.",
+   "tilt": "Mixed",
+   "check": [
+    "Whether production starts in March 2027.",
+    "The capital cost that Dixon must now carry alone.",
+    "Whether machinery from China arrives on time."
+   ],
+   "sources": [
+    [
+     "YourStory",
+     "https://yourstory.com/2026/12/dixon-technologies-share-price-declines-following-jv-termination-with-chinese-firm"
+    ],
+    [
+     "Business Today",
+     "https://www.businesstoday.in/markets/stocks/story/dixon-technologies-concall-details-post-calling-off-jv-with-hkc-corporation-576320-2026-12-30"
+    ],
+    [
+     "Marketcalls",
+     "https://www.marketcalls.in/futures-and-options/post-market-report-30-december-2026.html"
+    ]
+   ],
+   "q": "A joint venture partner with 26% leaves before closing. Name one gain and one cost for the other side.",
+   "a": "Gain: it keeps 100% of the profit. Cost: it must fund the partner’s share and may lose some know-how.",
+   "outcome": null
+  },
+  {
    "id": "solar-export-orders",
    "date": "2026-12-29",
    "company": "Solar Industries",
@@ -4098,11 +4699,15 @@
     [
      "Business Upturn",
      "https://businessupturn.com/business/waaree-energies-announces-capital-expenditure-joint-venture-and-sale-of-equity-stake/"
+    ],
+    [
+     "Screener",
+     "https://www.screener.in/company/WAAREEENER/consolidated/"
     ]
    ],
    "q": "A company cancels a large plant and buys 26% of a smaller one. Name one gain and one cost.",
    "a": "Gain: it frees capital for other uses. Cost: it depends on a partner for supply and earns only 26% of the profit.",
-   "outcome": null
+   "outcome": "30 December 2026: The first check is settled. The shares closed 2.75% lower at ₹1,863, near their lowest level in a year."
   },
   {
    "id": "hubtown-investigation",
@@ -4446,11 +5051,15 @@
     [
      "Finology",
      "https://ticker.finology.in/discover/market-update/stock-market-today-28-december-2026"
+    ],
+    [
+     "Business Standard",
+     "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html"
     ]
    ],
    "q": "A buyer plans to put new capital into a bank and also make an open offer. How do the two affect existing holders?",
    "a": "New capital strengthens the bank but dilutes them. The open offer lets them sell at a set price. The two prices decide which matters more.",
-   "outcome": "28 December 2026: The first check is settled. Yes Bank’s filing of 27 December says its board will consider raising equity on 30 December. SMFG confirmed it is considering more shares, but gave no size or price. The shares closed 7.67% higher at ₹21.20."
+   "outcome": "28 December 2026: The first check is settled. Yes Bank’s filing of 27 December says its board will consider raising equity on 30 December. SMFG confirmed it is considering more shares, but gave no size or price. The shares closed 7.67% higher at ₹21.20. 30 December 2026: The second check is settled. SMBC will pay ₹22.10 a share, both for new shares and in the open offer, for a stake of about 62%. The shares closed at ₹22.02."
   },
   {
    "id": "drreddy-ceo-exit",
@@ -5160,6 +5769,6 @@
    "https://www.bseindia.com/corporates/ann.html"
   ]
  ],
- "updated": "2026-12-30T07:16:52+05:30",
+ "updated": "2026-12-31T07:18:08+05:30",
  "archive": {}
 }

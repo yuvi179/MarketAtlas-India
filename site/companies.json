@@ -15,9 +15,9 @@
    "unit": "crore",
    "quote": {
     "price": "1,230",
-    "change": "+0.13%",
-    "date": "2026-12-28",
-    "url": "https://univest.in/blogs/stock-market-prediction-for-tomorrow-29-december-2026"
+    "change": "+1.55%",
+    "date": "2026-12-31",
+    "url": "https://www.multibagg.ai/market-pulse/articles/top-traded-value-india-today-2026-12-31"
    },
    "stats": [
     {
@@ -235,10 +235,10 @@
    "currency": "₹",
    "unit": "crore",
    "quote": {
-    "price": "2,492",
-    "change": "+0.71%",
-    "date": "2026-12-28",
-    "url": "https://univest.in/blogs/stock-market-prediction-for-tomorrow-29-december-2026"
+    "price": "2,519",
+    "change": "+3.56%",
+    "date": "2026-12-31",
+    "url": "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
    },
    "stats": [
     {
@@ -480,10 +480,10 @@
    "currency": "₹",
    "unit": "crore",
    "quote": {
-    "price": "858",
-    "change": "−0.26%",
-    "date": "2026-12-28",
-    "url": "https://univest.in/blogs/stock-market-prediction-for-tomorrow-29-december-2026"
+    "price": "847",
+    "change": "+1.73%",
+    "date": "2026-12-31",
+    "url": "https://www.multibagg.ai/market-pulse/articles/top-traded-value-india-today-2026-12-31"
    },
    "stats": [
     {
@@ -930,10 +930,10 @@
    "currency": "₹",
    "unit": "crore",
    "quote": {
-    "price": "2,149",
-    "change": "+0.87%",
-    "date": "2026-12-28",
-    "url": "https://univest.in/blogs/stock-market-prediction-for-tomorrow-29-december-2026"
+    "price": "2,136",
+    "change": "−3.18%",
+    "date": "2026-12-31",
+    "url": "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
    },
    "stats": [
     {
@@ -1181,10 +1181,10 @@
    "currency": "₹",
    "unit": "crore",
    "quote": {
-    "price": "22.02",
-    "change": "+3.82%",
-    "date": "2026-12-30",
-    "url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-december-2026.html"
+    "price": "21.02",
+    "change": "−4.54%",
+    "date": "2026-12-31",
+    "url": "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
    },
    "stats": [
     {
@@ -2468,10 +2468,10 @@
    "currency": "₹",
    "unit": "crore",
    "quote": {
-    "price": "4,229",
-    "change": "+0.32% at midday",
-    "date": "2026-12-28",
-    "url": "https://www.screener.in/company/LT/consolidated/"
+    "price": "4,200",
+    "change": "+0.30%",
+    "date": "2026-12-31",
+    "url": "https://www.indmoney.com/stocks/larsen-and-toubro-ltd-share-price"
    },
    "stats": [
     {
@@ -2939,6 +2939,249 @@
    "sectors": [
     "Defence",
     "Chemicals"
+   ]
+  },
+  "srca": [],
+  "srcb": [],
+  "srcc": []
+ },
+ {
+  "q": "Petronet LNG",
+  "at": "2027-01-01T07:16:56+05:30",
+  "a": {
+   "found": true,
+   "name": "Petronet LNG Limited",
+   "short": "Petronet LNG",
+   "ticker": "PETRONET",
+   "exchange": "NSE",
+   "country": "India",
+   "sector": "Energy",
+   "about": "India’s largest importer of liquefied natural gas. Its terminals at Dahej and Kochi turn the liquid back into gas for companies such as GAIL, Indian Oil and BPCL.",
+   "currency": "₹",
+   "unit": "crore",
+   "quote": {
+    "price": "337",
+    "change": "+0.55%",
+    "date": "2026-12-31",
+    "url": "https://www.screener.in/company/PETRONET/consolidated/"
+   },
+   "stats": [
+    {
+     "label": "Market value",
+     "value": "₹50,542 crore",
+     "period": "31 Dec 2026",
+     "url": "https://www.screener.in/company/PETRONET/consolidated/"
+    },
+    {
+     "label": "P/E",
+     "value": "10.9",
+     "period": "31 Dec 2026",
+     "url": "https://www.screener.in/company/PETRONET/consolidated/"
+    },
+    {
+     "label": "Price to book",
+     "value": "2.1",
+     "period": "31 Dec 2026",
+     "url": "https://www.screener.in/company/PETRONET/consolidated/"
+    },
+    {
+     "label": "Return on equity",
+     "value": "18.4%",
+     "period": "Latest on Screener",
+     "url": "https://www.screener.in/company/PETRONET/consolidated/"
+    },
+    {
+     "label": "Dividend yield",
+     "value": "2.97%",
+     "period": "31 Dec 2026",
+     "url": "https://www.screener.in/company/PETRONET/consolidated/"
+    },
+    {
+     "label": "Dahej terminal use",
+     "value": "91.9%",
+     "period": "FY26",
+     "url": "https://www.indiainfoline.com/company/petronet-lng-ltd/reports/directors-report"
+    },
+    {
+     "label": "Dahej capacity",
+     "value": "22.5 million tonnes a year",
+     "period": "March 2026",
+     "url": "https://www.indiainfoline.com/company/petronet-lng-ltd/reports/directors-report"
+    },
+    {
+     "label": "52-week range",
+     "value": "₹235 to ₹353",
+     "period": "31 Dec 2026",
+     "url": "https://www.screener.in/company/PETRONET/consolidated/"
+    }
+   ],
+   "years": [
+    {
+     "period": "FY22",
+     "revenue": 43169,
+     "profit": 3438,
+     "url": "https://www.screener.in/company/PETRONET/consolidated/"
+    },
+    {
+     "period": "FY23",
+     "revenue": 59899,
+     "profit": 3326,
+     "url": "https://www.screener.in/company/PETRONET/consolidated/"
+    },
+    {
+     "period": "FY24",
+     "revenue": 52729,
+     "profit": 3652,
+     "url": "https://www.screener.in/company/PETRONET/consolidated/"
+    },
+    {
+     "period": "FY25",
+     "revenue": 50982,
+     "profit": 3973,
+     "url": "https://www.screener.in/company/PETRONET/consolidated/"
+    },
+    {
+     "period": "FY26",
+     "revenue": 43495,
+     "profit": 3913,
+     "url": "https://www.screener.in/company/PETRONET/consolidated/"
+    }
+   ],
+   "quarter": {
+    "period": "July to September 2026",
+    "revenue": "₹7,202 crore",
+    "revenueGrowth": "−35% from a year earlier",
+    "profit": "₹1,256 crore",
+    "profitGrowth": "+51% from a year earlier",
+    "url": "https://www.screener.in/company/PETRONET/consolidated/"
+   },
+   "peers": []
+  },
+  "b": {
+   "name": "Petronet LNG Limited",
+   "ticker": "PETRONET",
+   "news": [
+    {
+     "date": "2026-12-31",
+     "title": "It renewed force majeure notices to its main buyers",
+     "text": "Qatar’s loadings stay disrupted. Petronet has not been told its volumes for January 2027.",
+     "so": "It protects Petronet from penalties but does not replace the lost gas.",
+     "url": "https://www.bairdmaritime.com/shipping/tankers/gas/indias-top-lng-importer-renews-force-majeure-on-gas-supplies-as-shipping-disruption-persists"
+    },
+    {
+     "date": "2026-12-14",
+     "title": "QatarEnergy cut its 2027 supply by a third",
+     "text": "The contract is for 7.5 million tonnes a year and runs to 2048. Qatar blamed damage to its plants.",
+     "so": "Customers may turn to spot cargoes, which Petronet’s terminals can still handle for a fee.",
+     "url": "https://www.business-standard.com/companies/news/petronet-lng-s-qatar-supply-contract-faces-33-volume-reduction-for-2027-126121400968_1.html"
+    },
+    {
+     "date": "2026-11-02",
+     "title": "It declared an interim dividend of ₹7 a share",
+     "text": "Standalone profit for the September quarter was ₹1,235 crore on revenue of ₹7,200 crore.",
+     "so": "Profit held up even though far less gas came from Qatar.",
+     "url": "https://indianmasterminds.com/news/petronet-lng-q2-fy27-results-1235-crore-profit-7-rupee-interim-dividend-247607/"
+    }
+   ],
+   "report": {
+    "year": "FY26",
+    "points": [
+     "Turnover fell 15% to ₹43,495 crore and standalone profit fell 2% to ₹3,843 crore.",
+     "Dahej ran at 91.9% of capacity, and its capacity rose from 17.5 to 22.5 million tonnes a year in March 2026.",
+     "Kochi ran at only 26.3%, which was still its best since 2013.",
+     "It is building a ₹20,685 crore petrochemical complex at Dahej, about 39% complete in July 2026."
+    ],
+    "watch": "The petrochemical project is funded with a ₹12,000 crore loan and is a new business for the company.",
+    "url": "https://www.indiainfoline.com/company/petronet-lng-ltd/reports/directors-report"
+   },
+   "deals": [],
+   "upcoming": [],
+   "risks": [
+    "Its main supply contract depends on Qatar and on ships passing the Strait of Hormuz.",
+    "The petrochemical complex costs over 40% of the company’s market value.",
+    "Its largest customers are also linked to its promoters, which can limit the fees it charges."
+   ],
+   "cards": [
+    {
+     "q": "Petronet’s revenue fell 15% in FY26 but profit fell only 2%. Why?",
+     "a": "Revenue includes the cost of gas, which it mostly passes on. Profit comes mainly from handling fees."
+    },
+    {
+     "q": "What is force majeure?",
+     "a": "A contract term that excuses a party when an event outside its control, such as war, stops it from performing."
+    },
+    {
+     "q": "Petronet trades at about 11 times earnings. Why might that be low?",
+     "a": "Investors may doubt Qatari supply and the return on its ₹20,685 crore petrochemical project."
+    }
+   ]
+  },
+  "c": {
+   "name": "Petronet LNG Limited",
+   "ticker": "PETRONET",
+   "industry": "Indian gas import terminals",
+   "summary": "It has the largest import terminal in India. Rivals run their own terminals, and some of its customers also compete in gas marketing.",
+   "competitors": [
+    {
+     "name": "GAIL (India)",
+     "listed": true,
+     "ticker": "GAIL",
+     "country": "India",
+     "overlap": "Gas pipelines, marketing and an import terminal at Dabhol. Also a customer and promoter",
+     "revenue": null,
+     "profit": null,
+     "value": "₹1,19,838 crore",
+     "valueNote": "market value, 31 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/PETRONET/consolidated/"
+    },
+    {
+     "name": "Aegis Vopak Terminals",
+     "listed": true,
+     "ticker": "AEGISVOPAK",
+     "country": "India",
+     "overlap": "Storage terminals for gas and liquids at ports",
+     "revenue": null,
+     "profit": null,
+     "value": "₹34,542 crore",
+     "valueNote": "market value, 31 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/PETRONET/consolidated/"
+    },
+    {
+     "name": "Indraprastha Gas",
+     "listed": true,
+     "ticker": "IGL",
+     "country": "India",
+     "overlap": "City gas supply, which uses imported gas",
+     "revenue": null,
+     "profit": null,
+     "value": "₹19,741 crore",
+     "valueNote": "market value, 31 Dec 2026",
+     "valueUrl": "https://www.screener.in/company/PETRONET/consolidated/"
+    },
+    {
+     "name": "Shell Energy India",
+     "listed": false,
+     "ticker": null,
+     "country": "India",
+     "overlap": "Runs the import terminal at Hazira",
+     "revenue": null,
+     "profit": null,
+     "value": null
+    },
+    {
+     "name": "Dhamra LNG Terminal",
+     "listed": false,
+     "ticker": null,
+     "country": "India",
+     "overlap": "Import terminal in Odisha, owned by Adani and TotalEnergies",
+     "revenue": null,
+     "profit": null,
+     "value": null
+    }
+   ],
+   "news": [],
+   "sectors": [
+    "Energy"
    ]
   },
   "srca": [],

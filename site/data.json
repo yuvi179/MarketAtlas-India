@@ -1,42 +1,42 @@
 {
- "edition": "2026-12-30",
- "headline": "Japan’s SMBC will take control of Yes Bank as the Nifty falls to 25,079",
+ "edition": "2026-12-31",
+ "headline": "The Sensex gained 703 points, but 2026 was its first losing year in 11",
  "figures": [
   {
    "name": "Nifty 50",
-   "value": "25,078.65",
-   "move": "−0.78%",
+   "value": "25,309.90",
+   "move": "+0.92%",
    "source": [
-    "HDFC Sky",
-    "https://hdfcsky.com/news/market-close-report-today-december-30-2026-sensex-nifty-plunge-as-oil-fails-to-inspire-initial-gains"
+    "Kotak Neo",
+    "https://www.kotakneo.com/news/market-news/closing-bell-31-december-2026-sensex-jumps-703-points-and-nifty-50-crosses-25300-as-market-ends-2026-on-a-strong-note/"
    ]
   },
   {
    "name": "Sensex",
-   "value": "81,546.42",
-   "move": "−0.77%",
+   "value": "82,249.19",
+   "move": "+0.86%",
    "source": [
-    "HDFC Sky",
-    "https://hdfcsky.com/news/market-close-report-today-december-30-2026-sensex-nifty-plunge-as-oil-fails-to-inspire-initial-gains"
+    "Kotak Neo",
+    "https://www.kotakneo.com/news/market-news/closing-bell-31-december-2026-sensex-jumps-703-points-and-nifty-50-crosses-25300-as-market-ends-2026-on-a-strong-note/"
    ]
   },
   {
    "name": "Rupees per dollar",
-   "value": "93.67",
-   "move": "from 93.57",
+   "value": "93.46",
+   "move": "from 93.67",
    "source": [
-    "HDFC Sky",
-    "https://hdfcsky.com/news/market-close-report-today-december-30-2026-sensex-nifty-plunge-as-oil-fails-to-inspire-initial-gains"
+    "Kotak Neo",
+    "https://www.kotakneo.com/news/market-news/closing-bell-31-december-2026-sensex-jumps-703-points-and-nifty-50-crosses-25300-as-market-ends-2026-on-a-strong-note/"
    ]
   },
   {
    "name": "Brent crude",
-   "value": "$87.03",
-   "move": "−2.62%",
-   "note": "30 December settlement",
+   "value": "$90.33",
+   "move": "+7.13%",
+   "note": "31 December settlement, March contract",
    "source": [
-    "The Circuitry",
-    "https://thecircuitry.to/article/brent-settles-at-8703-and-wti-at-7636-as-a-us-stock-build-hits-oil-myanhmu1"
+    "StockTitan",
+    "https://stocktitan.net/articles/stock-market-today-live-december-31-2026"
    ]
   },
   {
@@ -62,83 +62,93 @@
   "title": "One-day move by Nifty sector index",
   "rows": [
    [
-    "Oil & Gas",
-    0.26
+    "Metal",
+    2.15
    ],
    [
     "Realty",
-    0.04
-   ],
-   [
-    "IT",
-    -0.01
-   ],
-   [
-    "PSU Bank",
-    -0.07
-   ],
-   [
-    "Pharma",
-    -0.25
-   ],
-   [
-    "Media",
-    -0.69
+    1.98
    ],
    [
     "Auto",
-    -0.83
-   ],
-   [
-    "Private Bank",
-    -0.87
-   ],
-   [
-    "Energy",
-    -1.15
+    1.46
    ],
    [
     "Financial Services",
-    -1.46
+    1.29
+   ],
+   [
+    "Energy",
+    1.17
    ],
    [
     "FMCG",
-    -1.81
+    1.12
    ],
    [
-    "Metal",
-    -2.24
+    "IT",
+    1.09
+   ],
+   [
+    "Private Bank",
+    1.02
+   ],
+   [
+    "Oil & Gas",
+    0.55
+   ],
+   [
+    "Media",
+    0.23
+   ],
+   [
+    "PSU Bank",
+    0.06
+   ],
+   [
+    "Pharma",
+    -1.05
    ]
   ],
   "source": [
    "Marketcalls",
-   "https://www.marketcalls.in/futures-and-options/post-market-report-30-december-2026.html"
+   "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
   ]
  },
- "flows": "On Wednesday, foreign investors sold ₹369 crore of Indian shares, ending two days of buying. Domestic institutions bought ₹2,479 crore (provisional).",
+ "flows": "On Thursday, foreign investors bought ₹1,493 crore of Indian shares and domestic institutions bought ₹1,283 crore (provisional).",
  "flowsSource": [
-  "airnews.in",
-  "https://www.airnews.in/articles/2c0b8256e1-fiis-sell-369-08-crore-on-dec-30-diis-buy-2-479-38-crore"
+  "The Reader",
+  "https://thereader.ai/news/market/fiis-diis-turn-net-buyers-on-last-trading-day-of-2026-foreign-investors-pump-in-1493-crore-6b36714a9aad75affc07c976"
  ],
  "world": [
   [
-   "Hang Seng",
-   "Hong Kong",
-   1.01,
-   "22,723.81",
+   "Nifty 50",
+   "India",
+   0.92,
+   "25,309.90",
    [
-    "Marketcalls",
-    "https://www.marketcalls.in/futures-and-options/post-market-report-30-december-2026.html"
+    "Kotak Neo",
+    "https://www.kotakneo.com/news/market-news/closing-bell-31-december-2026-sensex-jumps-703-points-and-nifty-50-crosses-25300-as-market-ends-2026-on-a-strong-note/"
+   ]
+  ],
+  [
+   "Sensex",
+   "India",
+   0.86,
+   "82,249.19",
+   [
+    "Kotak Neo",
+    "https://www.kotakneo.com/news/market-news/closing-bell-31-december-2026-sensex-jumps-703-points-and-nifty-50-crosses-25300-as-market-ends-2026-on-a-strong-note/"
    ]
   ],
   [
    "Shanghai",
    "China",
-   0.59,
-   "3,583.57",
+   0.76,
+   "3,610.97",
    [
     "Marketcalls",
-    "https://www.marketcalls.in/futures-and-options/post-market-report-30-december-2026.html"
+    "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
    ]
   ],
   [
@@ -162,73 +172,63 @@
    ]
   ],
   [
-   "CAC 40",
-   "France",
-   0.11,
-   "8,405.01",
+   "Hang Seng",
+   "Hong Kong",
+   0.22,
+   "22,773.48",
    [
-    "MLQ",
-    "https://mlq.ai/news/stoxx-600-edges-up-into-year-end-as-rs-group-sinks-77-on-cyberattack/"
+    "Marketcalls",
+    "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
    ]
   ],
   [
    "FTSE 100",
    "UK",
-   0.03,
-   "10,948.63",
+   0.05,
+   "10,954.36",
    [
-    "MLQ",
-    "https://mlq.ai/news/stoxx-600-edges-up-into-year-end-as-rs-group-sinks-77-on-cyberattack/"
+    "Marketcalls",
+    "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
    ]
   ],
   [
-   "Sensex",
-   "India",
-   -0.77,
-   "81,546.42",
+   "CAC 40",
+   "France",
+   -0.64,
+   "8,351.37",
    [
-    "HDFC Sky",
-    "https://hdfcsky.com/news/market-close-report-today-december-30-2026-sensex-nifty-plunge-as-oil-fails-to-inspire-initial-gains"
-   ]
-  ],
-  [
-   "Nifty 50",
-   "India",
-   -0.78,
-   "25,078.65",
-   [
-    "HDFC Sky",
-    "https://hdfcsky.com/news/market-close-report-today-december-30-2026-sensex-nifty-plunge-as-oil-fails-to-inspire-initial-gains"
-   ]
-  ],
-  [
-   "Nasdaq",
-   "US",
-   -0.83,
-   "24,729.82",
-   [
-    "The Company Chronicle",
-    "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
-   ]
-  ],
-  [
-   "S&P 500",
-   "US",
-   -0.84,
-   "7,331.44",
-   [
-    "The Company Chronicle",
-    "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+    "Marketcalls",
+    "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
    ]
   ],
   [
    "Dow",
    "US",
-   -0.98,
-   "49,962.51",
+   -0.88,
+   "49,520.78",
    [
-    "The Company Chronicle",
-    "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+    "StockTitan",
+    "https://stocktitan.net/articles/stock-market-today-live-december-31-2026"
+   ]
+  ],
+  [
+   "S&P 500",
+   "US",
+   -0.9,
+   "7,265.61",
+   [
+    "StockTitan",
+    "https://stocktitan.net/articles/stock-market-today-live-december-31-2026"
+   ]
+  ],
+  [
+   "Nasdaq",
+   "US",
+   -0.96,
+   "24,493.17",
+   [
+    "StockTitan",
+    "https://stocktitan.net/articles/stock-market-today-live-december-31-2026"
    ]
   ],
   [
@@ -242,25 +242,16 @@
    ]
   ]
  ],
- "worldNote": "Closes for 30 December.",
+ "worldNote": "Closes for 31 December. Germany, Japan and South Korea had already ended their trading year, so theirs are for 30 December.",
  "top": [
-  "yes-bank-smbc-62",
-  "mkt-dec30",
-  "rbi-fsr-dec2026",
-  "dixon-hkc-off",
-  "patanjali-crash",
-  "g-fed-minutes-dec30"
+  "mkt-dec31",
+  "petronet-force-majeure",
+  "yes-bank-dec31",
+  "g-brent-dec31",
+  "g-copper-tariff",
+  "fiscal-deficit-nov26"
  ],
  "calendar": [
-  [
-   "2026-12-31",
-   "Comments close on the RBI’s NBFC takeover rules",
-   "The final version will affect deals for lenders.",
-   [
-    "FF News",
-    "https://ffnews.com/news/rbi-proposes-stricter-fit-and-proper-rules-for-nbfc-acquisitions-de951392"
-   ]
-  ],
   [
    "2027-01-01",
    "Record date for IRCTC’s interim dividend",
@@ -268,6 +259,15 @@
    [
     "Business Today",
     "https://www.businesstoday.in/markets/stocks/story/irctc-declares-300-interim-dividend-for-fy27-check-amount-record-date-and-other-announcement-575920-2026-12-28"
+   ]
+  ],
+  [
+   "2027-01-01",
+   "December car and two-wheeler sales, and GST collections",
+   "Maruti’s numbers will show the cost of the fire at its supplier.",
+   [
+    "Marketcalls",
+    "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
    ]
   ],
   [
@@ -298,6 +298,15 @@
    ]
   ],
   [
+   "2027-01-07",
+   "India’s first growth estimate for the year",
+   "It guides the numbers in the Union Budget.",
+   [
+    "Marketcalls",
+    "https://www.marketcalls.in/futures-and-options/nifty-monthly-report-december-2026.html"
+   ]
+  ],
+  [
    "2027-01-11",
    "Bombay High Court hears Tata Trusts’ new pleas",
    "They concern the reappointment of the Tata Sons chairman.",
@@ -313,6 +322,24 @@
    [
     "Marketcalls",
     "https://www.marketcalls.in/futures-and-options/post-market-report-29-december-2026.html"
+   ]
+  ],
+  [
+   "2027-01-12",
+   "India’s December inflation",
+   "November’s 6.17% was above the RBI’s 6% limit.",
+   [
+    "Marketcalls",
+    "https://www.marketcalls.in/futures-and-options/nifty-monthly-report-december-2026.html"
+   ]
+  ],
+  [
+   "2027-01-14",
+   "Tech Mahindra’s third-quarter results",
+   "Its board meets to approve them.",
+   [
+    "Marketcalls",
+    "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
    ]
   ],
   [
@@ -340,6 +367,24 @@
    [
     "PTI, via Deccan Herald",
     "https://www.deccanherald.com/business/charity-commissioner-allows-srtt-meeting-for-limited-purposes-clears-appointment-of-3-more-trustees-4271528"
+   ]
+  ],
+  [
+   "2027-01-15",
+   "HDFC Life’s third-quarter results",
+   "Look for any provision for its new GST demand.",
+   [
+    "The Reader",
+    "https://thereader.ai/news/market/stock-market-today-all-you-need-to-know-going-into-trade-on-jan-1-6b36efd19aad75affc07c9c6"
+   ]
+  ],
+  [
+   "2027-01-16",
+   "HDFC Bank’s board meeting",
+   "The bank has scheduled it for 16 January.",
+   [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/top-traded-value-india-today-2026-12-31"
    ]
   ],
   [
@@ -425,6 +470,344 @@
   ]
  ],
  "news": [
+  {
+   "id": "mkt-dec31",
+   "date": "2026-12-31",
+   "region": "India",
+   "sector": "Markets",
+   "title": "The Sensex rose 703 points on the last day of 2026, but the year ended in the red",
+   "text": "The Nifty closed 0.92% higher at 25,309.90. It still lost about 3% in 2026, the first yearly fall in 11 years. Metal, auto, FMCG and property shares led the day, while pharma fell.",
+   "so": "Foreign investors sold about $11bn of Indian shares in the year, and some moved to AI-linked markets such as Taiwan and South Korea.",
+   "source": [
+    "HDFC Sky",
+    "https://hdfcsky.com/news/market-close-report-today-december-31-2026-d-street-ends-2026-on-a-high"
+   ]
+  },
+  {
+   "id": "petronet-force-majeure",
+   "date": "2026-12-31",
+   "region": "India",
+   "sector": "Energy",
+   "title": "Petronet LNG told GAIL, Indian Oil and BPCL that it may not deliver their gas",
+   "text": "It renewed its force majeure notices because Qatar’s loadings stay disrupted. It has not heard how much gas it will get from January. QatarEnergy had already cut Petronet’s 2027 supply by about a third.",
+   "so": "Force majeure excuses a company from a contract when an outside event stops it. Buyers may have to pay spot prices for replacement gas.",
+   "source": [
+    "Reuters, via Baird Maritime",
+    "https://www.bairdmaritime.com/shipping/tankers/gas/indias-top-lng-importer-renews-force-majeure-on-gas-supplies-as-shipping-disruption-persists"
+   ]
+  },
+  {
+   "id": "yes-bank-dec31",
+   "date": "2026-12-31",
+   "region": "India",
+   "sector": "Banks",
+   "title": "Yes Bank fell 4.5% a day after approving the SMBC deal",
+   "text": "The shares closed at ₹21.02, below the ₹22.10 that SMBC will pay. They had risen about 20% in the four sessions before the fall.",
+   "so": "A price below the offer shows that investors see delay, dilution or approval risk. The open offer starts only if the deal moves ahead.",
+   "source": [
+    "Marketcalls",
+    "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
+   ]
+  },
+  {
+   "id": "fiscal-deficit-nov26",
+   "date": "2026-12-31",
+   "region": "India",
+   "sector": "Economy",
+   "title": "The government used 63.2% of its yearly deficit target by November",
+   "text": "The fiscal deficit for April to November was ₹10.71 lakh crore. A year earlier it stood at 62.3% of that year’s target.",
+   "so": "The pace is close to last year’s, so a large change in borrowing looks less likely before the Budget.",
+   "source": [
+    "UNI",
+    "https://www.uniindia.com/business-economy/fiscal-deficit-fy-2027/295445"
+   ]
+  },
+  {
+   "id": "copper-stocks-dec31",
+   "date": "2026-12-31",
+   "region": "India",
+   "sector": "Metals",
+   "title": "Hindustan Copper and cable makers jumped after a US copper tariff",
+   "text": "Hindustan Copper closed 6.79% higher at ₹372.15. Polycab rose 8.52% and KEI Industries 7.08%.",
+   "so": "Dearer copper helps a miner directly. Cable makers buy copper, so they gain only if they can pass the cost on.",
+   "source": [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/top-traded-value-india-today-2026-12-31"
+   ]
+  },
+  {
+   "id": "sme-ipo-notified",
+   "date": "2026-12-31",
+   "region": "India",
+   "sector": "IPOs",
+   "title": "SEBI’s new rules for small company IPOs are now law",
+   "text": "The notices are dated 30 December and take effect 30 days after publication in the gazette. Issuers need average operating profit of ₹3 crore over three years. Full underwriting is no longer required, and sales by existing holders are capped at 20% of an issue.",
+   "so": "Small issues may get harder to launch without real profit, and holders can cash out less at the IPO.",
+   "source": [
+    "PTI, via ETV Bharat",
+    "https://www.etvbharat.com/en/business/sebi-overhauls-sme-ipo-framework-minimum-application-size-cut-to-rs-1-lakh-enn26123104700"
+   ]
+  },
+  {
+   "id": "axis-max-2028",
+   "date": "2026-12-31",
+   "region": "India",
+   "sector": "Banks",
+   "title": "Axis Bank and Max Financial gave Axis Max Life one more year to list",
+   "text": "The deadline moves from 5 April 2027 to 5 April 2028. The plan includes merging Max Financial into the insurer. If the listing fails, Axis can ask for an IPO or a sale, subject to conditions.",
+   "so": "Shareholders of Max Financial may wait longer to own the insurer directly.",
+   "source": [
+    "The Reader",
+    "https://thereader.ai/news/business/axis-bank-and-max-financial-push-back-axis-max-life-merger-listing-to-april-2028-6b364f889aad75affc07c933"
+   ]
+  },
+  {
+   "id": "hdfc-life-gst",
+   "date": "2026-12-31",
+   "region": "India",
+   "sector": "Banks",
+   "title": "HDFC Life got a GST demand of ₹254.87 crore",
+   "text": "It covers FY23 and includes ₹143.62 crore of tax, ₹96.89 crore of interest and a ₹14.36 crore penalty. The dispute is about input tax credit. The company will appeal and expects no material impact.",
+   "so": "Tax orders are often reduced or reversed on appeal. The amount matters when a company sets cash aside for it.",
+   "source": [
+    "Free Press Journal",
+    "https://www.freepressjournal.in/business/hdfc-life-faces-25487-crore-gst-demand-insurer-to-challenge-tax-order-before-appellate-authority"
+   ]
+  },
+  {
+   "id": "dcb-cyber",
+   "date": "2026-12-31",
+   "region": "India",
+   "sector": "Banks",
+   "title": "DCB Bank reported a cyber security incident",
+   "text": "It said customer accounts were not affected and services are running. It did not say which systems were hit or whether data was taken. A detailed review is under way.",
+   "so": "It follows recent cases at Jio Payments Bank and Bandhan Bank, so the cost of bank security is likely to get more attention.",
+   "source": [
+    "IANS, via Punjab Kesari",
+    "https://english.punjabkesari.com/business/dcb-bank-detects-cybersecurity-incident-says-no-impact-on-customer-accounts"
+   ]
+  },
+  {
+   "id": "lt-vyoma-transfer",
+   "date": "2026-12-31",
+   "region": "India",
+   "sector": "IT",
+   "title": "L&T moved its data centre business into its own unit, Vyoma",
+   "text": "Vyoma paid ₹1,275 crore in shares for the business and ₹15.71 crore in shares for L&T Network Services. No cash changed hands, and Vyoma is wholly owned by L&T.",
+   "so": "L&T’s group accounts barely change. A separate unit is easier to fund, list or sell in part later.",
+   "source": [
+    "Sahi",
+    "https://www.sahi.com/news/larsen-toubro-completes-1-275-crore-business-transfer-and-ltnspl-stake-sale-to-vyoma"
+   ]
+  },
+  {
+   "id": "patanjali-rebound",
+   "date": "2026-12-31",
+   "region": "India",
+   "sector": "FMCG",
+   "title": "Patanjali Foods recovered 11% after its record fall",
+   "text": "It closed at ₹254.10, up from ₹229. The board still meets on 4 January to consider new buyback terms.",
+   "so": "The shares have won back less than half of what they lost on 30 December.",
+   "source": [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/top-traded-value-india-today-2026-12-31"
+   ]
+  },
+  {
+   "id": "vedanta-promoter-tender",
+   "date": "2026-12-31",
+   "region": "India",
+   "sector": "Metals",
+   "title": "Vedanta’s promoters may offer all their shares in the aluminium unit’s buyback",
+   "text": "Five promoter companies may tender up to 220.47 crore shares, or 56.38% of Vedanta Aluminium. They must keep at least 50.1% under loan agreements. The company is buying at most 8 crore shares.",
+   "so": "If promoters tender too, each holder’s offer is accepted only in small part.",
+   "source": [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/vedanta-promoters-tender-entire-stake-announcement"
+   ]
+  },
+  {
+   "id": "small-savings-q4fy27",
+   "date": "2026-12-31",
+   "region": "India",
+   "sector": "Economy",
+   "title": "Small savings rates stay the same for January to March",
+   "text": "PPF pays 7.1%, and the senior citizens’ scheme and Sukanya Samriddhi pay 8.2%. The last change was in December 2023.",
+   "so": "The RBI has raised rates but these have not moved, so bank deposits may become more competitive.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/personal-finance/story/ppf-at-7-1-scss-and-sukanya-samriddhi-at-8-2-govt-keeps-small-savings-rates-unchanged-for-q4-576697-2026-12-31"
+   ]
+  },
+  {
+   "id": "iip-sep26",
+   "date": "2026-12-31",
+   "region": "India",
+   "sector": "Economy",
+   "title": "India’s net foreign liabilities rose to $250.3bn in the September quarter",
+   "text": "Currency and deposits owed to people abroad jumped from $172.6bn to $293.6bn. Reserves were $737.8bn, or 56.1% of the country’s assets abroad. Debt made up 60.1% of liabilities, up from 56.9%.",
+   "so": "Debt must be repaid on a date, unlike equity, so a higher share makes the country a little more exposed to rate rises.",
+   "source": [
+    "The Tribune",
+    "https://www.tribuneindia.com/news/business/indias-net-external-liabilities-rise-by-usd-15-8-billion-to-usd-250-3-billion-in-september-quarter"
+   ]
+  },
+  {
+   "id": "it-2026-review",
+   "date": "2026-12-31",
+   "region": "India",
+   "sector": "IT",
+   "title": "The Nifty IT index lost about 16% in 2026 on fears about AI",
+   "text": "Investors worried that AI tools would let clients do the same work with fewer engineers. PL Capital expects a weak December quarter. TCS reports first, on 12 January.",
+   "so": "Watch deal sizes and pricing as well as growth, because the worry is about the business model.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/markets/stocks/story/tcs-wipro-infosys-how-it-shares-performed-in-2026-and-what-lies-ahead-576608-2026-12-31"
+   ]
+  },
+  {
+   "id": "ncc-dec-orders",
+   "date": "2026-12-31",
+   "region": "India",
+   "sector": "Infrastructure",
+   "title": "NCC won nine orders worth ₹1,762.73 crore in December",
+   "text": "They are for buildings, transport and water projects. The company did not name clients or give timelines.",
+   "so": "It is more than the ₹1,237 crore it won in December 2025.",
+   "source": [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/ncc-december-orders-1762-crore"
+   ]
+  },
+  {
+   "id": "emmvee-delay",
+   "date": "2026-12-31",
+   "region": "India",
+   "sector": "Energy",
+   "title": "Emmvee pushed back its 6 GW solar module plant to 15 February",
+   "text": "It was among several filings on the last day of 2026. Bajel Projects won a Power Grid order of over ₹350 crore, and Ion Exchange won ₹162 crore of work from BPCL.",
+   "so": "A delayed plant means later sales, while interest on any loan for it keeps running.",
+   "source": [
+    "The Reader",
+    "https://thereader.ai/news/market/stock-market-today-all-you-need-to-know-going-into-trade-on-jan-1-6b36efd19aad75affc07c9c6"
+   ]
+  },
+  {
+   "id": "ecom-funding-2026",
+   "date": "2026-12-31",
+   "region": "India",
+   "sector": "Startups",
+   "title": "Funding for Indian online retail startups fell 18% in 2026",
+   "text": "They raised $1.53bn in 238 deals to 20 December, against $1.87bn in 206 deals. The median round fell from $3m to $2.2m.",
+   "so": "More deals but less money means investors are backing younger companies with smaller cheques.",
+   "source": [
+    "Inc42",
+    "https://inc42.com/buzz/ecommerce-tops-startup-deal-count-but-funding-drops-18-yoy-in-2026/"
+   ]
+  },
+  {
+   "id": "auto-dec-preview",
+   "date": "2026-12-29",
+   "region": "India",
+   "sector": "Auto",
+   "title": "Analysts expect Maruti’s December sales to fall 16%",
+   "text": "Autopunditz estimates 1.5 lakh cars, after a fire at a supplier. It expects growth of 24% at Tata Motors and 14% at Mahindra. Dealers hold 41 to 43 days of stock, against a recommended 21.",
+   "so": "These are estimates. The companies publish the real numbers from 1 January.",
+   "source": [
+    "Autopunditz",
+    "https://www.autopunditz.com/post/december-2026-auto-sales-preview-car-sales-may-decline-4-two-wheelers-set-to-lead-growth"
+   ]
+  },
+  {
+   "id": "sms-alert-rule",
+   "date": "2027-01-01",
+   "region": "India",
+   "sector": "Banks",
+   "title": "Banks can now stop SMS alerts for payments of ₹500 or less",
+   "text": "From 1 January, alerts are compulsory only above ₹500. Banks can no longer charge for compulsory alerts, which brought large lenders roughly ₹300 crore a year. Most will still send emails.",
+   "so": "Banks lose a small fee and save on messages. Customers may notice small frauds later.",
+   "source": [
+    "Business Standard",
+    "https://www.business-standard.com/finance/news/banks-stop-sms-alerts-transactions-500-or-less-january-2027-rbi-notice-126120900222_1.html"
+   ]
+  },
+  {
+   "id": "g-brent-dec31",
+   "date": "2026-12-31",
+   "region": "Global",
+   "sector": "Energy",
+   "title": "Oil jumped 7% as Trump weighed new strikes on Iran",
+   "text": "Brent for March settled at $90.33 and US crude at $80.87. Trump told Axios that no decision had been made. Brent ended 2026 up about 48%.",
+   "so": "India imports most of its oil, so a lasting rise would hurt inflation, the rupee and fuel companies.",
+   "source": [
+    "Global Oil Shock",
+    "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
+   ]
+  },
+  {
+   "id": "g-copper-tariff",
+   "date": "2026-12-31",
+   "region": "Global",
+   "sector": "Metals",
+   "title": "The US put a 15% tariff on refined copper from 1 January",
+   "text": "It rises to 30% in 2028. US copper futures settled 10% higher, and London prices rose as much as 13% during the day.",
+   "so": "Copper flows to the US to beat or cover the tariff, which leaves less for other buyers and lifts prices elsewhere.",
+   "source": [
+    "Free Press Journal",
+    "https://www.freepressjournal.in/business/us-imposes-15-tariff-on-refined-copper-from-january-2027-prices-surge-as-duty-set-to-double-in-2028"
+   ]
+  },
+  {
+   "id": "g-wall-dec31",
+   "date": "2026-12-31",
+   "region": "Global",
+   "sector": "Markets",
+   "title": "US shares fell for a fourth day, and the S&P 500 ended 2026 up 6.1%",
+   "text": "The S&P 500 lost 0.9% to 7,265.61. Over the year the Nasdaq gained 5.4% and the Dow 3%.",
+   "so": "Higher bond yields make shares look less attractive.",
+   "source": [
+    "AP, via Yahoo Finance",
+    "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+   ]
+  },
+  {
+   "id": "g-europe-2026",
+   "date": "2026-12-31",
+   "region": "Global",
+   "sector": "Markets",
+   "title": "European shares rose 11.9% in 2026, more than US shares",
+   "text": "It was the fourth yearly gain in a row for the STOXX 600. Energy shares rose 40.8%. France’s CAC 40 lost 2.8% on worries about its public finances.",
+   "so": "Some investors moved from expensive US technology shares to Europe.",
+   "source": [
+    "Reuters, via Business Recorder",
+    "https://www.brecorder.com/news/40456196/european-shares-end-2026-with-fourth-straight-annual-gain"
+   ]
+  },
+  {
+   "id": "g-china-pmi-dec",
+   "date": "2026-12-31",
+   "region": "Global",
+   "sector": "Economy",
+   "title": "China’s factories shrank for a third month in December",
+   "text": "The official index rose slightly to 49.5. A reading below 50 means activity is falling. Large firms grew at 50.8, but small ones were at 47.0.",
+   "so": "Weak Chinese demand can push more steel and chemicals into export markets, including India.",
+   "source": [
+    "BigGo Finance",
+    "https://finance.biggo.com/news/5617f942-72e3-4b6a-aecf-5dc291d5254e"
+   ]
+  },
+  {
+   "id": "g-hormuz-tankers-dec31",
+   "date": "2026-12-31",
+   "region": "Global",
+   "sector": "Energy",
+   "title": "Iran said seven tankers caught fire after hitting mines near Hormuz",
+   "text": "State media quoted the army. Reuters could not confirm the report, and the US military disputed a similar claim earlier in December.",
+   "so": "Even an unconfirmed report can raise ship insurance costs, which adds to the price of oil and gas for India.",
+   "source": [
+    "Reuters, via BOE Report",
+    "https://boereport.com/2026/12/31/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz/"
+   ]
+  },
   {
    "id": "yes-bank-smbc-62",
    "date": "2026-12-30",
@@ -2898,6 +3281,90 @@
  ],
  "deals": [
   {
+   "id": "trovera-nueclear",
+   "buyer": "Trovera Healthcare",
+   "target": "Nueclear Healthcare (sold by Thyrocare)",
+   "usd": 0.0151,
+   "value": "₹141.4 crore",
+   "date": "2026-12-31",
+   "region": "India",
+   "sector": "Pharma",
+   "status": "Completed",
+   "terms": "Thyrocare received ₹81.9 crore in cash, subject to a working capital adjustment, and ₹59.5 crore in Trovera preference shares that convert into equity. The conversion terms were not given.",
+   "why": "Thyrocare leaves medical imaging to focus on laboratory tests. Trovera adds an imaging business.",
+   "learn": "Part payment in shares keeps the seller exposed to how well the buyer does, and saves the buyer cash.",
+   "q": "What share of the price did Thyrocare get in cash?",
+   "a": "About 58%. Divide ₹81.9 crore by ₹141.4 crore.",
+   "source": [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/thyrocare-completes-nueclear-healthcare-sale"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "zen-cogknit",
+   "buyer": "Zen Technologies",
+   "target": "Cogknit Semantics (47.57%)",
+   "usd": 0.0145,
+   "value": "Up to ₹135.15 crore for the full plan",
+   "date": "2026-12-31",
+   "region": "India",
+   "sector": "Defence",
+   "status": "First part completed",
+   "terms": "Zen bought 35,220 existing shares. The price of this part was not given. The plan approved in October is for 51.98% and includes new preference shares.",
+   "why": "Cogknit makes battlefield management and command systems, which fit with Zen’s defence products.",
+   "learn": "Buying in steps lets a buyer pass 50%, and gain control, only after the first stage is done.",
+   "q": "Zen holds 47.57% of Cogknit. Does it control the company?",
+   "a": "Not by votes alone, since that needs more than 50%. Board rights in the agreement can still give control.",
+   "source": [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/zen-technologies-cogknit-purchase-completed"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "berger-rocland",
+   "buyer": "Berger Paints",
+   "target": "Rocland",
+   "usd": 0.002,
+   "value": "Up to ₹18.8 crore",
+   "date": "2026-12-31",
+   "region": "India",
+   "sector": "Chemicals",
+   "status": "Completed",
+   "terms": "₹15.8 crore plus up to ₹3 crore if Rocland meets its targets. The sellers were Ajay Mahadeo Singam, with 51%, and RCR Industrial Flooring of Spain, with 49%.",
+   "why": "Berger adds industrial and chemical-resistant floors, a business close to its paints.",
+   "learn": "An earn-out pays part of the price later, only if targets are met. It helps when the two sides disagree on value.",
+   "q": "How much of Berger’s maximum price depends on future results?",
+   "a": "About 16%. Divide the ₹3 crore earn-out by ₹18.8 crore.",
+   "source": [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/berger-paints-rocland-acquisition-completed"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "goodluck-merger",
+   "buyer": "Goodluck India",
+   "target": "Goodluck Defence and Goodluck Green Energy",
+   "usd": null,
+   "value": "Share swap",
+   "date": "2026-12-30",
+   "region": "India",
+   "sector": "Industrials",
+   "status": "Awaiting approvals",
+   "terms": "Holders get 80 Goodluck India shares for every 100 defence unit shares, and 22 for every 100 green energy shares. The share count rises from 9.97 crore to 13.40 crore. The promoters’ stake falls from 54% to 51.18%.",
+   "why": "It brings a shell-making unit and a hydrogen unit fully into the listed company.",
+   "learn": "In a merger with related companies, check the swap ratio. It decides how much value moves between promoters and public holders.",
+   "q": "Goodluck India issues 3.43 crore shares and ends with 13.40 crore. What share of the merged company do they make up?",
+   "a": "About 26%. Divide 3.43 by 13.40.",
+   "source": [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/goodluck-india-merger-share-rise-announcement"
+   ],
+   "advisers": ""
+  },
+  {
    "id": "smfg-yes-bank",
    "buyer": "SMBC (part of SMFG)",
    "target": "Yes Bank (to about 62%)",
@@ -3890,9 +4357,9 @@
    "id": "pharma",
    "name": "Pharma and hospitals",
    "index": "Nifty Pharma",
-   "day": -0.25,
-   "month": 8.8,
-   "year": 39.0,
+   "day": -1.05,
+   "month": 9.4,
+   "year": 40.4,
    "tags": [
     "Pharma"
    ],
@@ -3905,9 +4372,9 @@
    "id": "psu",
    "name": "State-run banks",
    "index": "Nifty PSU Bank",
-   "day": -0.07,
-   "month": -2.4,
-   "year": 11.8,
+   "day": 0.06,
+   "month": -3.9,
+   "year": 10.0,
    "tags": [
     "Banks"
    ],
@@ -3920,9 +4387,9 @@
    "id": "bank",
    "name": "Banks and NBFCs",
    "index": "Nifty Bank",
-   "day": -0.31,
-   "month": 0.6,
-   "year": 7.4,
+   "day": 0.49,
+   "month": -0.3,
+   "year": 6.6,
    "tags": [
     "Banks"
    ],
@@ -3935,9 +4402,9 @@
    "id": "metal",
    "name": "Metals and mining",
    "index": "Nifty Metal",
-   "day": -2.24,
-   "month": -4.1,
-   "year": 5.4,
+   "day": 2.15,
+   "month": -4.8,
+   "year": 4.9,
    "tags": [
     "Metals"
    ],
@@ -3950,9 +4417,9 @@
    "id": "realty",
    "name": "Real estate and cement",
    "index": "Nifty Realty",
-   "day": 0.04,
-   "month": -3.6,
-   "year": 4.6,
+   "day": 1.98,
+   "month": -4.5,
+   "year": 4.4,
    "tags": [
     "Real estate"
    ],
@@ -3965,9 +4432,9 @@
    "id": "energy",
    "name": "Energy and power",
    "index": "Nifty Energy",
-   "day": -1.15,
-   "month": -2.0,
-   "year": 3.3,
+   "day": 1.17,
+   "month": -2.4,
+   "year": 3.4,
    "tags": [
     "Energy"
    ],
@@ -3980,9 +4447,9 @@
    "id": "auto",
    "name": "Auto",
    "index": "Nifty Auto",
-   "day": -0.83,
-   "month": -0.8,
-   "year": 0.9,
+   "day": 1.46,
+   "month": -0.9,
+   "year": 1.3,
    "tags": [
     "Auto"
    ],
@@ -3995,9 +4462,9 @@
    "id": "fmcg",
    "name": "FMCG and consumer",
    "index": "Nifty FMCG",
-   "day": -1.81,
-   "month": -3.0,
-   "year": -13.5,
+   "day": 1.12,
+   "month": -3.4,
+   "year": -13.9,
    "tags": [
     "FMCG"
    ],
@@ -4010,9 +4477,9 @@
    "id": "it",
    "name": "IT services",
    "index": "Nifty IT",
-   "day": -0.01,
-   "month": -2.7,
-   "year": -17.4,
+   "day": 1.09,
+   "month": -3.1,
+   "year": -17.1,
    "tags": [
     "IT"
    ],
@@ -4022,7 +4489,7 @@
    "a": "Revenue is mostly in foreign currency and many costs are in rupees, so margins tend to improve."
   }
  ],
- "sectorsNote": "One-day moves are for 30 December. One-month and one-year moves run to 28 December 2026.",
+ "sectorsNote": "One-day moves are for 31 December. One-month and one-year moves run to 29 December 2026.",
  "sectorsSources": [
   [
    "SectorAlpha",
@@ -4030,82 +4497,78 @@
   ],
   [
    "Marketcalls",
-   "https://www.marketcalls.in/futures-and-options/post-market-report-30-december-2026.html"
-  ],
-  [
-   "Univest, for Nifty Bank",
-   "https://univest.in/blogs/stock-market-closing-today-sensex-falls-636-points-81546-nifty-ends-25079-metals-pharma-smallcaps-drag-closing-bell-30-december-2026"
+   "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
   ]
  ],
  "us": [
   [
    "Energy",
-   1.3,
-   3.0,
-   45.2
+   -0.7,
+   1.4,
+   43.9
   ],
   [
    "Health care",
-   0.2,
+   -0.56,
    -1.0,
-   18.5
+   18.7
   ],
   [
    "Consumer staples",
-   -0.06,
-   -2.7,
-   17.4
+   -1.28,
+   -2.4,
+   16.8
   ],
   [
    "Technology",
-   -0.62,
-   4.0,
-   14.6
+   -0.63,
+   2.3,
+   15.4
   ],
   [
    "Real estate",
-   -0.69,
-   2.6,
-   14.2
+   -1.29,
+   2.4,
+   13.5
   ],
   [
    "Materials",
-   0.22,
-   -3.4,
-   11.6
+   -1.7,
+   -4.4,
+   10.6
   ],
   [
    "Industrials",
-   -0.31,
-   2.5,
-   9.0
+   -0.73,
+   0.9,
+   9.5
   ],
   [
    "Utilities",
-   -0.09,
-   0.5,
-   4.7
+   -1.35,
+   -0.5,
+   3.7
   ],
   [
    "Financials",
-   -0.02,
-   -1.7,
+   -0.96,
+   -2.2,
    2.8
   ],
   [
-   "Communication services",
-   -0.84,
-   8.3,
-   -0.4
+   "Consumer discretionary",
+   -0.62,
+   -1.9,
+   -0.6
   ],
   [
-   "Consumer discretionary",
-   -0.08,
-   -1.1,
-   -1.2
+   "Communication services",
+   -1.31,
+   5.1,
+   -1.5
   ]
  ],
- "usNote": "Sector ETFs to the 29 December close.",
+ "usNote": "Sector ETFs to the 30 December close.",
  "usSource": [
   "ChartRow",
   "https://chartrow.com/sp500/sector-performance"
@@ -4533,6 +4996,78 @@
   }
  ],
  "signals": [
+  {
+   "id": "petronet-qatar-supply",
+   "date": "2026-12-31",
+   "company": "Petronet LNG",
+   "region": "India",
+   "sector": "Energy",
+   "type": "Supply disruption",
+   "title": "Petronet does not know how much Qatari gas it will get from January",
+   "fact": "It renewed force majeure notices to GAIL, Indian Oil and BPCL. QatarEnergy will supply about 5 million tonnes in 2027 instead of 7.5 million. Petronet said it cannot yet measure the impact.",
+   "move": "Closed 0.55% higher at ₹337 on 31 December, the day of the filing.",
+   "shares": "Lower volumes may hurt the fees it earns for turning liquid gas back into gas. Spare capacity rented to other importers may cover part of the gap.",
+   "deal": "No deal is linked to this. Buyers of gas may look for stakes or long contracts with suppliers outside the Gulf.",
+   "tilt": "Cautious",
+   "check": [
+    "QatarEnergy’s volumes for January 2027.",
+    "How full the Dahej terminal is in the March quarter.",
+    "Whether the promoters, who are also its customers, accept higher fees."
+   ],
+   "sources": [
+    [
+     "Reuters, via Baird Maritime",
+     "https://www.bairdmaritime.com/shipping/tankers/gas/indias-top-lng-importer-renews-force-majeure-on-gas-supplies-as-shipping-disruption-persists"
+    ],
+    [
+     "ANI, via Webindia123",
+     "https://news.webindia123.com/news/Articles/Business/20261231/4539106.html"
+    ],
+    [
+     "Business Standard",
+     "https://www.business-standard.com/companies/news/petronet-lng-s-qatar-supply-contract-faces-33-volume-reduction-for-2027-126121400968_1.html"
+    ],
+    [
+     "Screener",
+     "https://www.screener.in/company/PETRONET/consolidated/"
+    ]
+   ],
+   "q": "Petronet’s sales fell 35% in the September quarter but profit rose 51%. How can that happen?",
+   "a": "Much of its sales is the cost of gas passed on to buyers. Profit depends more on terminal fees and trading gains, so the two can move apart.",
+   "outcome": null
+  },
+  {
+   "id": "us-copper-tariff-freeport",
+   "date": "2026-12-31",
+   "company": "Freeport-McMoRan",
+   "region": "Global",
+   "sector": "Metals",
+   "type": "Tariff",
+   "title": "A US copper tariff may favour miners that already produce there",
+   "fact": "The US will charge 15% on refined copper imports from 1 January 2027 and 30% from 2028. The order may be paused or changed for countries that sign trade deals.",
+   "move": "Closed 12.53% higher on 31 December. US copper futures settled 10.06% higher.",
+   "shares": "A US producer may sell at a higher local price without paying the tariff. The gain may shrink if buyers use less copper or if exemptions spread.",
+   "deal": "Mines and smelters inside the US may become more attractive targets. They take years to build, so buying may be quicker.",
+   "tilt": "Mixed",
+   "check": [
+    "Which countries win exemptions.",
+    "The gap between US and London copper prices.",
+    "Whether copper users such as cable makers raise their prices."
+   ],
+   "sources": [
+    [
+     "Free Press Journal",
+     "https://www.freepressjournal.in/business/us-imposes-15-tariff-on-refined-copper-from-january-2027-prices-surge-as-duty-set-to-double-in-2028"
+    ],
+    [
+     "StockTitan",
+     "https://stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    ]
+   ],
+   "q": "Who pays a 15% import tariff on copper?",
+   "a": "The importer pays it to the government. The cost is then shared between the foreign seller, the importer and the final buyer, depending on who has other choices.",
+   "outcome": null
+  },
   {
    "id": "yes-bank-smbc-terms",
    "date": "2026-12-30",
@@ -5251,7 +5786,7 @@
    ],
    "q": "A buyback is priced 23% above the market, yet the share rises only 2.5%. Why?",
    "a": "The company is buying only about 2% of its shares, so most tendered shares are likely to come back to holders.",
-   "outcome": null
+   "outcome": "31 December 2026: The second check is partly settled. Five promoter companies may tender up to 220.47 crore shares, or 56.38% of the company. How many are accepted is not yet known."
   },
   {
    "id": "bls-warrants",
@@ -5769,6 +6304,6 @@
    "https://www.bseindia.com/corporates/ann.html"
   ]
  ],
- "updated": "2026-12-31T07:18:08+05:30",
+ "updated": "2027-01-01T07:16:56+05:30",
  "archive": {}
 }

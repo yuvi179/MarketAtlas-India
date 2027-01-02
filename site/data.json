@@ -1,39 +1,39 @@
 {
- "edition": "2026-12-31",
- "headline": "The Sensex gained 703 points, but 2026 was its first losing year in 11",
+ "edition": "2027-01-01",
+ "headline": "New strikes on Iran put oil in focus before India’s markets reopen on Monday",
  "figures": [
   {
    "name": "Nifty 50",
-   "value": "25,309.90",
-   "move": "+0.92%",
+   "value": "25,275.50",
+   "move": "-0.14%",
    "source": [
-    "Kotak Neo",
-    "https://www.kotakneo.com/news/market-news/closing-bell-31-december-2026-sensex-jumps-703-points-and-nifty-50-crosses-25300-as-market-ends-2026-on-a-strong-note/"
+    "Marketcalls",
+    "https://www.marketcalls.in/futures-and-options/post-market-report-1-january-2027.html"
    ]
   },
   {
    "name": "Sensex",
-   "value": "82,249.19",
-   "move": "+0.86%",
+   "value": "82,154.55",
+   "move": "-0.12%",
    "source": [
-    "Kotak Neo",
-    "https://www.kotakneo.com/news/market-news/closing-bell-31-december-2026-sensex-jumps-703-points-and-nifty-50-crosses-25300-as-market-ends-2026-on-a-strong-note/"
+    "Marketcalls",
+    "https://www.marketcalls.in/futures-and-options/post-market-report-1-january-2027.html"
    ]
   },
   {
    "name": "Rupees per dollar",
-   "value": "93.46",
-   "move": "from 93.67",
+   "value": "93.56",
+   "move": "from 93.46",
    "source": [
-    "Kotak Neo",
-    "https://www.kotakneo.com/news/market-news/closing-bell-31-december-2026-sensex-jumps-703-points-and-nifty-50-crosses-25300-as-market-ends-2026-on-a-strong-note/"
+    "Marketcalls",
+    "https://www.marketcalls.in/forex/rupee-slips-9-5-paise-in-first-2027-session-after-year-end-snapback.html"
    ]
   },
   {
    "name": "Brent crude",
    "value": "$90.33",
    "move": "+7.13%",
-   "note": "31 December settlement, March contract",
+   "note": "31 December settlement, before the strikes on Iran. Closed on 1 January",
    "source": [
     "StockTitan",
     "https://stocktitan.net/articles/stock-market-today-live-december-31-2026"
@@ -62,85 +62,65 @@
   "title": "One-day move by Nifty sector index",
   "rows": [
    [
-    "Metal",
-    2.15
-   ],
-   [
-    "Realty",
-    1.98
-   ],
-   [
     "Auto",
-    1.46
-   ],
-   [
-    "Financial Services",
-    1.29
-   ],
-   [
-    "Energy",
-    1.17
+    0.51
    ],
    [
     "FMCG",
-    1.12
-   ],
-   [
-    "IT",
-    1.09
+    0.4
    ],
    [
     "Private Bank",
-    1.02
+    0.14
    ],
    [
-    "Oil & Gas",
-    0.55
-   ],
-   [
-    "Media",
-    0.23
-   ],
-   [
-    "PSU Bank",
-    0.06
+    "Financial Services",
+    -0.17
    ],
    [
     "Pharma",
-    -1.05
+    -0.25
+   ],
+   [
+    "Media",
+    -0.33
+   ],
+   [
+    "Energy",
+    -0.51
+   ],
+   [
+    "IT",
+    -0.65
+   ],
+   [
+    "Metal",
+    -0.8
+   ],
+   [
+    "Oil & Gas",
+    -0.92
+   ],
+   [
+    "PSU Bank",
+    -0.96
+   ],
+   [
+    "Realty",
+    -0.97
    ]
   ],
   "source": [
    "Marketcalls",
-   "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
+   "https://www.marketcalls.in/futures-and-options/post-market-report-1-january-2027.html"
   ]
  },
- "flows": "On Thursday, foreign investors bought ₹1,493 crore of Indian shares and domestic institutions bought ₹1,283 crore (provisional).",
+ "flows": "On Friday, foreign investors sold ₹684 crore of Indian shares and domestic institutions sold ₹1,216 crore (provisional).",
  "flowsSource": [
-  "The Reader",
-  "https://thereader.ai/news/market/fiis-diis-turn-net-buyers-on-last-trading-day-of-2026-foreign-investors-pump-in-1493-crore-6b36714a9aad75affc07c976"
+  "CNBC-TV18, via TradingView",
+  "https://www.tradingview.com/news/cnbctv:6b924872f094b:0/"
  ],
  "world": [
-  [
-   "Nifty 50",
-   "India",
-   0.92,
-   "25,309.90",
-   [
-    "Kotak Neo",
-    "https://www.kotakneo.com/news/market-news/closing-bell-31-december-2026-sensex-jumps-703-points-and-nifty-50-crosses-25300-as-market-ends-2026-on-a-strong-note/"
-   ]
-  ],
-  [
-   "Sensex",
-   "India",
-   0.86,
-   "82,249.19",
-   [
-    "Kotak Neo",
-    "https://www.kotakneo.com/news/market-news/closing-bell-31-december-2026-sensex-jumps-703-points-and-nifty-50-crosses-25300-as-market-ends-2026-on-a-strong-note/"
-   ]
-  ],
   [
    "Shanghai",
    "China",
@@ -184,21 +164,41 @@
   [
    "FTSE 100",
    "UK",
-   0.05,
-   "10,954.36",
+   0.11,
+   "10,960.30",
    [
     "Marketcalls",
-    "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
+    "https://www.marketcalls.in/futures-and-options/post-market-report-1-january-2027.html"
+   ]
+  ],
+  [
+   "Sensex",
+   "India",
+   -0.12,
+   "82,154.55",
+   [
+    "Marketcalls",
+    "https://www.marketcalls.in/futures-and-options/post-market-report-1-january-2027.html"
+   ]
+  ],
+  [
+   "Nifty 50",
+   "India",
+   -0.14,
+   "25,275.50",
+   [
+    "Marketcalls",
+    "https://www.marketcalls.in/futures-and-options/post-market-report-1-january-2027.html"
    ]
   ],
   [
    "CAC 40",
    "France",
-   -0.64,
-   "8,351.37",
+   -0.32,
+   "8,377.92",
    [
     "Marketcalls",
-    "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
+    "https://www.marketcalls.in/futures-and-options/post-market-report-1-january-2027.html"
    ]
   ],
   [
@@ -242,34 +242,16 @@
    ]
   ]
  ],
- "worldNote": "Closes for 31 December. Germany, Japan and South Korea had already ended their trading year, so theirs are for 30 December.",
+ "worldNote": "India’s closes are for 1 January. Other markets were shut for New Year’s Day, so theirs are for 31 December, and for 30 December in Germany, Japan and South Korea.",
  "top": [
-  "mkt-dec31",
-  "petronet-force-majeure",
-  "yes-bank-dec31",
-  "g-brent-dec31",
-  "g-copper-tariff",
-  "fiscal-deficit-nov26"
+  "g-iran-strikes-jan2",
+  "iran-strikes-india-jan2",
+  "mkt-jan1",
+  "gst-dec26",
+  "maruti-dec26",
+  "ambuja-acc-effective"
  ],
  "calendar": [
-  [
-   "2027-01-01",
-   "Record date for IRCTC’s interim dividend",
-   "₹6 a share.",
-   [
-    "Business Today",
-    "https://www.businesstoday.in/markets/stocks/story/irctc-declares-300-interim-dividend-for-fy27-check-amount-record-date-and-other-announcement-575920-2026-12-28"
-   ]
-  ],
-  [
-   "2027-01-01",
-   "December car and two-wheeler sales, and GST collections",
-   "Maruti’s numbers will show the cost of the fire at its supplier.",
-   [
-    "Marketcalls",
-    "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
-   ]
-  ],
   [
    "2027-01-04",
    "Three main-board IPOs expected to list",
@@ -289,6 +271,15 @@
    ]
   ],
   [
+   "2027-01-04",
+   "Indian markets open for the first time since the strikes on Iran",
+   "Watch oil, the rupee and fuel retailers. December’s factory survey is due the same day.",
+   [
+    "Marketcalls",
+    "https://www.marketcalls.in/commodities/us-israel-strikes-on-iran-resume-as-trump-warns-tehran.html"
+   ]
+  ],
+  [
    "2027-01-06",
    "Deadline for the Melrose bid",
    "5 pm London time. Advent and Bain make a firm offer, walk away or get more time.",
@@ -304,6 +295,15 @@
    [
     "Marketcalls",
     "https://www.marketcalls.in/futures-and-options/nifty-monthly-report-december-2026.html"
+   ]
+  ],
+  [
+   "2027-01-09",
+   "DMart’s third-quarter results",
+   "The board of Avenue Supermarts meets to consider them.",
+   [
+    "Mint, via 1News",
+    "https://1news.me/article/2bc61cfa-82f3-450a-ac1e-968f6a898eb1"
    ]
   ],
   [
@@ -331,6 +331,15 @@
    [
     "Marketcalls",
     "https://www.marketcalls.in/futures-and-options/nifty-monthly-report-december-2026.html"
+   ]
+  ],
+  [
+   "2027-01-13",
+   "Record date for the ACC and Orient Cement share swaps",
+   "Holders on this date receive Ambuja shares.",
+   [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/acc-merger-ambuja-effective-announcement"
    ]
   ],
   [
@@ -460,6 +469,15 @@
    ]
   ],
   [
+   "2027-02-03",
+   "Baazar Style Retail shareholders vote",
+   "On new shares for the High Spirit deal and a 1-for-5 split.",
+   [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/baazar-style-retail-high-spirit-announcement"
+   ]
+  ],
+  [
    "2027-02-05",
    "Reserve Bank of India decision",
    "The meeting starts on 3 February. The repo rate is 6% after December’s rise.",
@@ -470,6 +488,344 @@
   ]
  ],
  "news": [
+  {
+   "id": "iran-strikes-india-jan2",
+   "date": "2027-01-02",
+   "region": "India",
+   "sector": "Energy",
+   "title": "India’s markets reopen on Monday to a new round of war in Iran",
+   "text": "Brent settled at $90.33 before the strikes, and no oil has traded since. India imports about 89% of its crude. In March a minister said about 30% of those imports still depended on the Strait of Hormuz.",
+   "so": "If oil rises, watch the rupee, inflation, airlines, paint makers and the state fuel retailers, which lose when pump prices stay fixed.",
+   "source": [
+    "Marketcalls",
+    "https://www.marketcalls.in/commodities/us-israel-strikes-on-iran-resume-as-trump-warns-tehran.html"
+   ]
+  },
+  {
+   "id": "mkt-jan1",
+   "date": "2027-01-01",
+   "region": "India",
+   "sector": "Markets",
+   "title": "The Nifty slipped 0.14% on the first trading day of 2027",
+   "text": "It closed at 25,275.50, and the Sensex fell 0.12% to 82,154.55. Car makers and FMCG rose, while property, state-run banks and oil and gas fell. About 2,286 NSE shares rose and 1,341 fell.",
+   "so": "More shares rose than fell, so a few large companies pulled the index down.",
+   "source": [
+    "DSIJ",
+    "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-falls-34-points-sensex-declines-95-points-on-january-1-realty-and-psu-bank-stocks-lead-losses-61332"
+   ]
+  },
+  {
+   "id": "gst-dec26",
+   "date": "2027-01-01",
+   "region": "India",
+   "sector": "Economy",
+   "title": "GST collections rose 24% to ₹2.16 lakh crore in December",
+   "text": "GST on imports jumped 38.3% to ₹71,887 crore, while domestic GST rose 17.9%. After refunds, net collections were ₹1.75 lakh crore, up 19.9%.",
+   "so": "Imports drove much of the rise. A weaker rupee and higher prices lift the tax on imports even if volumes do not grow.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/latest/economy/story/gst-collections-jump-24-to-rs2-16-lakh-crore-is-indias-consumption-engine-back-in-full-gear-576743-2027-01-01"
+   ]
+  },
+  {
+   "id": "maruti-dec26",
+   "date": "2027-01-01",
+   "region": "India",
+   "sector": "Auto",
+   "title": "Maruti’s December sales fell 19% after the fire at its supplier",
+   "text": "It sold 1,76,153 vehicles. Domestic sales, including supplies to other carmakers, fell 27.7% to 1,38,821, but exports rose 45% to 37,332. Sales for 2026 were a record 27.4 lakh.",
+   "so": "The shares still rose 0.95%. Investors may see the lost sales as delayed and not gone.",
+   "source": [
+    "Free Press Journal",
+    "https://www.freepressjournal.in/business/maruti-suzuki-december-sales-fall-191-per-cent-to-176-lakh-units-amid-component-supply-disruptions-exports-rise-45-pc"
+   ]
+  },
+  {
+   "id": "carmakers-dec26",
+   "date": "2027-01-01",
+   "region": "India",
+   "sector": "Auto",
+   "title": "Mahindra, Tata and Hyundai grew in December while Maruti shrank",
+   "text": "Mahindra’s SUV sales in India rose 23% to 62,612. Tata’s passenger vehicle sales rose 20% to 60,711, with electric cars up 128% to 15,764. Hyundai’s rose 12.7% to 66,129.",
+   "so": "These are sales to dealers, not to buyers. Registrations show whether customers took the cars.",
+   "source": [
+    "Carlelo",
+    "https://www.carlelo.com/news/car-sales-report-december-2026"
+   ]
+  },
+  {
+   "id": "royal-enfield-dec26",
+   "date": "2027-01-01",
+   "region": "India",
+   "sector": "Auto",
+   "title": "Eicher rose 4.3% after Royal Enfield’s best month ever",
+   "text": "Royal Enfield sold 1,51,474 motorcycles in December, up 46%. Bikes above 350cc nearly doubled to 15,898. Exports rose 24% to 12,918.",
+   "so": "Larger bikes usually sell at higher prices, so the mix can lift revenue faster than volume.",
+   "source": [
+    "DSIJ",
+    "https://insights.dsij.in/dsijarticledetail/royal-enfield-december-sales-jump-46-per-cent-to-record-high-eicher-motors-shares-rise"
+   ]
+  },
+  {
+   "id": "hero-dec26",
+   "date": "2027-01-01",
+   "region": "India",
+   "sector": "Auto",
+   "title": "Hero MotoCorp’s December sales rose 19% and its electric sales more than doubled",
+   "text": "It sent out 5,44,625 two-wheelers. Its electric brand Vida sold 31,462, up from 13,516. Exports fell to 32,805 from 37,236.",
+   "so": "Hero leads in petrol bikes. Vida shows whether it can keep that place as scooters turn electric.",
+   "source": [
+    "Free Press Journal",
+    "https://www.freepressjournal.in/business/hero-motocorp-ends-2026-with-19-growth-december-dispatches-hit-545-lakh-units-as-vida-shines"
+   ]
+  },
+  {
+   "id": "ambuja-acc-effective",
+   "date": "2027-01-01",
+   "region": "India",
+   "sector": "Infrastructure",
+   "title": "ACC and Orient Cement are now part of Ambuja Cements",
+   "text": "Both mergers took effect on 1 January. Holders get 328 Ambuja shares for every 100 ACC shares, and 33 for every 100 Orient shares. The record date for both is 13 January.",
+   "so": "Adani’s cement business moves into one listed company, with one set of shareholders.",
+   "source": [
+    "DSIJ",
+    "https://insights.dsij.in/dsijarticledetail/acc-merger-with-ambuja-becomes-effective-january-13-fixed-as-share-swap-record-date-61324"
+   ]
+  },
+  {
+   "id": "zepto-preipo",
+   "date": "2027-01-01",
+   "region": "India",
+   "sector": "Startups",
+   "title": "Zepto raised ₹444 crore from existing investors before its IPO",
+   "text": "It issued preference shares at ₹30.63 each. Glade Brook put in about ₹239 crore. The new shares in the IPO may shrink from ₹8,010 crore to about ₹7,566 crore.",
+   "so": "A pre-IPO round brings cash early and lets the company sell fewer shares in the IPO itself.",
+   "source": [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/zepto-pre-ipo-placement-details"
+   ]
+  },
+  {
+   "id": "swiggy-jan1",
+   "date": "2027-01-01",
+   "region": "India",
+   "sector": "Startups",
+   "title": "Swiggy fell as much as 8% after rival Zepto raised money",
+   "text": "The shares traded at ₹186.29 during the day, less than half of the 2024 IPO price of ₹390. Swiggy’s Instamart competes with Zepto in quick delivery.",
+   "so": "Fresh cash for one rival can mean more discounts for all of them, and later profits.",
+   "source": [
+    "NewsBytes",
+    "https://www.newsbytesapp.com/news/business/swiggy-shares-slide-8-after-zeptos-rs444cr-funding-boost/tldr"
+   ]
+  },
+  {
+   "id": "cupid-crash",
+   "date": "2027-01-01",
+   "region": "India",
+   "sector": "FMCG",
+   "title": "Cupid recovered 6% after losing 48% in two days",
+   "text": "The maker of condoms fell from ₹379.30 to ₹198.15 after futures trading in its shares began on 30 December. It then forecast record quarterly revenue above ₹281 crore and closed at ₹210.21.",
+   "so": "Futures let traders bet on a fall. A share that had risen very fast can then drop quickly without bad news from the company.",
+   "source": [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/cupid-shares-fall-q3-outlook"
+   ]
+  },
+  {
+   "id": "upi-dec26",
+   "date": "2027-01-01",
+   "region": "India",
+   "sector": "Banks",
+   "title": "UPI payments hit a record 25.85 billion in December",
+   "text": "Their value was ₹32.37 lakh crore, up 16% in a year. Yearly growth in volume slowed from 28% in January 2026 to 20% in December.",
+   "so": "UPI is still growing, but it is no longer a young market. Payment companies need income beyond transactions.",
+   "source": [
+    "The Reader",
+    "https://thereader.ai/news/business/upi-transactions-hit-record-2585-billion-in-december-2026-value-crosses-32-lakh-crore-6b374927c9431ca119adbcca"
+   ]
+  },
+  {
+   "id": "rbi-misselling-jan27",
+   "date": "2027-01-01",
+   "region": "India",
+   "sector": "Banks",
+   "title": "Banks can no longer make you buy insurance to get a loan",
+   "text": "New RBI rules from 1 January ban forced add-ons and pre-ticked boxes. Staff may not take incentives from outside product makers. Customers who were mis-sold a product can get a full refund.",
+   "so": "Banks earn fees from selling insurance and funds. Those fees may grow more slowly.",
+   "source": [
+    "Axis Direct",
+    "https://www.axisdirect.in/blogs/new-rbi-rules-from-1-jan-2027-end-of-forced-loan-insurance"
+   ]
+  },
+  {
+   "id": "pnb-q3-update",
+   "date": "2027-01-01",
+   "region": "India",
+   "sector": "Banks",
+   "title": "PNB’s loans grew 14.6% in a year",
+   "text": "Its worldwide loans reached ₹14.11 lakh crore on 31 December. Loans and deposits together rose 12.64% to ₹32.57 lakh crore. The figures are provisional.",
+   "so": "Total business grew more slowly than loans, so deposits grew more slowly too. That can push up what a bank pays for money.",
+   "source": [
+    "Sahi",
+    "https://www.sahi.com/news/punjab-national-bank-reports-12-64-yoy-global-business-growth-to-32-57-lakh-crore"
+   ]
+  },
+  {
+   "id": "fx-reserves-dec25",
+   "date": "2027-01-01",
+   "region": "India",
+   "sector": "Economy",
+   "title": "India’s foreign exchange reserves rose to $702.4bn",
+   "text": "They grew by $1.56bn in the week to 25 December. Foreign currency assets rose by $3.62bn to $588.25bn. Gold made up $91.26bn.",
+   "so": "Large reserves let the RBI sell dollars to slow a fall in the rupee. That matters more if oil rises.",
+   "source": [
+    "Free Press Journal",
+    "https://www.freepressjournal.in/business/indias-forex-reserves-rise-by-156-billion-to-702429-billion-foreign-currency-assets-increase-by-3621-billion-rbi"
+   ]
+  },
+  {
+   "id": "atf-jan27",
+   "date": "2027-01-01",
+   "region": "India",
+   "sector": "Travel",
+   "title": "Jet fuel became about 17% cheaper on 1 January",
+   "text": "The price fell by ₹19.68 to ₹95.33 a litre, the second monthly cut in a row. Cooking gas, petrol and diesel prices did not change.",
+   "so": "Fuel is up to 40% of an airline’s costs. The relief may be short if oil rises after the strikes on Iran.",
+   "source": [
+    "ETV Bharat",
+    "https://www.etvbharat.com/en/business/atf-price-reduced-by-rs-19-dot-68-per-litre-no-change-in-lpg-rates-enn27010100757"
+   ]
+  },
+  {
+   "id": "coal-india-dec26",
+   "date": "2027-01-01",
+   "region": "India",
+   "sector": "Energy",
+   "title": "Coal India’s output rose 8.6% in December and deliveries rose 16.1%",
+   "text": "It mined 82.2 million tonnes and sent out 76.6 million. April to December output was 541.6 million tonnes, against a target of 815 million for the year.",
+   "so": "Reaching the target needs about 273 million tonnes in three months, or 91 million a month. That is above December’s pace.",
+   "source": [
+    "Free Press Journal",
+    "https://www.freepressjournal.in/business/coal-india-records-86-growth-in-december-coal-output-to-822-mt-as-offtake-jumps-161"
+   ]
+  },
+  {
+   "id": "mumbai-homes-2026",
+   "date": "2026-12-31",
+   "region": "India",
+   "sector": "Real estate",
+   "title": "Mumbai registered the most homes in 14 years in 2026",
+   "text": "Knight Frank counted 1,57,964 registrations, up 5%. December’s rose 4% to 14,995, but the revenue collected from them fell 3% to ₹1,204 crore.",
+   "so": "More registrations with less revenue suggests that cheaper homes made up more of December’s sales.",
+   "source": [
+    "Free Press Journal",
+    "https://www.freepressjournal.in/business/mumbai-property-registrations-hit-14-year-high-at-158-lakh-units-in-2026-revenue-collections-reach-14029-crore-knight-frank"
+   ]
+  },
+  {
+   "id": "satcom-licences",
+   "date": "2026-12-31",
+   "region": "India",
+   "sector": "Telecom",
+   "title": "Starlink, Jio and OneWeb have satellite licences but no spectrum yet",
+   "text": "The government confirmed the licences in a reply to Parliament. None of the three can start commercial service until it gets spectrum and meets security conditions.",
+   "so": "Spectrum will be assigned by the government and not auctioned. The price it sets will decide how cheap the service can be.",
+   "source": [
+    "Assam Tribune",
+    "https://assamtribune.com/national/govt-grants-satcom-licences-to-oneweb-jio-and-starlink-spectrum-allocation-pending-1624513"
+   ]
+  },
+  {
+   "id": "tata-trusts-rbi",
+   "date": "2027-01-01",
+   "region": "India",
+   "sector": "Banks",
+   "title": "Tata Trusts replied to RBI rules that could limit who becomes a trustee",
+   "text": "The draft asks trusts with 25% or more of a finance company to get RBI approval before adding trustees. Tata Trusts owns nearly two-thirds of Tata Sons, which the RBI treats as one. The letter’s content is not public.",
+   "so": "If the rule is passed, the RBI would gain a say in who runs the trusts behind the Tata group.",
+   "source": [
+    "Business Today",
+    "https://www.businesstoday.in/latest/corporate/story/tata-trusts-sends-rbi-response-on-draft-nbfc-rules-seeking-nod-for-new-trustee-additions-576711-2027-01-01"
+   ]
+  },
+  {
+   "id": "orders-jan1",
+   "date": "2027-01-01",
+   "region": "India",
+   "sector": "Infrastructure",
+   "title": "Bajel and Ion Exchange won orders, and Rail Vikas Nigam is next in line for one",
+   "text": "Bajel will build a power line in Karnataka for Power Grid, worth over ₹350 crore. Ion Exchange won a ₹162 crore water contract at BPCL’s Kochi refinery. Rail Vikas Nigam was the lowest bidder for a ₹152.9 crore railway job.",
+   "so": "Being the lowest bidder is not yet an order. The client still has to award it.",
+   "source": [
+    "Angel One",
+    "https://angelone.in/news/market-updates/stocks-to-watch-today-cupid-ion-exchange-rail-vikas-nigam-and-others-january-1-2027"
+   ]
+  },
+  {
+   "id": "sebi-2027-dates",
+   "date": "2027-01-01",
+   "region": "India",
+   "sector": "Markets",
+   "title": "SEBI’s new rules for 2027 now have dates",
+   "text": "From late January an agency must watch how IPO money is spent, whatever the issue size. From April, portfolio managers can offer fund portfolios from ₹25 lakh, half the usual minimum.",
+   "so": "Closer checks may make it harder for companies to use IPO money for something other than what they promised.",
+   "source": [
+    "The Reader, from Business Line",
+    "https://thereader.ai/news/market/sebis-2027-reforms-to-lower-investment-thresholds-tighten-scrutiny-of-ipo-funds-6b368bc3c9431ca119adbb60"
+   ]
+  },
+  {
+   "id": "g-iran-strikes-jan2",
+   "date": "2027-01-02",
+   "region": "Global",
+   "sector": "Markets",
+   "title": "The US and Israel launched new strikes on Iran, and Iran fired missiles at Israel",
+   "text": "Israel said the strikes hit commanders, missile sites and air defences. They end a lull that began with a ceasefire in April 2026. By early Saturday in India, no attack on Gulf energy sites had been confirmed.",
+   "so": "Markets are shut until Monday. The main risk is to energy sites and tankers near the Strait of Hormuz, and the facts may change quickly.",
+   "source": [
+    "ABC News Australia",
+    "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+   ]
+  },
+  {
+   "id": "g-chip-law-effect",
+   "date": "2027-01-01",
+   "region": "Global",
+   "sector": "IT",
+   "title": "The US law against selling advanced AI chips to China took effect",
+   "text": "Officials must refuse licences for the most advanced chips. Sales of other covered chips to China are capped at half the number sold to US customers. China is weighing a ban on rare earth exports, Reuters reports.",
+   "so": "China refines about 91% of magnet rare earths, so a ban would hurt makers of cars, chips and defence equipment.",
+   "source": [
+    "Outlook India",
+    "https://www.outlookindia.com/international/us-ai-chip-ban-china-ecma-2026-law-donald-trump-rare-earth-export-ban-us-china-trade"
+   ]
+  },
+  {
+   "id": "g-canada-autos-35",
+   "date": "2027-01-01",
+   "region": "Global",
+   "sector": "Auto",
+   "title": "The US raised its tariff on Canadian cars from 25% to 35%",
+   "text": "It starts within a week of official publication. Cars that meet the North American trade pact pay only on their non-US parts. Canada called it “entirely unjustified”.",
+   "so": "Car parts cross the border several times, so the cost also reaches US factories and buyers.",
+   "source": [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
+   ]
+  },
+  {
+   "id": "g-korea-exports-2026",
+   "date": "2027-01-01",
+   "region": "Global",
+   "sector": "Economy",
+   "title": "South Korea’s exports more than doubled in December on AI chips",
+   "text": "They rose 103.3% to $141.3bn. Chips made up $74.5bn, up 258.5%. Exports for 2026 rose 68.2% to a record $1.19tn.",
+   "so": "Chips were 44.8% of the year’s exports. A fall in AI spending would hit the whole economy.",
+   "source": [
+    "Seoul Economic Daily",
+    "https://en.sedaily.com/economy/2027/01/01/koreas-2026-exports-hit-record-119-trillion-on-chip-boom"
+   ]
+  },
   {
    "id": "mkt-dec31",
    "date": "2026-12-31",
@@ -3281,6 +3637,69 @@
  ],
  "deals": [
   {
+   "id": "baazar-high-spirit",
+   "buyer": "Baazar Style Retail",
+   "target": "High Spirit Commercial Ventures",
+   "usd": 0.0428,
+   "value": "₹400 crore",
+   "date": "2027-01-01",
+   "region": "India",
+   "sector": "FMCG",
+   "status": "Awaiting approvals",
+   "terms": "₹125.2 crore in cash and ₹274.8 crore in 48 lakh new shares at ₹572.50 each. The sellers would hold 5.36% of Baazar Style. Shareholders vote on 3 February.",
+   "why": "High Spirit makes and sells bags. Baazar Style runs value fashion stores and would own a supplier as well as the shops.",
+   "learn": "Share price in a swap: new shares priced above the market mean the sellers accept fewer shares, and existing holders are diluted less.",
+   "q": "High Spirit had sales of ₹355.78 crore in FY26. What multiple of sales is Baazar Style paying?",
+   "a": "About 1.1 times. Divide ₹400 crore by ₹355.78 crore.",
+   "source": [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/baazar-style-retail-high-spirit-announcement"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "ambuja-acc-orient",
+   "buyer": "Ambuja Cements",
+   "target": "ACC and Orient Cement",
+   "usd": null,
+   "value": "Share swap",
+   "date": "2027-01-01",
+   "region": "India",
+   "sector": "Infrastructure",
+   "status": "Completed",
+   "terms": "328 Ambuja shares for every 100 ACC shares, and 33 for every 100 Orient shares. The record date for both is 13 January. Ambuja already held 50.05% of ACC.",
+   "why": "Adani puts its cement companies into one listed business. Ambuja wants capacity of 155 million tonnes a year by FY30.",
+   "learn": "Minority buyout by merger: a parent can take in the rest of a listed subsidiary with its own shares, without paying cash.",
+   "q": "You own 100 ACC shares. How many Ambuja shares do you receive?",
+   "a": "328, if you hold them on the record date of 13 January 2027.",
+   "source": [
+    "PTI, via The Hans India",
+    "https://www.thehansindia.com/business/acc-merges-with-ambuja-cements-in-328100-share-swap-ratio-1158336"
+   ],
+   "advisers": ""
+  },
+  {
+   "id": "craftsman-eata",
+   "buyer": "Craftsman Automation",
+   "target": "EATA",
+   "usd": 0.0077,
+   "value": "₹72.38 crore",
+   "date": "2027-01-01",
+   "region": "India",
+   "sector": "Auto",
+   "status": "Completed",
+   "terms": "100% for cash, with part of the price held back and adjusted after closing. Craftsman may also lend to EATA, within a total limit of ₹150 crore.",
+   "why": "EATA machines aluminium and cast-iron car parts near Pune, which adds capacity close to carmakers.",
+   "learn": "Holdback: the buyer keeps part of the price for a time, to cover problems found after the deal closes.",
+   "q": "How much more could Craftsman put into EATA within its limit?",
+   "a": "₹77.62 crore. Subtract ₹72.38 crore from ₹150 crore.",
+   "source": [
+    "Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/craftsman-eata-purchase-closes-announcement"
+   ],
+   "advisers": ""
+  },
+  {
    "id": "trovera-nueclear",
    "buyer": "Trovera Healthcare",
    "target": "Nueclear Healthcare (sold by Thyrocare)",
@@ -4357,9 +4776,9 @@
    "id": "pharma",
    "name": "Pharma and hospitals",
    "index": "Nifty Pharma",
-   "day": -1.05,
-   "month": 9.4,
-   "year": 40.4,
+   "day": -0.25,
+   "month": 6.4,
+   "year": 40.3,
    "tags": [
     "Pharma"
    ],
@@ -4372,9 +4791,9 @@
    "id": "psu",
    "name": "State-run banks",
    "index": "Nifty PSU Bank",
-   "day": 0.06,
-   "month": -3.9,
-   "year": 10.0,
+   "day": -0.96,
+   "month": -6.5,
+   "year": 8.1,
    "tags": [
     "Banks"
    ],
@@ -4387,9 +4806,9 @@
    "id": "bank",
    "name": "Banks and NBFCs",
    "index": "Nifty Bank",
-   "day": 0.49,
-   "month": -0.3,
-   "year": 6.6,
+   "day": -0.19,
+   "month": -3.3,
+   "year": 5.9,
    "tags": [
     "Banks"
    ],
@@ -4399,27 +4818,12 @@
    "a": "Debt is a bank’s raw material and interest is an operating item. Use P/B against return on equity."
   },
   {
-   "id": "metal",
-   "name": "Metals and mining",
-   "index": "Nifty Metal",
-   "day": 2.15,
-   "month": -4.8,
-   "year": 4.9,
-   "tags": [
-    "Metals"
-   ],
-   "moves": "Global prices, Chinese supply, import duties and power costs.",
-   "value": "EV/EBITDA across the cycle.",
-   "q": "What is the danger of valuing a metals company on peak-year EBITDA?",
-   "a": "Prices are cyclical, so a low multiple on peak earnings can look falsely cheap."
-  },
-  {
    "id": "realty",
    "name": "Real estate and cement",
    "index": "Nifty Realty",
-   "day": 1.98,
-   "month": -4.5,
-   "year": 4.4,
+   "day": -0.97,
+   "month": -7.0,
+   "year": 5.4,
    "tags": [
     "Real estate"
    ],
@@ -4432,9 +4836,9 @@
    "id": "energy",
    "name": "Energy and power",
    "index": "Nifty Energy",
-   "day": 1.17,
-   "month": -2.4,
-   "year": 3.4,
+   "day": -0.51,
+   "month": -5.0,
+   "year": 2.4,
    "tags": [
     "Energy"
    ],
@@ -4444,12 +4848,27 @@
    "a": "When a group has businesses with different growth and risk. You value each one, then subtract net debt."
   },
   {
+   "id": "metal",
+   "name": "Metals and mining",
+   "index": "Nifty Metal",
+   "day": -0.8,
+   "month": -7.8,
+   "year": 0.5,
+   "tags": [
+    "Metals"
+   ],
+   "moves": "Global prices, Chinese supply, import duties and power costs.",
+   "value": "EV/EBITDA across the cycle.",
+   "q": "What is the danger of valuing a metals company on peak-year EBITDA?",
+   "a": "Prices are cyclical, so a low multiple on peak earnings can look falsely cheap."
+  },
+  {
    "id": "auto",
    "name": "Auto",
    "index": "Nifty Auto",
-   "day": 1.46,
-   "month": -0.9,
-   "year": 1.3,
+   "day": 0.51,
+   "month": -3.5,
+   "year": -0.6,
    "tags": [
     "Auto"
    ],
@@ -4462,9 +4881,9 @@
    "id": "fmcg",
    "name": "FMCG and consumer",
    "index": "Nifty FMCG",
-   "day": 1.12,
-   "month": -3.4,
-   "year": -13.9,
+   "day": 0.4,
+   "month": -5.9,
+   "year": -15.2,
    "tags": [
     "FMCG"
    ],
@@ -4477,9 +4896,9 @@
    "id": "it",
    "name": "IT services",
    "index": "Nifty IT",
-   "day": 1.09,
-   "month": -3.1,
-   "year": -17.1,
+   "day": -0.65,
+   "month": -5.1,
+   "year": -16.4,
    "tags": [
     "IT"
    ],
@@ -4489,7 +4908,7 @@
    "a": "Revenue is mostly in foreign currency and many costs are in rupees, so margins tend to improve."
   }
  ],
- "sectorsNote": "One-day moves are for 31 December. One-month and one-year moves run to 29 December 2026.",
+ "sectorsNote": "One-day moves are for 1 January. One-month and one-year moves run to 30 December 2026.",
  "sectorsSources": [
   [
    "SectorAlpha",
@@ -4497,78 +4916,78 @@
   ],
   [
    "Marketcalls",
-   "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
+   "https://www.marketcalls.in/futures-and-options/post-market-report-1-january-2027.html"
   ]
  ],
  "us": [
   [
    "Energy",
-   -0.7,
-   1.4,
-   43.9
+   0.16,
+   1.6,
+   44.1
   ],
   [
    "Health care",
    -0.56,
-   -1.0,
-   18.7
+   -1.6,
+   18.0
   ],
   [
    "Consumer staples",
-   -1.28,
-   -2.4,
-   16.8
+   -0.25,
+   -2.7,
+   16.5
   ],
   [
    "Technology",
-   -0.63,
-   2.3,
-   15.4
+   -1.4,
+   0.8,
+   13.8
   ],
   [
    "Real estate",
-   -1.29,
-   2.4,
-   13.5
+   -1.38,
+   1.0,
+   11.9
   ],
   [
    "Materials",
-   -1.7,
-   -4.4,
-   10.6
+   -0.42,
+   -4.8,
+   10.2
   ],
   [
    "Industrials",
-   -0.73,
-   0.9,
-   9.5
+   -1.48,
+   -0.6,
+   7.8
   ],
   [
    "Utilities",
-   -1.35,
-   -0.5,
-   3.7
-  ],
-  [
-   "Financials",
-   -0.96,
-   -2.2,
+   -0.87,
+   -1.3,
    2.8
   ],
   [
+   "Financials",
+   -0.94,
+   -3.1,
+   1.9
+  ],
+  [
    "Consumer discretionary",
-   -0.62,
-   -1.9,
-   -0.6
+   -0.7,
+   -2.6,
+   -1.3
   ],
   [
    "Communication services",
-   -1.31,
-   5.1,
-   -1.5
+   -0.45,
+   4.7,
+   -2.0
   ]
  ],
- "usNote": "Sector ETFs to the 30 December close.",
+ "usNote": "Sector ETFs to the 31 December close. US markets were shut on 1 January.",
  "usSource": [
   "ChartRow",
   "https://chartrow.com/sp500/sector-performance"
@@ -4996,6 +5415,146 @@
   }
  ],
  "signals": [
+  {
+   "id": "omc-iran-strikes",
+   "date": "2027-01-02",
+   "company": "Indian Oil, BPCL and HPCL",
+   "region": "India",
+   "sector": "Energy",
+   "type": "Oil shock",
+   "title": "New strikes on Iran may squeeze India’s fuel retailers",
+   "fact": "The US and Israel struck Iran early on 2 January, India time, and Iran fired missiles at Israel. Brent had settled 7.1% higher at $90.33 on 31 December. Petrol and diesel prices in India have not changed since May.",
+   "move": "The Nifty Oil & Gas index fell 0.92% on 1 January, before the strikes. Indian markets reopen on 4 January.",
+   "shares": "If crude rises and pump prices stay fixed, profit on each litre may fall. Oil producers such as ONGC may gain from higher prices. A short campaign may reverse the move.",
+   "deal": "None directly. Costly or unsafe Gulf supply may push Indian companies to buy stakes in oil and gas fields elsewhere.",
+   "tilt": "Cautious",
+   "check": [
+    "Brent when trading resumes, against $90.33.",
+    "Whether Gulf energy sites or tankers near Hormuz are hit.",
+    "Any change in petrol and diesel prices, or in fuel taxes."
+   ],
+   "sources": [
+    [
+     "Marketcalls",
+     "https://www.marketcalls.in/commodities/us-israel-strikes-on-iran-resume-as-trump-warns-tehran.html"
+    ],
+    [
+     "ABC News Australia",
+     "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+    ],
+    [
+     "ETV Bharat",
+     "https://www.etvbharat.com/en/business/atf-price-reduced-by-rs-19-dot-68-per-litre-no-change-in-lpg-rates-enn27010100757"
+    ],
+    [
+     "Marketcalls",
+     "https://www.marketcalls.in/futures-and-options/post-market-report-1-january-2027.html"
+    ]
+   ],
+   "q": "Crude rises 10% and pump prices do not change. Who gains and who loses?",
+   "a": "Oil producers gain from the higher selling price. Fuel retailers lose, because their cost rises and their price does not.",
+   "outcome": null
+  },
+  {
+   "id": "baazar-pref-premium",
+   "date": "2027-01-01",
+   "company": "Baazar Style Retail",
+   "region": "India",
+   "sector": "FMCG",
+   "type": "Acquisition and share issue",
+   "title": "Baazar Style’s sellers took shares at a price well above the market",
+   "fact": "It will buy the bag maker High Spirit for ₹400 crore, of which ₹274.8 crore is in new shares at ₹572.50. It also plans to split each share into five.",
+   "move": "Fell 5% to ₹436.35 on the BSE on 1 January, the most allowed in a day. Reports linked the fall to Cupid, which held about 10% in early December.",
+   "shares": "The issue price was about 31% above that level, which limits dilution. The cash part of ₹125.2 crore may still weigh on a company that lost money over the last 12 months.",
+   "deal": "If the gap stays wide, the sellers may ask for better terms before the deal closes. Cupid’s stake may also change hands.",
+   "tilt": "Mixed",
+   "check": [
+    "The shareholder vote on 3 February 2027.",
+    "How the ₹125.2 crore in cash is funded.",
+    "Whether Cupid keeps its stake."
+   ],
+   "sources": [
+    [
+     "Multibagg",
+     "https://www.multibagg.ai/market-pulse/articles/baazar-style-retail-high-spirit-announcement"
+    ],
+    [
+     "Business Today",
+     "https://www.businesstoday.in/markets/stocks/story/cupid-shares-rebound-nearly-24-from-days-low-heres-why-576725-2027-01-01"
+    ],
+    [
+     "Screener",
+     "https://www.screener.in/company/STYLEBAAZA/consolidated/"
+    ]
+   ],
+   "q": "Does a 1-for-5 share split make a company more valuable?",
+   "a": "No. There are five times as many shares, each worth a fifth. It only makes one share cheaper to buy.",
+   "outcome": null
+  },
+  {
+   "id": "cupid-fno",
+   "date": "2027-01-01",
+   "company": "Cupid",
+   "region": "India",
+   "sector": "FMCG",
+   "type": "Futures trading and forecast",
+   "title": "Cupid’s forecast did little to repair a 48% fall",
+   "fact": "It expects revenue above ₹281 crore for October to December and says it will beat its yearly targets of ₹880 crore in revenue and ₹275 crore in profit. The figures are not audited.",
+   "move": "Fell 48% over 30 and 31 December, when futures trading began. Closed 6.09% higher at ₹210.21 on 1 January.",
+   "shares": "It still trades at about 159 times earnings at the 31 December close, so a good quarter may already be in the price. The chairman bought 9.2 lakh shares, which may signal confidence.",
+   "deal": "Cupid holds a stake in Baazar Style Retail. If it needs cash or wants to calm investors, it may sell that stake.",
+   "tilt": "Cautious",
+   "check": [
+    "Audited results for October to December.",
+    "Any sale or pledge of shares by the promoters.",
+    "Whether the exchanges keep the shares under extra surveillance."
+   ],
+   "sources": [
+    [
+     "Multibagg",
+     "https://www.multibagg.ai/market-pulse/articles/cupid-shares-fall-q3-outlook"
+    ],
+    [
+     "Business Today",
+     "https://www.businesstoday.in/markets/stocks/story/cupid-shares-rebound-nearly-24-from-days-low-heres-why-576725-2027-01-01"
+    ]
+   ],
+   "q": "Why can a share fall sharply when futures trading in it begins?",
+   "a": "Traders can now bet on a fall more easily, and the limit on daily price moves changes. Pessimists who were kept out can act.",
+   "outcome": null
+  },
+  {
+   "id": "nvidia-china-law",
+   "date": "2027-01-01",
+   "company": "Nvidia",
+   "region": "Global",
+   "sector": "IT",
+   "type": "Export rule",
+   "title": "Nvidia had already removed China’s data centres from its forecast",
+   "fact": "A US law in force since 1 January bars licences for its most advanced chips. Nvidia’s forecast of $130bn for the current quarter assumes no data centre computing sales to China. Those were $2.4bn, about 2% of revenue, in the quarter to October.",
+   "move": "US markets were shut on 1 January, so there has been no trading since the law took effect.",
+   "shares": "The direct loss may be small because it was already in the forecast. Customers based in China still gave 9.5% of revenue, and some of that may be at risk.",
+   "deal": "None directly. Chinese chip makers may find it easier to raise money or merge, since buyers there have fewer foreign choices.",
+   "tilt": "Mixed",
+   "check": [
+    "The share price on 4 January.",
+    "Any Chinese limit on rare earth exports.",
+    "Revenue from customers based in China in the next results."
+   ],
+   "sources": [
+    [
+     "Khan Capital",
+     "https://khancapitals.com/ai-chip-export-law-nvidia-blackwell-china/"
+    ],
+    [
+     "Outlook India",
+     "https://www.outlookindia.com/international/us-ai-chip-ban-china-ecma-2026-law-donald-trump-rare-earth-export-ban-us-china-trade"
+    ]
+   ],
+   "q": "Bad news arrives but the share price barely moves. Why?",
+   "a": "Investors expected it, so it was already in the price. Only the part that surprises them moves the shares.",
+   "outcome": null
+  },
   {
    "id": "petronet-qatar-supply",
    "date": "2026-12-31",
@@ -5966,7 +6525,7 @@
    ],
    "q": "Maruti may lose 35,000 cars of output. What would you check before calling it lost revenue?",
    "a": "The order backlog. With about 2.25 lakh cars on order, many sales could be delayed and not lost.",
-   "outcome": null
+   "outcome": "1 January 2027: The first check is partly settled. December sales fell 19.1% to 1,76,153, and domestic sales fell 27.7%. The production figure for December is not yet out."
   },
   {
    "id": "yatra-offer",
@@ -6304,6 +6863,6 @@
    "https://www.bseindia.com/corporates/ann.html"
   ]
  ],
- "updated": "2027-01-01T07:16:56+05:30",
+ "updated": "2027-01-02T07:17:00+05:30",
  "archive": {}
 }

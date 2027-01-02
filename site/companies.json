@@ -724,10 +724,10 @@
    "currency": "₹",
    "unit": "crore",
    "quote": {
-    "price": "13,150",
-    "change": "−0.61%",
-    "date": "2026-12-28",
-    "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-gains-110-points-sensex-rises-340-points-it-realty-and-banking-stocks-lead-rally-61245"
+    "price": "13,000",
+    "change": "+0.95%",
+    "date": "2027-01-01",
+    "url": "https://www.marketcalls.in/futures-and-options/post-market-report-1-january-2027.html"
    },
    "stats": [
     {
@@ -826,6 +826,13 @@
    "ticker": "MARUTI",
    "news": [
     {
+     "date": "2027-01-01",
+     "title": "December sales fell 19% after the supplier fire",
+     "text": "It sold 1,76,153 vehicles. Domestic sales fell 27.7%, but exports rose 45% to 37,332.",
+     "so": "A record 2026 cushions the loss. January’s figures will show how fast supply recovers.",
+     "url": "https://www.freepressjournal.in/business/maruti-suzuki-december-sales-fall-191-per-cent-to-176-lakh-units-amid-component-supply-disruptions-exports-rise-45-pc"
+    },
+    {
      "date": "2026-12-22",
      "title": "A supplier fire may cut output by up to 35,000 cars",
      "text": "That is the company’s maximum estimate for 2026–27, about 1.5% of the previous year’s production. The shares fell about 2% the next day.",
@@ -846,7 +853,7 @@
    "risks": [
     "A supplier fire could limit production.",
     "Profit fell 26% in the latest quarter even as revenue grew 26%.",
-    "Exports are falling."
+    "Exports swing widely: down 23% in November and up 45% in December."
    ],
    "cards": [
     {
@@ -3182,6 +3189,242 @@
    "news": [],
    "sectors": [
     "Energy"
+   ]
+  },
+  "srca": [],
+  "srcb": [],
+  "srcc": []
+ },
+ {
+  "q": "Eicher Motors",
+  "at": "2027-01-02T07:17:00+05:30",
+  "a": {
+   "found": true,
+   "name": "Eicher Motors Limited",
+   "short": "Eicher Motors",
+   "ticker": "EICHERMOT",
+   "exchange": "NSE",
+   "country": "India",
+   "sector": "Auto",
+   "about": "Makes Royal Enfield motorcycles, which bring in almost all of its reported revenue. It also runs a truck and bus venture with Volvo, called VE Commercial Vehicles.",
+   "currency": "₹",
+   "unit": "crore",
+   "quote": {
+    "price": "8,846",
+    "change": "+4.25%",
+    "date": "2027-01-01",
+    "url": "https://www.marketcalls.in/futures-and-options/post-market-report-1-january-2027.html"
+   },
+   "stats": [
+    {
+     "label": "Market value",
+     "value": "₹2.34 lakh crore",
+     "period": "1 Jan 2027, morning",
+     "url": "https://www.screener.in/company/EICHERMOT/consolidated/"
+    },
+    {
+     "label": "P/E",
+     "value": "38.9",
+     "period": "1 Jan 2027, morning",
+     "url": "https://www.screener.in/company/EICHERMOT/consolidated/"
+    },
+    {
+     "label": "Return on equity",
+     "value": "24.0%",
+     "period": "Latest on Screener",
+     "url": "https://www.screener.in/company/EICHERMOT/consolidated/"
+    },
+    {
+     "label": "Return on capital",
+     "value": "30.5%",
+     "period": "Latest on Screener",
+     "url": "https://www.screener.in/company/EICHERMOT/consolidated/"
+    },
+    {
+     "label": "Dividend yield",
+     "value": "0.97%",
+     "period": "1 Jan 2027, morning",
+     "url": "https://www.screener.in/company/EICHERMOT/consolidated/"
+    },
+    {
+     "label": "Borrowings",
+     "value": "₹515 crore",
+     "period": "Sep 2026",
+     "url": "https://www.screener.in/company/EICHERMOT/consolidated/"
+    },
+    {
+     "label": "Promoter holding",
+     "value": "49.02%",
+     "period": "Sep 2026",
+     "url": "https://www.screener.in/company/EICHERMOT/consolidated/"
+    },
+    {
+     "label": "Royal Enfield sales",
+     "value": "12.28 lakh motorcycles",
+     "period": "FY26",
+     "url": "https://www.autocarpro.in/news/eicher-motors-reports-record-fy26-profit-q4-pat-up-12-percent-132749"
+    }
+   ],
+   "years": [
+    {
+     "period": "FY22",
+     "revenue": 10298,
+     "profit": 1677,
+     "url": "https://www.screener.in/company/EICHERMOT/consolidated/"
+    },
+    {
+     "period": "FY23",
+     "revenue": 14442,
+     "profit": 2914,
+     "url": "https://www.screener.in/company/EICHERMOT/consolidated/"
+    },
+    {
+     "period": "FY24",
+     "revenue": 16536,
+     "profit": 4001,
+     "url": "https://www.screener.in/company/EICHERMOT/consolidated/"
+    },
+    {
+     "period": "FY25",
+     "revenue": 18870,
+     "profit": 4734,
+     "url": "https://www.screener.in/company/EICHERMOT/consolidated/"
+    },
+    {
+     "period": "FY26",
+     "revenue": 23408,
+     "profit": 5515,
+     "url": "https://www.screener.in/company/EICHERMOT/consolidated/"
+    }
+   ],
+   "quarter": {
+    "period": "July to September 2026",
+    "revenue": "₹7,422 crore",
+    "revenueGrowth": "+20.3% from a year earlier",
+    "profit": "₹1,573 crore",
+    "profitGrowth": "+14.9% from a year earlier",
+    "url": "https://www.screener.in/company/EICHERMOT/consolidated/"
+   },
+   "peers": []
+  },
+  "b": {
+   "name": "Eicher Motors Limited",
+   "ticker": "EICHERMOT",
+   "news": [
+    {
+     "date": "2027-01-01",
+     "title": "Royal Enfield had its best month ever",
+     "text": "It sold 1,51,474 motorcycles in December, up 46%. Bikes above 350cc rose 96% to 15,898. The shares closed 4.25% higher.",
+     "so": "Sales from April to December rose 20%, so December was well above the trend.",
+     "url": "https://insights.dsij.in/dsijarticledetail/royal-enfield-december-sales-jump-46-per-cent-to-record-high-eicher-motors-shares-rise"
+    },
+    {
+     "date": "2026-12-23",
+     "title": "It will buy up to 4.8% of the electric scooter firm Bounce",
+     "text": "Eicher plans to invest up to ₹43 crore in WickedRide, the company behind Bounce.",
+     "so": "It is a small way to learn about electric scooters, a market that Royal Enfield is not in.",
+     "url": "https://www.screener.in/company/EICHERMOT/consolidated/"
+    }
+   ],
+   "report": {
+    "year": "FY26",
+    "points": [
+     "Standalone revenue rose 23% to ₹22,700 crore, and profit after tax was ₹5,041 crore.",
+     "It sold 12,38,661 motorcycles on the directors’ count, up 23%. Exports rose 28% to 1,31,318.",
+     "The dividend was ₹82 a share.",
+     "Royal Enfield held 19.3% of the mid-size motorcycle market in Thailand."
+    ],
+    "watch": "A plan from May 2026 to take half of Volvo’s Indian finance business needs RBI approval and would bring lending risk.",
+    "url": "https://www.indiainfoline.com/company/eicher-motors-ltd/reports/directors-report"
+   },
+   "deals": [],
+   "upcoming": [],
+   "risks": [
+    "One brand, Royal Enfield, brings in almost all of the revenue.",
+    "It is adding a lot of capacity: 24.5 lakh motorcycles a year by FY30, from about 15 lakh. A slowdown would leave plants idle.",
+    "Exports rose only 2% from April to December."
+   ],
+   "cards": [
+    {
+     "q": "Why does the truck venture with Volvo not show up in Eicher’s revenue?",
+     "a": "It is a joint venture. Eicher adds only its share of the profit, in one line."
+    },
+    {
+     "q": "Eicher trades at about 39 times earnings and Hero at about 18. What might explain the gap?",
+     "a": "Faster growth and a stronger brand in costlier bikes. The price also leaves less room for a bad year."
+    },
+    {
+     "q": "Eicher’s revenue rose 20% in the September 2026 quarter but profit rose 15%. What does that suggest?",
+     "a": "Margins narrowed. Check raw materials, launch costs and the profit from the Volvo venture."
+    }
+   ]
+  },
+  "c": {
+   "name": "Eicher Motors Limited",
+   "ticker": "EICHERMOT",
+   "industry": "Indian motorcycles",
+   "summary": "Royal Enfield leads in mid-size motorcycles. The larger two-wheeler makers sell mostly smaller bikes and scooters, and some now compete above 350cc.",
+   "competitors": [
+    {
+     "name": "Bajaj Auto",
+     "listed": true,
+     "ticker": "BAJAJ-AUTO",
+     "country": "India",
+     "overlap": "Motorcycles, including Triumph and KTM models",
+     "revenue": null,
+     "profit": null,
+     "value": "₹2,94,882 crore",
+     "valueNote": "market value, 1 Jan 2027",
+     "valueUrl": "https://www.screener.in/company/EICHERMOT/consolidated/"
+    },
+    {
+     "name": "TVS Motor",
+     "listed": true,
+     "ticker": "TVSMOTOR",
+     "country": "India",
+     "overlap": "Motorcycles and scooters, and owner of Norton",
+     "revenue": null,
+     "profit": null,
+     "value": "₹2,08,449 crore",
+     "valueNote": "market value, 1 Jan 2027",
+     "valueUrl": "https://www.screener.in/company/EICHERMOT/consolidated/"
+    },
+    {
+     "name": "Hero MotoCorp",
+     "listed": true,
+     "ticker": "HEROMOTOCO",
+     "country": "India",
+     "overlap": "Motorcycles and scooters, and partner of Harley-Davidson in India",
+     "revenue": null,
+     "profit": null,
+     "value": "₹1,07,303 crore",
+     "valueNote": "market value, 1 Jan 2027",
+     "valueUrl": "https://www.screener.in/company/EICHERMOT/consolidated/"
+    },
+    {
+     "name": "Classic Legends",
+     "listed": false,
+     "ticker": null,
+     "country": "India",
+     "overlap": "Jawa, Yezdi and BSA motorcycles",
+     "revenue": null,
+     "profit": null,
+     "value": null
+    },
+    {
+     "name": "Honda Motorcycle and Scooter India",
+     "listed": false,
+     "ticker": null,
+     "country": "India",
+     "overlap": "Scooters and motorcycles, including 350cc models",
+     "revenue": null,
+     "profit": null,
+     "value": null
+    }
+   ],
+   "news": [],
+   "sectors": [
+    "Auto"
    ]
   },
   "srca": [],
